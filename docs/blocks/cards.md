@@ -31,4 +31,4 @@ Every zone and every static page.
 ## Notes
 
 - A card with no image, no title and no text is not shown.
-- The cards sit on a grid of up to three columns (up to four when the block has four cards), each at least 220 pixels wide. See [grids that follow the block](/docs/blocks/#grids-that-follow-the-block).
+- The cards sit on a grid of up to three columns (up to four when the block has four cards), each at least 220 pixels wide. See [grids that follow the block](/blocks/#grids-that-follow-the-block).

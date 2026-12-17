@@ -34,4 +34,4 @@ The Saved blocks tab of the Add a block dialogue.
 - The saved blocks are shared by all the admins of the site.
 - Up to 30 blocks can be saved. With 30, the editor asks you to delete one before saving another. Delete one from the **Saved blocks** tab with **Delete saved block**.
 - The images a saved block uses are kept, even if no zone uses them.
-- Saved blocks are not part of an [export](/docs/import-export).
+- Saved blocks are not part of an [export](/import-export).

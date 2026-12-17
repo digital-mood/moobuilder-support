@@ -20,7 +20,7 @@ A zone is a place on the site where mooBuilder prints a design. Each zone has on
 | [Error page](#error-page) | Error pages, above Moodle's message |
 | [Maintenance page](#maintenance-page) | The page shown while the site is in maintenance mode |
 
-Static pages also have a design each: see [Static pages](/docs/static-pages).
+Static pages also have a design each: see [Static pages](/static-pages).
 
 ## Front page
 
@@ -30,7 +30,7 @@ If **Force login** is on, visitors who are not logged in are sent to the login p
 
 ## Login page
 
-Prints in the left panel of Moodle's split screen login, in place of Boost's welcome panel, on the login page and the other pages of the login flow. A [hero](/docs/blocks/hero) stretches to fill the panel, so a design with a single hero and a background image covers it. Like Boost's panel, it is hidden on small screens.
+Prints in the left panel of Moodle's split screen login, in place of Boost's welcome panel, on the login page and the other pages of the login flow. A [hero](/blocks/hero) stretches to fill the panel, so a design with a single hero and a background image covers it. Like Boost's panel, it is hidden on small screens.
 
 <!-- screenshot: zone-login.png, the login page with a login zone design (a hero with a background image) in the left panel -->
 ::: info Screenshot pending
@@ -41,7 +41,7 @@ The login page with a design in its left panel.
 
 Prints at the top of the Dashboard of every user, above their own blocks. It is not shown on the **My courses** page. The Dashboard has to be on (**Enable Dashboard**, in **Site administration > Appearance > Navigation**); the editor warns you when it is off.
 
-A [courses](/docs/blocks/courses) block set to **Courses of the person looking at the page** shows each user their own courses here.
+A [courses](/blocks/courses) block set to **Courses of the person looking at the page** shows each user their own courses here.
 
 ## Header and footer
 
@@ -53,7 +53,7 @@ Both span the whole width of the window. While the header is on screen, open dra
 
 One design for every course, printed at the top of the main page of each course, above the course content, which stays as Moodle draws it. It is not shown on the pages of activities or of a single section.
 
-The course zone is the only one that takes the [course header](/docs/blocks/courseheader) block, which shows the category, the name, the teachers and the progress of the course the visitor is in.
+The course zone is the only one that takes the [course header](/blocks/courseheader) block, which shows the category, the name, the teachers and the progress of the course the visitor is in.
 
 ## Error page
 

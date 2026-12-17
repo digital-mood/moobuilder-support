@@ -18,7 +18,7 @@ The Global styles view with its sample components.
 
 **Brand colour**: buttons, links and every other place Moodle uses its brand colour. Until you choose one, the site keeps the default colour of the theme (**Use the default colour** goes back to it). Text over the brand colour turns black or white, whichever reads better. If the colour is too light for links on a white background, the editor warns you.
 
-**Secondary colour**: a second colour for your designs. A block can take it, or the brand colour, as its background, and a [button](/docs/blocks/button) as its look. Until you choose one it is the same as the brand colour (**Use the brand colour** goes back to that). Blocks that use either colour follow it when it changes.
+**Secondary colour**: a second colour for your designs. A block can take it, or the brand colour, as its background, and a [button](/blocks/button) as its look. Until you choose one it is the same as the brand colour (**Use the brand colour** goes back to that). Blocks that use either colour follow it when it changes.
 
 The secondary colour is a colour of mooBuilder's designs. Moodle's own grey buttons, such as **Cancel**, keep their look.
 
@@ -51,7 +51,7 @@ The preview shows your choices on a few sample components: a heading, a text wit
 After **Purge all caches**, Moodle serves its precompiled CSS, with the default look of Boost, to the first pages while it rebuilds the theme CSS. The look of your global styles comes back once that is done.
 :::
 
-The global styles can be exported and imported on their own, from the **Import and export** button of their top bar, or with everything else. See [Import, export and design packs](/docs/import-export).
+The global styles can be exported and imported on their own, from the **Import and export** button of their top bar, or with everything else. See [Import, export and design packs](/import-export).
 
 ## Dark mode
 

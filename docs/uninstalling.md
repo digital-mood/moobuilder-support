@@ -27,8 +27,8 @@ Uninstalling mooBuilder deletes every design, static page, global style and imag
 
 mooBuilder also removes what Moodle would leave behind:
 
-- The file the [maintenance page](/docs/zones#maintenance-page) reads, `theme_moobuilder/maintenance.html` in the data folder of the site (`moodledata`), and that folder when nothing else is in it.
-- The editor preference of each admin who expanded or collapsed its navigation (`theme_moobuilder_sidenav`, see [Privacy](/docs/privacy)).
+- The file the [maintenance page](/zones#maintenance-page) reads, `theme_moobuilder/maintenance.html` in the data folder of the site (`moodledata`), and that folder when nothing else is in it.
+- The editor preference of each admin who expanded or collapsed its navigation (`theme_moobuilder_sidenav`, see [Privacy](/privacy)).
 
 ## What stays
 

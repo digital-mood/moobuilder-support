@@ -16,11 +16,11 @@ The Design tab of a block with a background colour and a background image.
 
 **Background colour** gives the block a background:
 
-- **Brand colour** and **Secondary colour** follow the [global styles](/docs/global-styles) (**Follows the global styles.**). Change the colour there and every block that uses it changes with it.
+- **Brand colour** and **Secondary colour** follow the [global styles](/global-styles) (**Follows the global styles.**). Change the colour there and every block that uses it changes with it.
 - **Other colour** is any colour you pick.
 - **Remove the background colour** goes back to none.
 
-The text of the block turns white or dark, whichever reads better on the colour you choose. In [dark mode](/docs/global-styles#dark-mode) the brand and secondary backgrounds keep the colours of the global styles.
+The text of the block turns white or dark, whichever reads better on the colour you choose. In [dark mode](/global-styles#dark-mode) the brand and secondary backgrounds keep the colours of the global styles.
 
 ## Background image
 
@@ -42,10 +42,10 @@ Adding, changing or removing the image is a step of its own for **Undo**. A dupl
 
 ## Alignment
 
-**Alignment**: **Default** (as the block comes), **Left**, **Centre** or **Right**. It aligns the content of the block; a [button](/docs/blocks/button) block, for example, is placed by it.
+**Alignment**: **Default** (as the block comes), **Left**, **Centre** or **Right**. It aligns the content of the block; a [button](/blocks/button) block, for example, is placed by it.
 
 ## Width
 
 **Width**: **Default** (same as the page content), **Narrow** or **Full width**.
 
-On pages with a limited width (a course, the dashboard, the site Home page), Moodle shows an open drawer, such as the course index or the blocks drawer, as a card beside the content column. With a drawer open, the content zones (front page, dashboard, course, error) take the width of the content column, and a full width block spans that column. With the drawers closed they span the whole width. The header and footer zones always span the whole width. See [Zones](/docs/zones).
+On pages with a limited width (a course, the dashboard, the site Home page), Moodle shows an open drawer, such as the course index or the blocks drawer, as a card beside the content column. With a drawer open, the content zones (front page, dashboard, course, error) take the width of the content column, and a full width block spans that column. With the drawers closed they span the whole width. The header and footer zones always span the whole width. See [Zones](/zones).

@@ -73,4 +73,4 @@ A page shows its published design in Moodle's standard layout, with the header a
 
 ## Pages and import or export
 
-**Download everything**, in the [import and export](/docs/import-export) dialogue, carries the published static pages, by their address, with their settings. Importing one saves its design as the draft of the page with that address, or creates the page with the settings of the file. Cohorts of a restricted page travel by id number.
+**Download everything**, in the [import and export](/import-export) dialogue, carries the published static pages, by their address, with their settings. Importing one saves its design as the draft of the page with that address, or creates the page with the settings of the file. Cohorts of a restricted page travel by id number.

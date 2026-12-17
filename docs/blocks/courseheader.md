@@ -38,4 +38,4 @@ In the editor preview there is no course, so the block shows example values (**C
 ## Notes
 
 - The **Introduction** template of the course zone gives the block the brand colour as background. Its colours follow the text colour of the block, so it reads well on any background.
-- If the block is hidden from a visitor by its [visibility](/docs/visibility), Moodle's own course heading shows for that visitor.
+- If the block is hidden from a visitor by its [visibility](/visibility), Moodle's own course heading shows for that visitor.

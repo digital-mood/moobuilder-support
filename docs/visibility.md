@@ -27,6 +27,6 @@ The Visibility tab with one role chosen.
 
 - The visibility is applied each time a page is displayed, never when the design is saved. A change of a user's roles or cohorts takes effect on the next page they open.
 - If a role or cohort you chose is deleted later, it matches nobody. The editor shows it as **Deleted, matches nobody** so you can remove it.
-- The [maintenance page](/docs/zones#maintenance-page) is rendered once, as a visitor without a session sees it. Blocks hidden from guests, or limited to roles or cohorts, never show there.
-- When a design moves to another site with [import](/docs/import-export), roles travel by their short name and cohorts by their id number. The ones the other site does not have are removed from the blocks and listed.
-- Visibility hides a block, it does not protect content. To restrict a whole page, use the access setting of a [static page](/docs/static-pages).
+- The [maintenance page](/zones#maintenance-page) is rendered once, as a visitor without a session sees it. Blocks hidden from guests, or limited to roles or cohorts, never show there.
+- When a design moves to another site with [import](/import-export), roles travel by their short name and cohorts by their id number. The ones the other site does not have are removed from the blocks and listed.
+- Visibility hides a block, it does not protect content. To restrict a whole page, use the access setting of a [static page](/static-pages).

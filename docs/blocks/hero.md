@@ -23,7 +23,7 @@ A hero block with a background image, title, subtitle and button.
 
 The button only shows when it has both a label and a link. The title, the subtitle and the button label can be edited right in the preview.
 
-The background image of a hero is set in the [design options](/docs/design-options), like that of any block, with the layer that keeps the text readable.
+The background image of a hero is set in the [design options](/design-options), like that of any block, with the layer that keeps the text readable.
 
 ## Zones
 

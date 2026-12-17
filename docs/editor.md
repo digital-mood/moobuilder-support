@@ -21,7 +21,7 @@ The whole editor with its five areas: navigation, top bar, block list, preview a
 The navigation at the left chooses what you edit. It has three groups:
 
 - **Site**: the zones of the site, **Front page**, **Login page**, **Dashboard**, **Header**, **Footer** and **Course**.
-- **Pages**: **System pages** (the **Error page** and the **Maintenance page**, with a selector above the block list to switch between the two) and **Pages**, the list of your [static pages](/docs/static-pages).
+- **Pages**: **System pages** (the **Error page** and the **Maintenance page**, with a selector above the block list to switch between the two) and **Pages**, the list of your [static pages](/static-pages).
 - **Design**: **Global styles**.
 
 Following a link loads that view. The **Menu** button at the start of the top bar expands or collapses the navigation. Collapsed, it shows only the icons, with the name of each link as a tooltip. Your choice is remembered for you, in every view, until you change it. Before you choose, the views with a block list open it collapsed and the list of pages opens it expanded. In a narrow window the navigation is hidden and the **Menu** button opens it over the content; Escape or a click outside closes it.
@@ -35,7 +35,7 @@ From left to right:
 | **Menu** | Expands or collapses the navigation. |
 | Status | Tells you what you are looking at: **Published** (everything is published, this is what visitors see), **Draft saved** (visitors still see the published version), **Saving...** or **Not saved** (your latest changes could not be saved). |
 | **Undo** and **Redo** | Go back and forward through up to 50 changes. Keyboard: Ctrl+Z and Ctrl+Shift+Z (Cmd on a Mac). A burst of typing counts as one change. |
-| **Import and export** | Opens the [import and export](/docs/import-export) dialogue. Zones and global styles only: a static page has no such button, and travels with **Download everything**. |
+| **Import and export** | Opens the [import and export](/import-export) dialogue. Zones and global styles only: a static page has no such button, and travels with **Download everything**. |
 | **Desktop width** and **Phone width** | The width of the preview. At phone width the preview is drawn in a 390 pixel frame, so the styles for small screens apply. Media players do not start inside it. |
 | **Discard draft** | Throws the draft away. See [Discard and undo](#discard-and-undo). |
 | **Publish** | Makes the draft live. |
@@ -53,8 +53,8 @@ The column at the left of the preview lists the blocks of the zone in the order 
 
 **Add block** opens **Add a block**, with two tabs:
 
-- **Block types**: the [block types](/docs/blocks/) the zone takes. Not every block goes in every zone: the error and maintenance pages take no block that reads data of the site, and the course header goes only in the course zone.
-- **Saved blocks**: the [blocks you saved](/docs/saved-blocks) whose type the zone takes. **Insert block** adds a copy.
+- **Block types**: the [block types](/blocks/) the zone takes. Not every block goes in every zone: the error and maintenance pages take no block that reads data of the site, and the course header goes only in the course zone.
+- **Saved blocks**: the [blocks you saved](/saved-blocks) whose type the zone takes. **Insert block** adds a copy.
 
 <!-- screenshot: add-block.png, the Add a block dialogue with the Block types tab open -->
 ::: info Screenshot pending
@@ -63,7 +63,7 @@ The Add a block dialogue with the Block types tab.
 
 ## Preview
 
-The preview is rendered by the server with the same templates the site uses, a moment after each change. It always shows every block, whatever its [visibility](/docs/visibility).
+The preview is rendered by the server with the same templates the site uses, a moment after each change. It always shows every block, whatever its [visibility](/visibility).
 
 - Clicking a block selects it.
 - Clicking a one line text (a title, a button label, the name in a testimonial, the question of a frequently asked question...) edits it right there. Enter or a click elsewhere keeps the text, Escape gives the previous text back, a paste is kept as one line of plain text, and **Undo** takes it back. The field in the panel follows as you type.
@@ -75,9 +75,9 @@ The top bar stays at the top while the page scrolls and, on wide screens, so doe
 
 The panel at the right shows the settings of the selected block in three tabs:
 
-- **Content**: the settings of the block type, described on the page of each [block](/docs/blocks/). At its end, **Save this block** keeps the block to reuse it.
-- **Design**: the [design options](/docs/design-options) every block has: background colour and image, space above and below, alignment and width.
-- **Visibility**: [who can see this block](/docs/visibility).
+- **Content**: the settings of the block type, described on the page of each [block](/blocks/). At its end, **Save this block** keeps the block to reuse it.
+- **Design**: the [design options](/design-options) every block has: background colour and image, space above and below, alignment and width.
+- **Visibility**: [who can see this block](/visibility).
 
 Lists inside a block (the columns of a columns block, the cards of a cards block, the questions of a frequently asked questions block...) have **Add another** and **Remove**, and are reordered by their handle or their arrows. Each type has its own maximum.
 

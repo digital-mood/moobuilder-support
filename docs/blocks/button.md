@@ -28,5 +28,5 @@ Every zone and every static page.
 
 ## Notes
 
-- The **Alignment** of the [design options](/docs/design-options) places the button: left, centre or right.
-- **Brand colour** and **Secondary colour** follow the [global styles](/docs/global-styles), so the button changes when you change them.
+- The **Alignment** of the [design options](/design-options) places the button: left, centre or right.
+- **Brand colour** and **Secondary colour** follow the [global styles](/global-styles), so the button changes when you change them.

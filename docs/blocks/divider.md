@@ -24,5 +24,5 @@ Every zone and every static page.
 
 ## Notes
 
-- The short bar is centred unless the **Alignment** of the [design options](/docs/design-options) says otherwise.
+- The short bar is centred unless the **Alignment** of the [design options](/design-options) says otherwise.
 - **Space above and below** and **Width** in the design options change the size of the divider like any block.

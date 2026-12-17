@@ -30,4 +30,4 @@ Every zone and every static page.
 - The size limit is the upload limit of the site, and uploads go through the antivirus scanners the site has enabled. SVG files are not accepted.
 - Uploading an image with the same content as one already stored reuses the stored file.
 - Images are served without login, because the pages that show them can be public.
-- To put an image behind other content, use the background image of the [design options](/docs/design-options) instead.
+- To put an image behind other content, use the background image of the [design options](/design-options) instead.

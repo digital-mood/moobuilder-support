@@ -12,7 +12,7 @@ description: What a Moodle site needs to run mooBuilder, how to install the them
 | Moodle | **5.3 LTS** | The version mooBuilder is built for. Moodle 4.x is not supported: mooBuilder uses the Bootstrap 5 interface and the `public` folder layout of Moodle 5.3. |
 | Parent theme | Boost | Boost is part of Moodle core. mooBuilder is a child theme of Boost and needs it installed. |
 | PHP | 8.3 or later | As Moodle 5.3 requires, with `max_input_vars` at 5000 or more. |
-| Database | PostgreSQL 17 or MariaDB 11.4 | The minimums Moodle 5.3 requires. mooBuilder adds one table, for the [static pages](/docs/static-pages). |
+| Database | PostgreSQL 17 or MariaDB 11.4 | The minimums Moodle 5.3 requires. mooBuilder adds one table, for the [static pages](/static-pages). |
 
 These are Moodle's own requirements: mooBuilder asks for nothing beyond them. It needs no extra PHP extension, no Composer step and no outbound connection. Fonts and images you upload are stored on your site and served from it.
 
@@ -36,7 +36,7 @@ Place the `moobuilder` folder itself in `public/theme/`. A symbolic link to a fo
 1. Go to **Site administration > Appearance > Themes**.
 2. Select **mooBuilder**.
 
-Right after activation the site looks the same as with Boost. mooBuilder keeps its own configuration: settings saved in the Boost settings form (preset, brand colour, background images, raw SCSS) do not apply while mooBuilder is the active theme. Set the colours, fonts and corners in the [global styles](/docs/global-styles) instead.
+Right after activation the site looks the same as with Boost. mooBuilder keeps its own configuration: settings saved in the Boost settings form (preset, brand colour, background images, raw SCSS) do not apply while mooBuilder is the active theme. Set the colours, fonts and corners in the [global styles](/global-styles) instead.
 
 The editor works even when mooBuilder is not the active theme, so you can prepare designs before switching. It warns you that nothing is displayed on the site until you select the theme.
 
@@ -54,4 +54,4 @@ The editor warns you when the Home page is off, and also when the Dashboard is o
 - A scheduled task, **Delete the images that no mooBuilder design uses**, that runs daily and removes images no design or draft uses any more, once they are more than a day old.
 - A set of web services that only the editor calls, all restricted to people with the `moodle/site:config` capability.
 
-Next: [First steps](/docs/getting-started).
+Next: [First steps](/getting-started).

@@ -5,23 +5,23 @@ description: The thirteen block types of mooBuilder, what each one shows and whi
 
 # Blocks
 
-A design is an ordered list of blocks. mooBuilder has thirteen block types. Each one has its own settings in the **Content** tab, and they all share the [design options](/docs/design-options) and the [visibility](/docs/visibility) settings.
+A design is an ordered list of blocks. mooBuilder has thirteen block types. Each one has its own settings in the **Content** tab, and they all share the [design options](/design-options) and the [visibility](/visibility) settings.
 
 | Block | What it shows |
 |---|---|
-| [Hero](/docs/blocks/hero) | A large title, a subtitle and a button |
-| [Text](/docs/blocks/text) | Free HTML content |
-| [Image](/docs/blocks/image) | One image with its alternative text and a caption |
-| [Columns](/docs/blocks/columns) | Up to four columns, each with a title and HTML content |
-| [Courses](/docs/blocks/courses) | Cards of courses of the site, a category, the visitor's own courses, or courses you choose |
-| [Course header](/docs/blocks/courseheader) | The category, name, teachers, activities and progress of the current course |
-| [Button](/docs/blocks/button) | A single call to action |
-| [Cards](/docs/blocks/cards) | Up to six cards, each with an image, a title, a short text and a link |
-| [Video](/docs/blocks/video) | A video played by the media players of the site |
-| [Frequently asked questions](/docs/blocks/faq) | Up to ten questions that open their answer |
-| [Testimonials](/docs/blocks/testimonials) | Up to six quotes, each with a name, a role and a photo |
-| [Stats](/docs/blocks/stats) | Up to six figures, each with a label |
-| [Divider](/docs/blocks/divider) | A line, a short bar or a blank space |
+| [Hero](/blocks/hero) | A large title, a subtitle and a button |
+| [Text](/blocks/text) | Free HTML content |
+| [Image](/blocks/image) | One image with its alternative text and a caption |
+| [Columns](/blocks/columns) | Up to four columns, each with a title and HTML content |
+| [Courses](/blocks/courses) | Cards of courses of the site, a category, the visitor's own courses, or courses you choose |
+| [Course header](/blocks/courseheader) | The category, name, teachers, activities and progress of the current course |
+| [Button](/blocks/button) | A single call to action |
+| [Cards](/blocks/cards) | Up to six cards, each with an image, a title, a short text and a link |
+| [Video](/blocks/video) | A video played by the media players of the site |
+| [Frequently asked questions](/blocks/faq) | Up to ten questions that open their answer |
+| [Testimonials](/blocks/testimonials) | Up to six quotes, each with a name, a role and a photo |
+| [Stats](/blocks/stats) | Up to six figures, each with a label |
+| [Divider](/blocks/divider) | A line, a short bar or a blank space |
 
 ## Which zones take which blocks
 
@@ -36,7 +36,7 @@ Most blocks go anywhere. Two rules limit them:
 | Course header | No | Yes | No | No |
 | Every other block | Yes | Yes | Yes | Yes |
 
-**Add block** only offers the types the zone takes. A design with a block its zone does not take is refused, also on [import](/docs/import-export).
+**Add block** only offers the types the zone takes. A design with a block its zone does not take is refused, also on [import](/import-export).
 
 ## Grids that follow the block
 

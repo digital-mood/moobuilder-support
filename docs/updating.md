@@ -11,7 +11,7 @@ Updating mooBuilder keeps everything you built: designs and their drafts, static
 
 - Check that the new version supports your version of Moodle.
 - Back up your site, as for any plugin update.
-- Optionally, export everything from the editor (**Import and export** > **Download everything**). The file holds the published designs, static pages and global styles, with their images and fonts. See [Import, export and design packs](/docs/import-export).
+- Optionally, export everything from the editor (**Import and export** > **Download everything**). The file holds the published designs, static pages and global styles, with their images and fonts. See [Import, export and design packs](/import-export).
 
 ## Update from the zip
 
@@ -29,7 +29,7 @@ Moodle does not allow going back to an older version of a plugin. To return to a
 - Database changes, such as the table of the static pages, are applied.
 - Moodle rebuilds the theme CSS. Until that is done, the first pages may show the default look of Boost.
 
-The [maintenance page](/docs/zones#maintenance-page) is not rendered again by an update, only when its design is published. To bring it in line with a new version, publish its design again.
+The [maintenance page](/zones#maintenance-page) is not rendered again by an update, only when its design is published. To bring it in line with a new version, publish its design again.
 
 ## After the update
 

@@ -26,5 +26,5 @@ Every zone and every static page.
 
 ## Notes
 
-- Each column is at least 220 pixels wide. When the block is too narrow for all of them, it takes fewer columns, down to one. See [grids that follow the block](/docs/blocks/#grids-that-follow-the-block).
+- Each column is at least 220 pixels wide. When the block is too narrow for all of them, it takes fewer columns, down to one. See [grids that follow the block](/blocks/#grids-that-follow-the-block).
 - The **Links** template of the footer zone is built with a columns block.

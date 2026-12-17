@@ -30,7 +30,7 @@ What a file contains:
 | Global styles | The published styles. |
 | Images and uploaded fonts | The ones the designs and styles use, inside the file. |
 
-[Saved blocks](/docs/saved-blocks) are not exported.
+[Saved blocks](/saved-blocks) are not exported.
 
 ## Import
 
@@ -83,7 +83,7 @@ The script prints one line for each zone, page and the styles it imported, and a
 
 ## Design packs
 
-A design pack gives every zone a design and sets the global styles at once. mooBuilder comes with three: **University**, **Company academy** and **Community school**. See [First steps](/docs/getting-started) for what each one brings.
+A design pack gives every zone a design and sets the global styles at once. mooBuilder comes with three: **University**, **Company academy** and **Community school**. See [First steps](/getting-started) for what each one brings.
 
 - While no zone of the site has a design, the editor offers **Start the whole site from a design pack**.
 - At any time, select **Design packs** in the import and export dialogue.
