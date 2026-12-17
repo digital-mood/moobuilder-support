@@ -1,0 +1,81 @@
+---
+title: Changelog
+description: Public release notes for mooBuilder, the changes that matter to site administrators, with upgrade notes where an upgrade needs action.
+---
+
+# Changelog
+
+Public release notes for mooBuilder.
+
+These notes cover the changes that are visible to site administrators and visitors. See
+[Updating](/updating) for how to install a new version.
+
+::: info Where this changelog starts
+The public changelog starts at **0.2.0**. Earlier releases are not listed here.
+:::
+
+<!-- Add new releases directly below this line, newest first, with the same headings. -->
+
+## Unreleased
+
+### Added
+
+- **Import and delete designs from the command line.** The theme now comes with
+  `cli/import_design.php`: import an export file as drafts, or publish it straight away with
+  `--publish`, and delete the design of a zone with `--delete --zone=<zone>`. See
+  [From the command line](/import-export#from-the-command-line).
+
+### Changed
+
+- **Uninstalling leaves nothing behind.** Besides what Moodle removes, uninstalling now deletes
+  the stored maintenance page and the editor navigation preference of each admin. See
+  [Uninstalling](/uninstalling).
+
+## 0.3.0 (2026-12-17)
+
+### Added
+
+- **Course zone and the course header block.** One design printed at the top of the main page of
+  every course. The [course header](/blocks/courseheader) block shows the category, the name,
+  the teachers, the number of activities and the progress of the course being viewed.
+- **Error and maintenance pages.** Two new zones, under **System pages**: one above Moodle's error
+  message and page not found, one on the maintenance page. See [Zones](/zones).
+- **Static pages.** Standalone pages built with blocks, with their own address, access rules and
+  search engine setting. See [Static pages](/static-pages).
+- **Import and export.** Move the published designs, static pages and global styles, with their
+  images and fonts, between sites as one file. An import is always saved as drafts. See
+  [Import, export and design packs](/import-export).
+- **Design packs.** Three packs (University, Company academy, Community school) give every zone a
+  design and set the global styles at once, as drafts.
+- **Edit texts on the preview.** Click a one line text, such as a title or a button label, and
+  type it right there.
+
+### Changed
+
+- **Grids keep rows of the same length only when it costs at most one row.** Otherwise every
+  column that fits is used and the last row stays short.
+- **An uploaded image with the same content as a stored one is reused** instead of being stored
+  twice.
+
+## 0.2.0 (2026-12-17)
+
+### Added
+
+- **A new look for the editor**, full screen, with **Back to Moodle** in its top bar and a
+  **mooBuilder** link in the primary navigation of Moodle for the admins who can use it.
+- **Starter templates** for every zone that has no blocks yet. See [First steps](/getting-started).
+- **Visibility by role and cohort**, besides logged in users and guests. See
+  [Block visibility](/visibility).
+- **Saved blocks**: keep a block and insert a copy of it in any zone. See
+  [Saved blocks](/saved-blocks).
+- **Dark mode**: zones and blocks follow the colour mode of Boost. See
+  [Dark mode](/global-styles#dark-mode).
+- **Three block types**: [Testimonials](/blocks/testimonials), [Stats](/blocks/stats) and
+  [Divider](/blocks/divider).
+- **Undo a discard**: **Discard draft** acts at once and shows a notice with **Undo**. See
+  [Discard and undo](/editor#discard-and-undo).
+
+### Changed
+
+- **Grids follow the width of the block**, not of the window. See
+  [Grids that follow the block](/blocks/#grids-that-follow-the-block).
