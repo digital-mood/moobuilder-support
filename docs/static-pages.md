@@ -1,0 +1,76 @@
+---
+title: Static pages
+description: Build standalone pages with mooBuilder blocks, such as an about page, a contact page or a legal notice, with their own address, access and search engine settings.
+---
+
+# Static pages
+
+Static pages are standalone pages built with blocks: an about page, a contact page, a legal notice, a campaign landing. Each one has its own address on your site, keeps the header and footer zones of the site, and is published on its own.
+
+## The list of pages
+
+Open **Pages** in the navigation of the editor. The list shows, for each page, its **Title**, its **Address**, **Who sees it**, its **Status** and when it was **Updated**, with these **Actions**:
+
+- **View page** opens the page on the site.
+- **Duplicate** copies the page, with its design as a draft, under the title "(copy)" and a new address.
+- **Delete** deletes the page and its designs, after you confirm. Visitors who open its address then find nothing. This cannot be undone.
+
+The **Status** is **Draft** (never published), **Published**, or **Unpublished changes** (published, with a draft that differs).
+
+**New page** asks for a title and makes the address from it. You can change both later, in the settings of the page. **Create page** creates it and opens it.
+
+<!-- screenshot: pages-list.png, the Pages view with three pages in different states and the New page button -->
+::: info Screenshot pending
+The list of static pages.
+:::
+
+## Editing a page
+
+Opening a page edits its design like a zone, with the same automatic draft, **Publish** and **Discard draft**. It takes every block type except the course header. An empty page offers the **About page** template.
+
+While no block is selected, the panel shows the **Page settings**. They apply at once: only the design waits for **Publish**.
+
+| Setting | What it does |
+|---|---|
+| **Title** | Shown in the browser tab and in search results. Required. |
+| **Address** | Lower case letters, numbers and hyphens, with no hyphen at the start or the end. Unique: two pages cannot share an address. The field shows the full address on your site. |
+| **Who sees it** | **Everyone**, **Logged in** or **Restricted**. See below. |
+| **Show in search engines** | Turn it off for pages that are not for the public: the page then asks search engines not to index it. |
+| **Description** | One sentence for search results. |
+
+<!-- screenshot: page-settings.png, the editor of a static page with no block selected and the Page settings in the panel -->
+::: info Screenshot pending
+The editor of a static page with its Page settings.
+:::
+
+## Who sees a page
+
+| Choice | Who sees the page |
+|---|---|
+| **Everyone** | Every visitor, logged in or not. If the site forces login, visitors have to log in first, as for any page of the site. |
+| **Logged in** | People who are logged in with an account. Visitors who are not logged in are asked to log in first; the guest user does not see the page. |
+| **Restricted** | Members of any of the system cohorts you choose. With none chosen, only the admins who build the pages see it. |
+
+The admins who build the pages (people with `moodle/site:config`) see every page. A logged in visitor who is not allowed to see a page gets the message **This page is not available to you.**
+
+## The address of a page
+
+Every page is served by Moodle's router. Its address depends on how your site is set up:
+
+- When the web server sends every unknown address to Moodle's router (the router is configured), the address is `https://your-site/theme_moobuilder/page/<address>`.
+- Otherwise it goes through `r.php`: `https://your-site/r.php/theme_moobuilder/page/<address>`.
+
+You do not need to work this out: the **Address** field and **View page** always use the real address of your site. If you configure the router later, the addresses change to the shorter form.
+
+## What visitors see
+
+A page shows its published design in Moodle's standard layout, with the header and footer zones of the site and the page title in the breadcrumbs.
+
+- An address that matches no page shows Moodle's page not found.
+- A page that was never published also shows page not found to visitors. The admins who build the pages see its draft there, to check it.
+- Once a page is published, everybody sees the published design, admins included. Changes wait in the draft until you publish again.
+- The admins who build the pages also see a bar above the page with its state and an **Edit page** link.
+
+## Pages and import or export
+
+**Download everything**, in the [import and export](/docs/import-export) dialogue, carries the published static pages, by their address, with their settings. Importing one saves its design as the draft of the page with that address, or creates the page with the settings of the file. Cohorts of a restricted page travel by id number.
