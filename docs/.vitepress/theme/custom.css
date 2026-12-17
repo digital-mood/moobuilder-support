@@ -38,3 +38,11 @@ html.dark {
   outline: 2px solid var(--mb-color-border-focus);
   outline-offset: 2px;
 }
+
+/* The navigation bar does not fit every link between 768 and 1279 px: Report a Bug and Feature Request,
+   also in the Help menu, show in the bar from 1280 px up. */
+@media (max-width: 1279px) {
+  .VPNavBarMenu > a[href*="/issues/new"] {
+    display: none;
+  }
+}

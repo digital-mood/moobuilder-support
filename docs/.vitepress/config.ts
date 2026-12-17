@@ -132,9 +132,16 @@ export default defineConfig({
         text: 'Help',
         items: [
           { items: help },
+          {
+            items: [
+              { text: 'Report a Bug', link: `${repo}/issues/new?template=bug_report.yml` },
+              { text: 'Feature Request', link: `${repo}/issues/new?template=feature_request.yml` }
+            ]
+          },
           { items: [{ text: 'mooBuilder website', link: productUrl }] }
         ]
       },
+      // In the bar only from 1280 px up (custom.css): below, they are in the Help menu.
       { text: 'Report a Bug', link: `${repo}/issues/new?template=bug_report.yml` },
       { text: 'Feature Request', link: `${repo}/issues/new?template=feature_request.yml` }
     ],
