@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Getting started",
+    "items": [
+      { "text": "Overview", "link": "/docs/" },
+      { "text": "Requirements and installation", "link": "/docs/installation" },
+      { "text": "First steps", "link": "/docs/getting-started" }
+    ]
+  },
+  {
+    "text": "Using the editor",
+    "items": [
+      { "text": "The editor", "link": "/docs/editor" },
+      { "text": "Design options", "link": "/docs/design-options" },
+      { "text": "Block visibility", "link": "/docs/visibility" },
+      { "text": "Saved blocks", "link": "/docs/saved-blocks" }
+    ]
+  },
+  {
+    "text": "Blocks",
+    "items": [
+      { "text": "All blocks", "link": "/docs/blocks/" },
+      { "text": "Hero", "link": "/docs/blocks/hero" },
+      { "text": "Text", "link": "/docs/blocks/text" },
+      { "text": "Image", "link": "/docs/blocks/image" },
+      { "text": "Columns", "link": "/docs/blocks/columns" },
+      { "text": "Courses", "link": "/docs/blocks/courses" },
+      { "text": "Course header", "link": "/docs/blocks/courseheader" },
+      { "text": "Button", "link": "/docs/blocks/button" },
+      { "text": "Cards", "link": "/docs/blocks/cards" },
+      { "text": "Video", "link": "/docs/blocks/video" },
+      { "text": "Frequently asked questions", "link": "/docs/blocks/faq" },
+      { "text": "Testimonials", "link": "/docs/blocks/testimonials" },
+      { "text": "Stats", "link": "/docs/blocks/stats" },
+      { "text": "Divider", "link": "/docs/blocks/divider" }
+    ]
+  },
+  {
+    "text": "Zones and pages",
+    "items": [
+      { "text": "Zones", "link": "/docs/zones" },
+      { "text": "Static pages", "link": "/docs/static-pages" }
+    ]
+  },
+  {
+    "text": "Design",
+    "items": [
+      { "text": "Global styles and dark mode", "link": "/docs/global-styles" },
+      { "text": "Import, export and design packs", "link": "/docs/import-export" }
+    ]
+  },
+  {
+    "text": "Administration",
+    "items": [
+      { "text": "Updating", "link": "/docs/updating" },
+      { "text": "Uninstalling", "link": "/docs/uninstalling" },
+      { "text": "Privacy", "link": "/docs/privacy" }
+    ]
+  },
+  {
+    "text": "Help",
+    "items": [
+      { "text": "FAQ", "link": "/docs/faq" }
+    ]
+  }
+]
