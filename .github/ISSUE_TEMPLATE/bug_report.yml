@@ -1,0 +1,148 @@
+name: Bug report
+description: Report something in mooBuilder that is not working as expected.
+title: "[Bug]: "
+labels: ["bug", "needs-info"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+
+        > **This issue will be public.** Do **not** include passwords, API keys, access tokens,
+        > personal data, real user names or emails, internal hostnames or database dumps.
+        > If you paste logs, sanitize them first (remove tokens, emails, hostnames and IDs).
+
+  - type: input
+    id: moobuilder-version
+    attributes:
+      label: mooBuilder version
+      description: From Site administration → Plugins → Plugins overview (`theme_moobuilder`).
+      placeholder: "e.g. 0.3.0"
+    validations:
+      required: true
+
+  - type: input
+    id: moodle-version
+    attributes:
+      label: Moodle version
+      description: mooBuilder supports Moodle 5.3 LTS.
+      placeholder: "e.g. 5.3"
+    validations:
+      required: true
+
+  - type: input
+    id: php-version
+    attributes:
+      label: PHP version
+      placeholder: "e.g. 8.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options:
+        - PostgreSQL
+        - MariaDB
+        - MySQL
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      description: Name and version, if the issue is in the editor or in how a page looks.
+      placeholder: "e.g. Chrome 129, Firefox 130, Safari 18"
+
+  - type: dropdown
+    id: zone
+    attributes:
+      label: Zone or page
+      description: Where the problem happens.
+      options:
+        - Front page
+        - Login page
+        - Dashboard
+        - Header
+        - Footer
+        - Course
+        - Error page
+        - Maintenance page
+        - Static page
+        - Global styles
+        - Import and export
+        - The editor in general
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: block
+    attributes:
+      label: Block type
+      description: The block type involved, if any.
+      placeholder: "e.g. Hero, Courses, Cards"
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where do you see it?
+      options:
+        - In the editor
+        - On the published site
+        - Both
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happens instead. Include sanitized error messages if any.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Screenshots, a design file exported from the editor, sanitized logs or anything else that helps. Remove any sensitive data first.
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked the documentation and existing issues, and this bug has not been reported yet.
+          required: true
+        - label: This report contains no credentials, personal data or other sensitive information.
+          required: true

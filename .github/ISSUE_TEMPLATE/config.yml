@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://support.moobuilder.io
+    about: Read the mooBuilder documentation before opening an issue.
+  - name: Troubleshooting & FAQ
+    url: https://support.moobuilder.io/troubleshooting
+    about: Check known issues and frequently asked questions.
