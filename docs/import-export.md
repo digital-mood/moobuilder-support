@@ -76,7 +76,7 @@ php theme/moobuilder/cli/import_design.php --delete --zone=footer
 - `--file=<path>` imports an export file, or the design document of one zone. It goes through the same checks as an import in the editor. Everything the file holds (the designs of the zones and of the static pages, and the global styles) is saved as **drafts**, as with an import in the editor: what visitors see does not change until you publish it in the editor. Its images and fonts are stored either way. Use an absolute path: Moodle changes the working folder of its command line scripts.
 - `--publish`, with `--file`, publishes what the file holds instead of saving drafts, and removes the drafts it replaces. Published global styles reset the theme caches. Only the command line can publish an import directly.
 - `--zone=<zone>`, with `--file`, names the zone of a design document that does not say which zone it belongs to.
-- `--delete --zone=<zone>` deletes the published design of a zone and its draft, so the zone goes back to the default Boost output. Without `--zone` it deletes the front page zone. Static pages cannot be deleted from the command line: delete them in the **Pages** view.
+- `--delete --zone=<zone>` deletes the published design of a zone and its draft, so the zone goes back to the default Boost output. `--delete` always needs `--zone`: without it the script deletes nothing, shows its usage and stops with an error. Static pages cannot be deleted from the command line: delete them in the **Pages** view.
 - `--help` prints the options.
 
 The script prints one line for each zone, page and the styles it imported, and any warning, such as roles or cohorts the site does not have.
