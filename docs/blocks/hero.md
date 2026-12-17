@@ -7,10 +7,7 @@ description: The hero block of mooBuilder, a large title, a subtitle and a call 
 
 A hero is the large opening band of a page: a title, a subtitle and a button. It usually goes first on the front page or in the header, often with a background image.
 
-<!-- screenshot: block-hero.png, a hero on the front page with a background image, the dark layer, a title, a subtitle and a button -->
-::: info Screenshot pending
-A hero block with a background image, title, subtitle and button.
-:::
+<!-- screenshot: /images/block-hero.png | a hero on the front page with a background image, the dark layer, a title, a subtitle and a button -->
 
 ## Settings
 

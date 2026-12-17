@@ -7,10 +7,7 @@ description: The image block of mooBuilder, one image with its alternative text 
 
 An image block shows one image, centred, with an optional caption below it.
 
-<!-- screenshot: block-image.png, an image block with a caption, and its Content tab with the thumbnail of the image -->
-::: info Screenshot pending
-An image block with its caption.
-:::
+<!-- screenshot: /images/block-image.png | an image block with a caption, and its Content tab with the thumbnail of the image -->
 
 ## Settings
 

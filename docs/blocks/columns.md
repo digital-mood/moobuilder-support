@@ -7,10 +7,7 @@ description: The columns block of mooBuilder, up to four columns side by side, e
 
 A columns block sets up to four columns side by side, each with a title and free content. It works well for features, steps, or the links of a footer.
 
-<!-- screenshot: block-columns.png, a columns block with three columns in the footer zone -->
-::: info Screenshot pending
-A columns block with three columns.
-:::
+<!-- screenshot: /images/block-columns.png | a columns block with three columns in the footer zone -->
 
 ## Settings
 

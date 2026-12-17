@@ -18,10 +18,7 @@ Leave the role and cohort lists empty to set no limit (**Leave empty to show the
 
 A block is shown only when all its settings agree. For example, a block with **Logged in users** on, **Guests** off and the role Teacher chosen is shown only to logged in people who are teachers somewhere on the site.
 
-<!-- screenshot: visibility-tab.png, the Visibility tab of a block with Logged in users on, Guests off and one role chosen -->
-::: info Screenshot pending
-The Visibility tab with one role chosen.
-:::
+<!-- screenshot: /images/visibility-tab.png | the Visibility tab of a block with Logged in users on, Guests off and one role chosen -->
 
 ## Good to know
 

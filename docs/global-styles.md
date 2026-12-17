@@ -9,10 +9,7 @@ The global styles change the look of the whole site, not only the zones: Moodle'
 
 They work like a design: changes are saved as a draft on their own, the site keeps the published styles until you select **Publish**, and **Discard draft** goes back to what is published.
 
-<!-- screenshot: global-styles.png, the Global styles view with a custom brand colour, an uploaded font and the sample components in the preview -->
-::: info Screenshot pending
-The Global styles view with its sample components.
-:::
+<!-- screenshot: /images/global-styles.png | the Global styles view with a custom brand colour, an uploaded font and the sample components in the preview -->
 
 ## Colours
 
@@ -63,7 +60,4 @@ To offer a dark mode on your site, turn on **Enable colour modes** in the settin
 - The **Brand colour** and **Secondary colour** backgrounds keep the colours of the global styles in both modes.
 - A block with a custom background colour keeps that colour.
 
-<!-- screenshot: dark-mode.png, the same front page design in light mode and dark mode side by side -->
-::: info Screenshot pending
-A front page design in light and dark mode.
-:::
+<!-- screenshot: /images/dark-mode.png | the same front page design in light mode and dark mode side by side -->

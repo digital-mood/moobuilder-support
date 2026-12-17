@@ -7,10 +7,7 @@ description: The courses block of mooBuilder, cards of the courses of the site, 
 
 A courses block shows cards of courses: the image, the name and the category of each one, linking to the course.
 
-<!-- screenshot: block-courses.png, a courses block with a title and six course cards on two rows -->
-::: info Screenshot pending
-A courses block with six course cards.
-:::
+<!-- screenshot: /images/block-courses.png | a courses block with a title and six course cards on two rows -->
 
 ## Settings
 
