@@ -1,0 +1,40 @@
+/*
+ * Maps the default theme of VitePress onto the mooBuilder tokens.
+ * The --mb-* properties switch to their dark values under html.dark (tokens-dark.css).
+ */
+
+:root,
+html.dark {
+  --vp-font-family-base: var(--mb-font-family-sans);
+
+  --vp-c-brand-1: var(--mb-color-text-brand);
+  --vp-c-brand-2: var(--mb-color-bg-brand-hover);
+  --vp-c-brand-3: var(--mb-color-bg-brand);
+  --vp-c-brand-soft: color-mix(in srgb, var(--mb-violet-500) 14%, transparent);
+
+  --vp-button-brand-text: var(--mb-color-text-on-brand);
+  --vp-button-brand-bg: var(--mb-color-bg-brand);
+  --vp-button-brand-hover-text: var(--mb-color-text-on-brand);
+  --vp-button-brand-hover-bg: var(--mb-color-bg-brand-hover);
+  --vp-button-brand-active-text: var(--mb-color-text-on-brand);
+  --vp-button-brand-active-bg: var(--mb-color-bg-brand-hover);
+
+  --vp-c-bg: var(--mb-color-bg-surface);
+  --vp-c-bg-alt: var(--mb-color-bg-page);
+  --vp-c-bg-elv: var(--mb-color-bg-surface-raised);
+  --vp-c-bg-soft: var(--mb-color-bg-subtle);
+
+  --vp-c-text-1: var(--mb-color-text-primary);
+  --vp-c-text-2: var(--mb-color-text-secondary);
+  --vp-c-text-3: var(--mb-color-text-muted);
+
+  --vp-c-divider: var(--mb-color-border-default);
+  --vp-c-border: var(--mb-color-border-strong);
+  --vp-c-gutter: var(--mb-color-border-default);
+}
+
+/* A visible focus ring everywhere, in the focus colour of the tokens. */
+:focus-visible {
+  outline: 2px solid var(--mb-color-border-focus);
+  outline-offset: 2px;
+}

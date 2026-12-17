@@ -1,0 +1,257 @@
+/*
+ * mooBuilder design tokens.
+ * Source: Figma file vdqDlOYVK2z4VJOntEXOzv, collections Primitives, Color (Light and Dark), Spacing, Radius
+ * and Typography, exported on 2026-12-17. Generated file: change the tokens in Figma and export again.
+ *
+ * These are the tokens of the mooBuilder product (editor, landing and documentation). The brand colour of a
+ * site is still the one its admin picks in the global styles.
+ *
+ * Dark values follow the colour mode of Boost in Moodle 5.3, which sets data-bs-theme="dark" on the html tag.
+ */
+
+:root {
+  /* Primitives */
+  --mb-violet-50: #f4f1fe;
+  --mb-violet-100: #e9e3fd;
+  --mb-violet-200: #d3c7fb;
+  --mb-violet-300: #b5a1f7;
+  --mb-violet-400: #9477f0;
+  --mb-violet-500: #7a55e8;
+  --mb-violet-600: #6439db;
+  --mb-violet-700: #5229bd;
+  --mb-violet-800: #411f96;
+  --mb-violet-900: #2e1670;
+  --mb-blue-100: #e8f0fe;
+  --mb-blue-300: #a6c3ec;
+  --mb-blue-400: #4d86d6;
+  --mb-blue-600: #1d61c2;
+  --mb-blue-700: #154b97;
+  --mb-blue-900: #0b2f63;
+  --mb-slate-0: #ffffff;
+  --mb-slate-50: #f8fafc;
+  --mb-slate-100: #f1f5f9;
+  --mb-slate-200: #e2e8f0;
+  --mb-slate-300: #cbd5e1;
+  --mb-slate-400: #94a3b8;
+  --mb-slate-450: #7f8da1;
+  --mb-slate-500: #64748b;
+  --mb-slate-550: #5b6779;
+  --mb-slate-600: #475569;
+  --mb-slate-700: #334155;
+  --mb-slate-800: #1e293b;
+  --mb-slate-900: #0f172a;
+  --mb-slate-950: #080d1a;
+  --mb-green-100: #dcfce7;
+  --mb-green-400: #4ade80;
+  --mb-green-600: #16a34a;
+  --mb-green-700: #15803d;
+  --mb-green-900: #14532d;
+  --mb-amber-100: #fef3c7;
+  --mb-amber-400: #fbbf24;
+  --mb-amber-600: #d97706;
+  --mb-amber-700: #b45309;
+  --mb-amber-900: #78350f;
+  --mb-red-100: #fee2e2;
+  --mb-red-300: #fca5a5;
+  --mb-red-400: #f87171;
+  --mb-red-600: #dc2626;
+  --mb-red-700: #b91c1c;
+  --mb-red-900: #7f1d1d;
+
+  /* Colour roles, light */
+  --mb-color-bg-page: var(--mb-slate-50);
+  --mb-color-bg-surface: var(--mb-slate-0);
+  --mb-color-bg-surface-raised: var(--mb-slate-0);
+  --mb-color-bg-subtle: var(--mb-slate-100);
+  --mb-color-bg-inverse: var(--mb-blue-900);
+  --mb-color-bg-emphasis: var(--mb-blue-900);
+  --mb-color-bg-brand: var(--mb-violet-600);
+  --mb-color-bg-brand-hover: var(--mb-violet-700);
+  --mb-color-bg-brand-subtle: var(--mb-violet-50);
+  --mb-color-bg-accent-subtle: var(--mb-blue-100);
+  --mb-color-bg-success-subtle: var(--mb-green-100);
+  --mb-color-bg-warning-subtle: var(--mb-amber-100);
+  --mb-color-bg-danger-subtle: var(--mb-red-100);
+  --mb-color-bg-danger: var(--mb-red-600);
+  --mb-color-bg-danger-hover: var(--mb-red-700);
+  --mb-color-text-primary: var(--mb-slate-900);
+  --mb-color-text-secondary: var(--mb-slate-600);
+  --mb-color-text-muted: var(--mb-slate-550);
+  --mb-color-text-heading: var(--mb-blue-900);
+  --mb-color-text-inverse: var(--mb-slate-0);
+  --mb-color-text-on-brand: var(--mb-slate-0);
+  --mb-color-text-on-emphasis: var(--mb-slate-0);
+  --mb-color-text-brand: var(--mb-violet-600);
+  --mb-color-text-link: var(--mb-blue-600);
+  --mb-color-text-success: var(--mb-green-700);
+  --mb-color-text-warning: var(--mb-amber-700);
+  --mb-color-text-danger: var(--mb-red-700);
+  --mb-color-border-default: var(--mb-slate-200);
+  --mb-color-border-strong: var(--mb-slate-300);
+  --mb-color-border-control: var(--mb-slate-450);
+  --mb-color-border-brand: var(--mb-violet-600);
+  --mb-color-border-focus: var(--mb-violet-500);
+  --mb-color-icon-default: var(--mb-slate-600);
+  --mb-color-icon-muted: var(--mb-slate-400);
+  --mb-color-icon-brand: var(--mb-violet-600);
+  --mb-color-logo-strong: var(--mb-blue-900);
+  --mb-color-logo-primary: var(--mb-violet-600);
+  --mb-color-logo-light: var(--mb-violet-400);
+
+  /* Spacing */
+  --mb-space-4: 4px;
+  --mb-space-8: 8px;
+  --mb-space-12: 12px;
+  --mb-space-16: 16px;
+  --mb-space-24: 24px;
+  --mb-space-32: 32px;
+  --mb-space-40: 40px;
+  --mb-space-48: 48px;
+  --mb-space-64: 64px;
+  --mb-space-80: 80px;
+  --mb-space-96: 96px;
+
+  /* Radius */
+  --mb-radius-sm: 8px;
+  --mb-radius-control: 10px;
+  --mb-radius-md: 12px;
+  --mb-radius-lg: 16px;
+  --mb-radius-xl: 20px;
+  --mb-radius-2xl: 24px;
+  --mb-radius-pill: 999px;
+
+  /* Typography */
+  --mb-font-family-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mb-font-family-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --mb-font-size-12: 0.75rem;
+  --mb-font-size-13: 0.8125rem;
+  --mb-font-size-14: 0.875rem;
+  --mb-font-size-16: 1rem;
+  --mb-font-size-18: 1.125rem;
+  --mb-font-size-20: 1.25rem;
+  --mb-font-size-28: 1.75rem;
+  --mb-font-size-44: 2.75rem;
+  --mb-font-size-64: 4rem;
+
+  /* Elevation */
+  --mb-shadow-small: 0 1px 2px rgb(11 47 99 / 0.06), 0 1px 3px rgb(11 47 99 / 0.08);
+  --mb-shadow-medium: 0 2px 6px rgb(11 47 99 / 0.06), 0 12px 24px -6px rgb(11 47 99 / 0.12);
+  --mb-shadow-overlay: 0 12px 32px rgb(11 47 99 / 0.18);
+}
+
+/* Colour roles, dark. Only the roles whose value changes are listed. */
+[data-bs-theme="dark"] {
+  --mb-color-bg-page: var(--mb-slate-950);
+  --mb-color-bg-surface: var(--mb-slate-900);
+  --mb-color-bg-surface-raised: var(--mb-slate-800);
+  --mb-color-bg-subtle: var(--mb-slate-800);
+  --mb-color-bg-inverse: var(--mb-slate-100);
+  --mb-color-bg-brand: var(--mb-violet-500);
+  --mb-color-bg-brand-hover: var(--mb-violet-600);
+  --mb-color-bg-brand-subtle: var(--mb-violet-900);
+  --mb-color-bg-accent-subtle: var(--mb-blue-900);
+  --mb-color-bg-success-subtle: var(--mb-green-900);
+  --mb-color-bg-warning-subtle: var(--mb-amber-900);
+  --mb-color-bg-danger-subtle: var(--mb-red-900);
+  --mb-color-text-primary: var(--mb-slate-50);
+  --mb-color-text-secondary: var(--mb-slate-300);
+  --mb-color-text-muted: var(--mb-slate-400);
+  --mb-color-text-heading: var(--mb-slate-0);
+  --mb-color-text-inverse: var(--mb-slate-900);
+  --mb-color-text-brand: var(--mb-violet-300);
+  --mb-color-text-link: var(--mb-blue-300);
+  --mb-color-text-success: var(--mb-green-400);
+  --mb-color-text-warning: var(--mb-amber-400);
+  --mb-color-text-danger: var(--mb-red-300);
+  --mb-color-border-default: var(--mb-slate-800);
+  --mb-color-border-strong: var(--mb-slate-700);
+  --mb-color-border-control: var(--mb-slate-500);
+  --mb-color-border-brand: var(--mb-violet-400);
+  --mb-color-border-focus: var(--mb-violet-300);
+  --mb-color-icon-default: var(--mb-slate-300);
+  --mb-color-icon-muted: var(--mb-slate-500);
+  --mb-color-icon-brand: var(--mb-violet-300);
+  --mb-color-logo-strong: var(--mb-slate-0);
+  --mb-color-logo-primary: var(--mb-violet-400);
+  --mb-color-logo-light: var(--mb-violet-300);
+}
+
+/* Text styles */
+.mb-text-display {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-64);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+}
+.mb-text-heading-h1 {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-44);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.mb-text-heading-h2 {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-28);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.mb-text-heading-h3 {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-20);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+.mb-text-body-large {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-18);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.mb-text-body-default {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-16);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.mb-text-body-small {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-14);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.mb-text-label-default {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-13);
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.mb-text-label-caption {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-12);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.mb-text-label-eyebrow {
+  font-family: var(--mb-font-family-sans);
+  font-size: var(--mb-font-size-13);
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.mb-text-code {
+  font-family: var(--mb-font-family-mono);
+  font-size: var(--mb-font-size-13);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}

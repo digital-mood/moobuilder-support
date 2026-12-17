@@ -1,0 +1,43 @@
+/*
+ * Dark colour roles of the mooBuilder tokens for VitePress.
+ * tokens.css (a verbatim copy of the generated export in the mooBuilder repository) puts its dark values under
+ * [data-bs-theme="dark"], the attribute of Moodle's Boost. VitePress marks dark mode with the class "dark" on the
+ * html tag instead, so this file repeats the same declarations under html.dark. When tokens.css is copied again
+ * after a new export, copy its dark block here too.
+ */
+
+html.dark {
+  --mb-color-bg-page: var(--mb-slate-950);
+  --mb-color-bg-surface: var(--mb-slate-900);
+  --mb-color-bg-surface-raised: var(--mb-slate-800);
+  --mb-color-bg-subtle: var(--mb-slate-800);
+  --mb-color-bg-inverse: var(--mb-slate-100);
+  --mb-color-bg-brand: var(--mb-violet-500);
+  --mb-color-bg-brand-hover: var(--mb-violet-600);
+  --mb-color-bg-brand-subtle: var(--mb-violet-900);
+  --mb-color-bg-accent-subtle: var(--mb-blue-900);
+  --mb-color-bg-success-subtle: var(--mb-green-900);
+  --mb-color-bg-warning-subtle: var(--mb-amber-900);
+  --mb-color-bg-danger-subtle: var(--mb-red-900);
+  --mb-color-text-primary: var(--mb-slate-50);
+  --mb-color-text-secondary: var(--mb-slate-300);
+  --mb-color-text-muted: var(--mb-slate-400);
+  --mb-color-text-heading: var(--mb-slate-0);
+  --mb-color-text-inverse: var(--mb-slate-900);
+  --mb-color-text-brand: var(--mb-violet-300);
+  --mb-color-text-link: var(--mb-blue-300);
+  --mb-color-text-success: var(--mb-green-400);
+  --mb-color-text-warning: var(--mb-amber-400);
+  --mb-color-text-danger: var(--mb-red-300);
+  --mb-color-border-default: var(--mb-slate-800);
+  --mb-color-border-strong: var(--mb-slate-700);
+  --mb-color-border-control: var(--mb-slate-500);
+  --mb-color-border-brand: var(--mb-violet-400);
+  --mb-color-border-focus: var(--mb-violet-300);
+  --mb-color-icon-default: var(--mb-slate-300);
+  --mb-color-icon-muted: var(--mb-slate-500);
+  --mb-color-icon-brand: var(--mb-violet-300);
+  --mb-color-logo-strong: var(--mb-slate-0);
+  --mb-color-logo-primary: var(--mb-violet-400);
+  --mb-color-logo-light: var(--mb-violet-300);
+}
