@@ -26,6 +26,8 @@ While no zone of the site has a design, the editor offers **Start the whole site
 | **Company academy** | Teal, square corners and a course catalogue home page |
 | **Community school** | Warm orange, rounded corners and a training portal home page |
 
+The packs leave out the stats block, so they show no placeholder figures: **Community school** uses the **Training portal** home page without its figures.
+
 Choosing a pack lists what it replaces. **Use as drafts** saves everything as drafts: visitors see nothing until you publish each zone and the global styles. Packs hold no images; add your own afterwards. Packs are also available at any time from the [import and export](/import-export) dialogue, under **Design packs**.
 
 <!-- screenshot: /images/design-packs.png | the Design packs dialogue with the three packs and the list of what the chosen pack saves as drafts -->
@@ -35,7 +37,7 @@ If you prefer to build one zone at a time, open it in the navigation at the left
 | Zone | Templates |
 |---|---|
 | Front page | **Academy** (hero, cards, courses and questions), **Catalogue** (courses first, then questions), **Training portal** (hero, three steps, figures, courses and quotes) |
-| Login page | **Welcome back** |
+| Login page | **Greeting** (a greeting and where to get help) |
 | Dashboard | **Overview** |
 | Header | **Banner** |
 | Footer | **Links** |
