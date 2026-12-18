@@ -65,9 +65,9 @@ const administration = [
   { text: 'Privacy', link: '/privacy' }
 ]
 
+// The Help menu of the navigation bar keeps the four approved entries; the sidebar also lists Known limitations.
 const help = [
   { text: 'Troubleshooting', link: '/troubleshooting' },
-  { text: 'Known limitations', link: '/known-limitations' },
   { text: 'FAQ', link: '/faq' },
   { text: 'Support', link: '/support' },
   { text: 'Changelog', link: '/changelog' }
@@ -154,7 +154,10 @@ export default defineConfig({
       { text: 'Zones and pages', items: zonesAndPages },
       { text: 'Design', items: design },
       { text: 'Administration', items: administration },
-      { text: 'Help', items: help }
+      {
+        text: 'Help',
+        items: [help[0], { text: 'Known limitations', link: '/known-limitations' }, ...help.slice(1)]
+      }
     ],
 
     socialLinks: [
