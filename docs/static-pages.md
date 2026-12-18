@@ -23,7 +23,7 @@ The **Status** is **Draft** (never published), **Published**, or **Unpublished c
 
 ## Editing a page
 
-Opening a page edits its design like a zone, with the same automatic draft, **Publish** and **Discard draft**. It takes every block type except the course header. An empty page offers the **About page** template.
+Opening a page edits its design like a zone, with the same automatic draft, **Publish** and **Discard draft**. Until the page is published for the first time, the status in the top bar says **Not published**. It takes every block type except the course header. An empty page offers the **About page** template.
 
 While no block is selected, the panel shows the **Page settings**. They apply at once: only the design waits for **Publish**.
 
@@ -45,7 +45,7 @@ While no block is selected, the panel shows the **Page settings**. They apply at
 | **Logged in** | People who are logged in with an account. Visitors who are not logged in are asked to log in first; the guest user does not see the page. |
 | **Restricted** | Members of any of the system cohorts you choose. With none chosen, only the admins who build the pages see it. |
 
-The admins who build the pages (people with `moodle/site:config`) see every page. A logged in visitor who is not allowed to see a page gets the message **This page is not available to you.**
+The admins who build the pages (people with `moodle/site:config`) see every page. A logged in visitor who is not allowed to see a page (outside its cohorts, or the guest user) gets Moodle's page not found, as if the page did not exist, so a restricted page is never revealed.
 
 ## The address of a page
 
@@ -61,7 +61,8 @@ You do not need to work this out: the **Address** field and **View page** always
 A page shows its published design in Moodle's standard layout, with the header and footer zones of the site and the page title in the breadcrumbs.
 
 - An address that matches no page shows Moodle's page not found.
-- A page that was never published also shows page not found to visitors. The admins who build the pages see its draft there, to check it.
+- A page that was never published also shows page not found to everyone except the admins who build the pages, who see its draft there, to check it. Visitors are not asked to log in first, even when the page is for logged in users or restricted, or the site forces login.
+- While mooBuilder is not the active theme of the site, every static page shows page not found: only mooBuilder prints them. The **Pages** view of the editor then shows the notice **Pages are only shown while mooBuilder is the active theme. With the current theme of the site, their addresses answer page not found.**
 - Once a page is published, everybody sees the published design, admins included. Changes wait in the draft until you publish again.
 - The admins who build the pages also see a bar above the page with its state and an **Edit page** link.
 
