@@ -43,6 +43,17 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
   login form prints below it.
 - **Design packs no longer include the stats block**, so they show no placeholder figures. The
   **Training portal** template offered on its own keeps them.
+- **Accessibility review (WCAG 2.1 AA).** The content zones are inside the main region of the
+  page, links in the text of blocks are underlined, the dark layer over a background image is
+  darker (black at 60 %), the text over a background colour turns black on middle tones, and a
+  static page has its title as its main heading. In the editor, the focus stays on the nearest
+  control after a block is moved, duplicated or removed, changes are announced to screen readers,
+  the editor is usable in a narrow window, and the contrast of the colours you pick is shown with
+  a warning when it is low. See [Design options](/design-options) and
+  [Global styles](/global-styles). What is left is in [Known limitations](/known-limitations).
+- **Discarding a draft can be undone until your next change.** The notice stays for 20 seconds,
+  takes the focus to **Undo** when you discarded from the keyboard, and Ctrl+Z (Cmd+Z on a Mac)
+  still brings the draft back after it is gone. See [Discard and undo](/editor#discard-and-undo).
 
 ### Fixed
 

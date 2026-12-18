@@ -29,7 +29,7 @@ While no block is selected, the panel shows the **Page settings**. They apply at
 
 | Setting | What it does |
 |---|---|
-| **Title** | Shown in the browser tab and in search results. Required. |
+| **Title** | Shown in the browser tab and in search results, and the main heading (h1) of the page for screen readers, visually hidden unless the design has an h1 of its own. Required. |
 | **Address** | Lower case letters, numbers and hyphens, with no hyphen at the start or the end. Unique: two pages cannot share an address. The field shows the full address on your site. |
 | **Who sees it** | **Everyone**, **Logged in** or **Restricted**. See below. |
 | **Show in search engines** | Turn it off for pages that are not for the public: the page then asks search engines not to index it. |

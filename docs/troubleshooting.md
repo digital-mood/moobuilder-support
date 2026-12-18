@@ -59,7 +59,7 @@ Four questions that settle most reports before any digging.
 | **Save this block** is refused | Up to 30 blocks can be saved. Delete one from the **Saved blocks** tab first. See [Saved blocks](/saved-blocks). |
 | The status says **Not saved** | Your latest changes could not reach the server. Check your connection and your session, and do not leave the page until the status says **Draft saved**. |
 | A new colour or font does not show in the preview of a zone | The preview of a zone or a page uses the published global styles. Publish the styles, or check them in the preview of the global styles view. See [Known limitations](/known-limitations). |
-| A draft was discarded by mistake | Select **Undo** in the notice that appears after **Discard draft**, or press Ctrl+Z (Cmd+Z on a Mac) while it shows. Once the notice is gone, the discard is final. See [Discard and undo](/editor#discard-and-undo). |
+| A draft was discarded by mistake | Select **Undo** in the notice that appears after **Discard draft**, or press Ctrl+Z (Cmd+Z on a Mac) before making any other change. A new change, or leaving the page, makes the discard final. See [Discard and undo](/editor#discard-and-undo). |
 
 ## Zones and pages
 

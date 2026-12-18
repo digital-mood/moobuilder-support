@@ -13,9 +13,9 @@ They work like a design: changes are saved as a draft on their own, the site kee
 
 ## Colours
 
-**Brand colour**: buttons, links and every other place Moodle uses its brand colour. Until you choose one, the site keeps the default colour of the theme (**Use the default colour** goes back to it). Text over the brand colour turns black or white, whichever reads better. If the colour is too light for links on a white background, the editor warns you.
+**Brand colour**: buttons, links and every other place Moodle uses its brand colour. Until you choose one, the site keeps the default colour of the theme (**Use the default colour** goes back to it). Text over the brand colour turns black or white, whichever reads better. Under the colour the editor shows its contrast with white and with dark text, and as text on the page, on white and on the dark background of [dark mode](#dark-mode). It warns you when links in the brand colour would be below 4.5:1 on either background.
 
-**Secondary colour**: a second colour for your designs. A block can take it, or the brand colour, as its background, and a [button](/blocks/button) as its look. Until you choose one it is the same as the brand colour (**Use the brand colour** goes back to that). Blocks that use either colour follow it when it changes.
+**Secondary colour**: a second colour for your designs. A block can take it, or the brand colour, as its background, and a [button](/blocks/button) as its look. Until you choose one it is the same as the brand colour (**Use the brand colour** goes back to that). Blocks that use either colour follow it when it changes. Under it the editor shows its contrast, and warns you when it is below 3:1 against the page, on white or on the dark background, since accent buttons and blocks with this background may then not stand out.
 
 The secondary colour is a colour of mooBuilder's designs. Moodle's own grey buttons, such as **Cancel**, keep their look.
 

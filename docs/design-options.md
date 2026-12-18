@@ -17,7 +17,7 @@ Every block, whatever its type, has the same **Design** tab. Left alone, a block
 - **Other colour** is any colour you pick.
 - **Remove the background colour** goes back to none.
 
-The text of the block turns white or dark, whichever reads better on the colour you choose. In [dark mode](/global-styles#dark-mode) the brand and secondary backgrounds keep the colours of the global styles.
+The text of the block turns white or dark, whichever reads better on the colour you choose, and black on middle tones where neither reaches a contrast of 4.5:1. Under the colour the tab shows the contrast of the text with it, and warns you when it is below 4.5:1. In [dark mode](/global-styles#dark-mode) the brand and secondary backgrounds keep the colours of the global styles.
 
 ## Background image
 
@@ -27,9 +27,9 @@ Once the block has an image, **Layer over the image** appears. The layer keeps t
 
 | Choice | Effect |
 |---|---|
-| **Dark, with light text** (the default) | A dark layer, white text. |
+| **Dark, with light text** (the default) | A dark layer (black at 60 %), white text. |
 | **Light, with dark text** | A light layer, dark text. |
-| **None** | No layer. The text keeps the colour that goes with the background colour. |
+| **None** | No layer. The text keeps the colour that goes with the background colour. The tab reminds you: **Without a layer, the text keeps its colour over the image. Check that it can be read.**, and the block list marks the block with **Check contrast**. |
 
 Adding, changing or removing the image is a step of its own for **Undo**. A duplicated block uses the same image file. If an image is deleted from the site, the block shows as if it had none.
 

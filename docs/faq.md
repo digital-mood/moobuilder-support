@@ -62,7 +62,7 @@ Only people with the `moodle/site:config` capability, that is, site administrato
 No. Every change is saved as a draft a moment after you make it. Visitors see it only after **Publish**.
 
 **I discarded a draft by mistake. Can I get it back?**
-Yes, if you act at once: the **Undo** of the notice that appears after **Discard draft**, or Ctrl+Z (Cmd+Z on a Mac) while the notice shows. Once the notice is gone, the discard is final. See [Discard and undo](/editor#discard-and-undo).
+Yes, if you act at once: the **Undo** of the notice that appears after **Discard draft**, or Ctrl+Z (Cmd+Z on a Mac) at any time before your next change, even once the notice is gone. A new change, or leaving the page, makes the discard final. See [Discard and undo](/editor#discard-and-undo).
 
 **Can I show a block only to some people?**
 Yes: to people who are logged in, to guests, to some roles or to some system cohorts. See [Block visibility](/visibility).

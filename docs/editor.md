@@ -21,7 +21,7 @@ The navigation at the left chooses what you edit. It has three groups:
 - **Pages**: **System pages** (the **Error page** and the **Maintenance page**, with a selector above the block list to switch between the two) and **Pages**, the list of your [static pages](/static-pages).
 - **Design**: **Global styles**.
 
-Following a link loads that view. The **Menu** button at the start of the top bar expands or collapses the navigation. Collapsed, it shows only the icons, with the name of each link as a tooltip. Your choice is remembered for you, in every view, until you change it. Before you choose, the views with a block list open it collapsed and the list of pages opens it expanded. In a narrow window the navigation is hidden and the **Menu** button opens it over the content; Escape or a click outside closes it.
+Following a link loads that view. The **Menu** button at the start of the top bar expands or collapses the navigation. Collapsed, it shows only the icons, with the name of each link as a tooltip. Your choice is remembered for you, in every view, until you change it. Before you choose, the views with a block list open it collapsed and the list of pages opens it expanded. In a narrow window the navigation is hidden and the **Menu** button opens it over the content, with the keyboard focus on its first link and kept inside it while it is open. Escape closes it and takes the focus back to **Menu**; a click outside closes it too.
 
 ## Top bar
 
@@ -38,13 +38,16 @@ From left to right:
 | **Publish** | Makes the draft live. |
 | **Back to Moodle** | Goes back to the site Home page. |
 
-In a narrow window the bar folds: **Discard draft** becomes a trash icon, then **Back to Moodle** keeps only its arrow. Both keep their names for screen readers and tooltips.
+In a narrow window the bar folds: **Discard draft** becomes a trash icon, then **Back to Moodle** keeps only its arrow. Both keep their names for screen readers and tooltips. Below 992 pixels the bar stays at the top of the screen while you scroll, and the columns stack: the block list, then the settings of the selected block, then the preview. Selecting a block in the list scrolls to its settings.
 
 ## Block list
 
 The column at the left of the preview lists the blocks of the zone in the order they print. For each block:
 
 - **Drag to reorder**: drag the handle to move the block. **Move up** and **Move down** do the same from the keyboard.
+- **Low contrast** or **Check contrast**: shown next to a block whose text may be hard to read. **Check contrast** marks a block with a background image and no layer over it (see [Design options](/design-options#background-image)).
+
+Selecting a block from the keyboard takes the focus to the title of its settings. After you move, duplicate or remove a block, the focus stays on the nearest control of the list.
 - **Duplicate**: the copy appears right below the original, selected. It shares only its images with the original.
 - **Remove**: removes the block. **Undo** brings it back.
 
@@ -60,7 +63,7 @@ The column at the left of the preview lists the blocks of the zone in the order 
 The preview is rendered by the server with the same templates the site uses, a moment after each change. It always shows every block, whatever its [visibility](/visibility).
 
 - Clicking a block selects it.
-- Clicking a one line text (a title, a button label, the name in a testimonial, the question of a frequently asked question...) edits it right there. Enter or a click elsewhere keeps the text, Escape gives the previous text back, a paste is kept as one line of plain text, and **Undo** takes it back. The field in the panel follows as you type.
+- Clicking a one line text (a title, a button label, the name in a testimonial, the question of a frequently asked question...) edits it right there. Enter or a click elsewhere keeps the text, Escape gives the previous text back, a paste is kept as one line of plain text, and **Undo** takes it back. The field in the panel follows as you type. After Enter or Escape the keyboard focus goes to the block in the list.
 - A one line text you empty keeps a dashed box of one line in the preview, so you can still click it to type a new text. The box shows only in the editor: on the site an empty text takes no room.
 - Clicking any other text or an image selects its block and takes the cursor to the field that edits it in the panel.
 
@@ -90,7 +93,7 @@ If you try to leave the page while a change has not reached the server, your bro
 
 ## Discard and undo
 
-**Discard draft** deletes the draft at once, without asking, and takes the editor back to what is published. A notice, **Draft discarded.**, appears at the bottom of the preview with **Undo** for 8 seconds, longer while the pointer or the keyboard focus is on it. **Undo** brings the draft back as it was, with its undo history, and saves it as a draft again; Ctrl+Z (Cmd+Z on a Mac) does the same while the notice shows. Closing the notice, making any new change or leaving the page makes the discard final.
+**Discard draft** deletes the draft at once, without asking, and takes the editor back to what is published. A notice, **Draft discarded.**, appears at the bottom of the preview with **Undo** for 20 seconds, longer while the pointer or the keyboard focus is on it. If you discarded from the keyboard, the focus goes to **Undo**. **Undo** brings the draft back as it was, with its undo history, and saves it as a draft again. Ctrl+Z (Cmd+Z on a Mac) does the same until your next change, also once the notice is closed or gone: closing the notice only hides it. Making any new change or leaving the page makes the discard final.
 
 ## Warnings at the top of the editor
 
