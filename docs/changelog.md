@@ -22,7 +22,8 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 
 - **Import and delete designs from the command line.** The theme now comes with
   `cli/import_design.php`: import an export file as drafts, or publish it straight away with
-  `--publish`, and delete the design of a zone with `--delete --zone=<zone>`. See
+  `--publish`, and delete the design of a zone with `--delete --zone=<zone>`. `--delete`
+  always needs `--zone`: without it the script deletes nothing and stops with an error. See
   [From the command line](/import-export#from-the-command-line).
 
 ### Changed
@@ -30,6 +31,26 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 - **Uninstalling leaves nothing behind.** Besides what Moodle removes, uninstalling now deletes
   the stored maintenance page and the editor navigation preference of each admin. See
   [Uninstalling](/uninstalling).
+- **Static pages a visitor may not see answer page not found.** A logged in visitor outside the
+  cohorts of a page, and the guest user, get Moodle's page not found instead of an error page. A
+  page never published answers page not found before any login. See
+  [What visitors see](/static-pages#what-visitors-see).
+- **Static pages answer page not found while mooBuilder is not the active theme**, instead of a
+  blank page, and the **Pages** view of the editor shows a notice about it.
+- **The status says Not published** for a zone or a static page that was never published, instead
+  of **Published**. See [Top bar](/editor#top-bar).
+- **The login template is now called Greeting** and no longer repeats the heading that Moodle's
+  login form prints below it.
+- **Design packs no longer include the stats block**, so they show no placeholder figures. The
+  **Training portal** template offered on its own keeps them.
+
+### Fixed
+
+- **Importing a file with fonts or images no longer fails.**
+- **An emptied one line text stays editable in the preview**: it keeps a dashed box you can click.
+- **Bold text shows as bold with an uploaded font of a single weight.** The font was offered for
+  every weight, so bold text kept the weight of the file. It is now the normal weight and the
+  browser makes bold from it. See [Fonts](/global-styles#fonts).
 
 ## 0.3.0 (2026-12-17)
 
