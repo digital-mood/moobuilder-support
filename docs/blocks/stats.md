@@ -7,7 +7,7 @@ description: The stats block of mooBuilder, up to six figures, each a value in t
 
 A stats block shows up to six figures side by side, each a value in the brand colour with a label below it.
 
-<!-- screenshot: /images/block-stats.png | a stats block with a title and four figures -->
+![A stats block with a title and four figures](/images/block-stats.png)
 
 ## Settings
 

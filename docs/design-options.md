@@ -7,7 +7,7 @@ description: The Design tab every mooBuilder block has, background colour, backg
 
 Every block, whatever its type, has the same **Design** tab. Left alone, a block looks as its type draws it: every option starts at **Default**.
 
-<!-- screenshot: /images/design-tab.png | the Design tab of a hero block with the brand colour as background and a background image with the dark layer -->
+![The Design tab of a hero block with the brand colour as background, a background image and the dark layer](/images/design-tab.png)
 
 ## Background colour
 

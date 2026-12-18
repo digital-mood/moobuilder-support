@@ -7,7 +7,7 @@ description: The testimonials block of mooBuilder, up to six quotes, each with t
 
 A testimonials block shows up to six quotes, each with the name, the role and an optional photo of the person who said it.
 
-<!-- screenshot: /images/block-testimonials.png | a testimonials block with a title and three quotes with names, roles and photos -->
+![A testimonials block with a title and three quotes with names, roles and photos](/images/block-testimonials.png)
 
 ## Settings
 

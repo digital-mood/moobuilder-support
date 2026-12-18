@@ -7,7 +7,7 @@ description: Move mooBuilder designs, static pages and global styles between Moo
 
 Designs move between sites as one JSON file: from a test site to production, from one client site to the next, or as a backup before a big change. Open the dialogue with **Import and export**, the download icon of the top bar, in any zone or in the global styles.
 
-<!-- screenshot: /images/import-export.png | the Import or export this zone dialogue with the Export and Import sections -->
+![The Import or export this zone dialogue with its Export and Import sections](/images/import-export.png)
 
 ## Export
 
@@ -87,4 +87,4 @@ A design pack gives every zone a design and sets the global styles at once. mooB
 
 Choosing a pack lists what it replaces, like an import. **Use as drafts** saves everything as drafts: visitors see it only when you publish each zone and the styles. Packs hold no images and do not create static pages.
 
-<!-- screenshot: /images/pack-summary.png | the Design packs dialogue with the University pack chosen and the list of zones it saves as drafts -->
+![The Design packs dialogue with the University pack chosen and the zones it saves as drafts](/images/pack-summary.png)

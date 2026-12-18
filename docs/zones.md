@@ -32,7 +32,7 @@ If **Force login** is on, visitors who are not logged in are sent to the login p
 
 Prints in the left panel of Moodle's split screen login, in place of Boost's welcome panel, on the login page and the other pages of the login flow. A [hero](/blocks/hero) stretches to fill the panel, so a design with a single hero and a background image covers it. Like Boost's panel, it is hidden on small screens.
 
-<!-- screenshot: /images/zone-login.png | the login page with a login zone design (a hero with a background image) in the left panel -->
+![The login page with a hero on a background image in the left panel](/images/zone-login.png)
 
 ## Dashboard
 

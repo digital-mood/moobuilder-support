@@ -7,7 +7,7 @@ description: The text block of mooBuilder, free HTML content edited with Moodle'
 
 A text block holds free content: headings, paragraphs, lists, links, images and anything else Moodle's text editor can produce.
 
-<!-- screenshot: /images/block-text.png | a text block with a heading, a paragraph and a list, and its Content tab open with TinyMCE -->
+![A text block with a heading, a paragraph and a list, and its Content tab with TinyMCE](/images/block-text.png)
 
 ## Settings
 

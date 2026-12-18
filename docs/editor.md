@@ -11,7 +11,7 @@ The editor is where you build every design of the site. It is a full screen page
 
 Only people with the `moodle/site:config` capability, which in a standard Moodle site means the site administrators. They see a **mooBuilder** link in the primary navigation of Moodle, whichever theme is active, and the editor is also at **Site administration > Appearance > Themes > mooBuilder**. Nobody else can open the editor or call its web services.
 
-<!-- screenshot: /images/editor-layout.png | the editor with the front page zone, labelled areas: navigation at the left, top bar, block list, preview, settings panel -->
+![The editor with its five areas labelled: navigation, top bar, block list, preview and settings panel](/images/editor-layout.png)
 
 ## Navigation
 
@@ -56,7 +56,7 @@ Selecting a block from the keyboard takes the focus to the title of its settings
 - **Block types**: the [block types](/blocks/) the zone takes. Not every block goes in every zone: the error and maintenance pages take no block that reads data of the site, and the course header goes only in the course zone.
 - **Saved blocks**: the [blocks you saved](/saved-blocks) whose type the zone takes. **Insert block** adds a copy.
 
-<!-- screenshot: /images/add-block.png | the Add a block dialogue with the Block types tab open -->
+![The Add a block dialogue with the Block types tab open](/images/add-block.png)
 
 ## Preview
 

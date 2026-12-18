@@ -7,7 +7,7 @@ description: The cards block of mooBuilder, up to six cards, each with an image,
 
 A cards block shows up to six cards side by side, each with an image, a title, a short text and an optional link. Use it for programmes, benefits, services or anything you present as a set.
 
-<!-- screenshot: /images/block-cards.png | a cards block with three cards, each with an image, a title and a text -->
+![A cards block with three cards, each with an image, a title and a text](/images/block-cards.png)
 
 ## Settings
 

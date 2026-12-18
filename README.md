@@ -45,51 +45,24 @@ The Inter files in `docs/.vitepress/theme/fonts/` are under the SIL Open Font Li
 
 ## Screenshots
 
-The pages mark the place of each screenshot with an HTML comment, which shows nothing on the site:
+The 28 screenshots of the pages are in place, in `docs/public/images/`, each shown with a short
+alternative text:
 
 ```
-<!-- screenshot: /images/editor-layout.png | the editor with the front page zone, ... -->
+![The editor with its five areas labelled](/images/editor-layout.png)
 ```
 
-To add one, put the PNG in `docs/public/images/` with the name of the comment, and replace the
-comment with the image and a short alternative text:
+They were taken on 2026-12-18 on a clean Moodle 5.3.2 site with mooBuilder 0.3.0 (build
+2026121806, commit `40b908b` of the plugin repository, installed from its zip), with Playwright
+and headless Chromium at a viewport of 1440 by 900 pixels and a device scale factor of 1, in the
+light colour mode; the two Design packs dialogues were taken 1100 pixels high, so that their whole list shows. `dark-mode.png` puts a light and a dark capture of the front page side by side,
+at 1280 by 900 each, scaled to 75 %. Most are cropped to the element they show (a block, a
+dialogue or the settings panel). The content is example content: the images are abstract
+illustrations and initials made for the purpose, and the names are invented. The address of the
+site is shown as `https://moodle.example.org` where the editor prints it.
 
-```
-![The editor with its five areas](/images/editor-layout.png)
-```
-
-Pending screenshots:
-
-| File | Page | What it shows |
-|---|---|---|
-| `block-button.png` | `docs/blocks/button.md` | Three button blocks one under the other with the looks Brand colour, Secondary colour and Outline |
-| `block-cards.png` | `docs/blocks/cards.md` | A cards block with three cards, each with an image, a title and a text |
-| `block-columns.png` | `docs/blocks/columns.md` | A columns block with three columns in the footer zone |
-| `block-courseheader.png` | `docs/blocks/courseheader.md` | A course header on the main page of a course, with the brand background, the teacher, the activities, the progress bar and the course image |
-| `block-courses.png` | `docs/blocks/courses.md` | A courses block with a title and six course cards on two rows |
-| `block-divider.png` | `docs/blocks/divider.md` | The three styles of divider between text blocks: Line, Short bar and Blank space |
-| `block-faq.png` | `docs/blocks/faq.md` | A frequently asked questions block with a title and three questions, the second one open |
-| `block-hero.png` | `docs/blocks/hero.md` | A hero on the front page with a background image, the dark layer, a title, a subtitle and a button |
-| `block-image.png` | `docs/blocks/image.md` | An image block with a caption, and its Content tab with the thumbnail of the image |
-| `block-stats.png` | `docs/blocks/stats.md` | A stats block with a title and four figures |
-| `block-testimonials.png` | `docs/blocks/testimonials.md` | A testimonials block with a title and three quotes with names, roles and photos |
-| `block-text.png` | `docs/blocks/text.md` | A text block with a heading, a paragraph and a list, and its Content tab open with TinyMCE |
-| `block-video.png` | `docs/blocks/video.md` | A video block with a YouTube video in the player of the site and a caption |
-| `design-tab.png` | `docs/design-options.md` | The Design tab of a hero block with the brand colour as background and a background image with the dark layer |
-| `editor-layout.png` | `docs/editor.md` | The editor with the front page zone, labelled areas: navigation at the left, top bar, block list, preview, settings panel |
-| `add-block.png` | `docs/editor.md` | The Add a block dialogue with the Block types tab open |
-| `design-packs.png` | `docs/getting-started.md` | The Design packs dialogue with the three packs and the list of what the chosen pack saves as drafts |
-| `starter-templates.png` | `docs/getting-started.md` | An empty front page zone showing Start from a template with the three front page templates |
-| `global-styles.png` | `docs/global-styles.md` | The Global styles view with a custom brand colour, an uploaded font and the sample components in the preview |
-| `dark-mode.png` | `docs/global-styles.md` | The same front page design in light mode and dark mode side by side |
-| `import-export.png` | `docs/import-export.md` | The Import or export this zone dialogue with the Export and Import sections |
-| `pack-summary.png` | `docs/import-export.md` | The Design packs dialogue with the University pack chosen and the list of zones it saves as drafts |
-| `editor-overview.png` | `docs/overview.md` | The editor with the front page zone open, a hero block selected and its Content tab in the panel |
-| `saved-blocks.png` | `docs/saved-blocks.md` | The Saved blocks tab of Add a block with two saved blocks |
-| `pages-list.png` | `docs/static-pages.md` | The Pages view with three pages in different states and the New page button |
-| `page-settings.png` | `docs/static-pages.md` | The editor of a static page with no block selected and the Page settings in the panel |
-| `visibility-tab.png` | `docs/visibility.md` | The Visibility tab of a block with Logged in users on, Guests off and one role chosen |
-| `zone-login.png` | `docs/zones.md` | The login page with a login zone design (a hero with a background image) in the left panel |
+To replace one, take it again on a clean site at the same viewport and keep its file name. A
+new screenshot goes in the same folder, with a name in lower case and hyphens.
 
 ## Known issues
 

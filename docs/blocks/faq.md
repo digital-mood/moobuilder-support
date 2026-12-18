@@ -7,7 +7,7 @@ description: The frequently asked questions block of mooBuilder, up to ten quest
 
 A frequently asked questions block lists up to ten questions. Each one opens its answer when clicked.
 
-<!-- screenshot: /images/block-faq.png | a frequently asked questions block with a title and three questions, the second one open -->
+![A frequently asked questions block with three questions, the second one open](/images/block-faq.png)
 
 ## Settings
 

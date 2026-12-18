@@ -9,7 +9,7 @@ mooBuilder (`theme_moobuilder`) is a theme for Moodle with a visual builder. It 
 
 Until you publish something, a site with mooBuilder looks exactly like a site with Boost. Every zone you leave empty keeps the look Boost gives it.
 
-<!-- screenshot: /images/editor-overview.png | the editor with the front page zone open, a hero block selected and its Content tab in the panel -->
+![The editor with the front page zone open and a hero block selected, its Content tab in the panel](/images/editor-overview.png)
 
 ## Start here
 

@@ -7,7 +7,7 @@ description: The divider block of mooBuilder, a thin line, a short bar in the br
 
 A divider separates two blocks: with a thin line, a short bar in the brand colour, or just a blank space.
 
-<!-- screenshot: /images/block-divider.png | the three styles of divider between text blocks: Line, Short bar and Blank space -->
+![The three styles of divider between text blocks: Line, Short bar and Blank space](/images/block-divider.png)
 
 ## Settings
 

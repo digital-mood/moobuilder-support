@@ -19,7 +19,7 @@ The **Status** is **Draft** (never published), **Published**, or **Unpublished c
 
 **New page** asks for a title and makes the address from it. You can change both later, in the settings of the page. **Create page** creates it and opens it.
 
-<!-- screenshot: /images/pages-list.png | the Pages view with three pages in different states and the New page button -->
+![The Pages view with three pages in different states and the New page button](/images/pages-list.png)
 
 ## Editing a page
 
@@ -35,7 +35,7 @@ While no block is selected, the panel shows the **Page settings**. They apply at
 | **Show in search engines** | Turn it off for pages that are not for the public: the page then asks search engines not to index it. |
 | **Description** | One sentence for search results. |
 
-<!-- screenshot: /images/page-settings.png | the editor of a static page with no block selected and the Page settings in the panel -->
+![The editor of a static page with no block selected and the Page settings in the panel](/images/page-settings.png)
 
 ## Who sees a page
 

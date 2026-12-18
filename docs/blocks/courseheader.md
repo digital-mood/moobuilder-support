@@ -7,7 +7,7 @@ description: The course header block of mooBuilder, the category, name, teachers
 
 A course header introduces the course a visitor is in: its category, its name, its teachers, the number of activities they can see and their progress, with an optional course image.
 
-<!-- screenshot: /images/block-courseheader.png | a course header on the main page of a course, with the brand background, the teacher, the activities, the progress bar and the course image -->
+![A course header with the brand background, the teacher, the activities, the progress bar and the course image](/images/block-courseheader.png)
 
 ## Settings
 

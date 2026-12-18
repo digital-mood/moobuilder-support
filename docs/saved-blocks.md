@@ -23,7 +23,7 @@ The editor confirms: **Saved. Insert it from Add block, in the Saved blocks tab.
 
 The tab only lists saved blocks whose type the current zone takes. A saved course header, for example, only shows in the course zone.
 
-<!-- screenshot: /images/saved-blocks.png | the Saved blocks tab of Add a block with two saved blocks -->
+![The Saved blocks tab of Add a block, with two saved blocks](/images/saved-blocks.png)
 
 ## Good to know
 

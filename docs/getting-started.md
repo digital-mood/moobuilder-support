@@ -30,7 +30,7 @@ The packs leave out the stats block, so they show no placeholder figures: **Comm
 
 Choosing a pack lists what it replaces. **Use as drafts** saves everything as drafts: visitors see nothing until you publish each zone and the global styles. Packs hold no images; add your own afterwards. Packs are also available at any time from the [import and export](/import-export) dialogue, under **Design packs**.
 
-<!-- screenshot: /images/design-packs.png | the Design packs dialogue with the three packs and the list of what the chosen pack saves as drafts -->
+![The Design packs dialogue with the three packs, Company academy chosen and the zones it saves as drafts](/images/design-packs.png)
 
 If you prefer to build one zone at a time, open it in the navigation at the left. A zone with no blocks offers **Start from a template**: pick a template and select **Use template**, or choose **Blank** to start from scratch. A template is an ordinary change: it is saved as a draft and **Undo** takes the zone back to empty. Every zone has at least one template:
 
@@ -46,7 +46,7 @@ If you prefer to build one zone at a time, open it in the navigation at the left
 | Maintenance page | **Back soon** |
 | Static pages | **About page** |
 
-<!-- screenshot: /images/starter-templates.png | an empty front page zone showing Start from a template with the three front page templates -->
+![An empty front page zone showing Start from a template with Blank and the three front page templates](/images/starter-templates.png)
 
 ## 3. Edit the blocks
 
