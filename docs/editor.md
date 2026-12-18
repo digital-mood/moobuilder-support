@@ -30,7 +30,7 @@ From left to right:
 | Control | What it does |
 |---|---|
 | **Menu** | Expands or collapses the navigation. |
-| Status | Tells you what you are looking at: **Published** (everything is published, this is what visitors see), **Draft saved** (visitors still see the published version), **Saving...** or **Not saved** (your latest changes could not be saved). |
+| Status | Tells you what you are looking at: **Published** (everything is published, this is what visitors see), **Draft saved** (visitors still see the published version until you publish, or see nothing of it when nothing is published yet), **Not published** (the zone or page was never published: visitors see nothing of it until you publish), **Saving...** or **Not saved** (your latest changes could not be saved). |
 | **Undo** and **Redo** | Go back and forward through up to 50 changes. Keyboard: Ctrl+Z and Ctrl+Shift+Z (Cmd on a Mac). A burst of typing counts as one change. |
 | **Import and export** | Opens the [import and export](/import-export) dialogue. Zones and global styles only: a static page has no such button, and travels with **Download everything**. |
 | **Desktop width** and **Phone width** | The width of the preview. At phone width the preview is drawn in a 390 pixel frame, so the styles for small screens apply. Media players do not start inside it. |
@@ -61,9 +61,12 @@ The preview is rendered by the server with the same templates the site uses, a m
 
 - Clicking a block selects it.
 - Clicking a one line text (a title, a button label, the name in a testimonial, the question of a frequently asked question...) edits it right there. Enter or a click elsewhere keeps the text, Escape gives the previous text back, a paste is kept as one line of plain text, and **Undo** takes it back. The field in the panel follows as you type.
+- A one line text you empty keeps a dashed box of one line in the preview, so you can still click it to type a new text. The box shows only in the editor: on the site an empty text takes no room.
 - Clicking any other text or an image selects its block and takes the cursor to the field that edits it in the panel.
 
 The top bar stays at the top while the page scrolls and, on wide screens, so does the preview.
+
+The preview of a zone or a page is drawn with the published [global styles](/global-styles). Draft global styles show only in the preview of the global styles view, until you publish them. See [Known limitations](/known-limitations).
 
 ## Settings panel
 
@@ -93,7 +96,7 @@ If you try to leave the page while a change has not reached the server, your bro
 
 The editor tells you when something on the site would hide your work:
 
-- mooBuilder is not the active theme.
+- mooBuilder is not the active theme. Meanwhile the site shows none of your designs, and every [static page](/static-pages#what-visitors-see) answers page not found; the **Pages** view says so too.
 - The site Home page is turned off (front page zone).
 - The Dashboard is turned off (dashboard zone).
 - Force login is on, so visitors who are not logged in never see the front page design.
