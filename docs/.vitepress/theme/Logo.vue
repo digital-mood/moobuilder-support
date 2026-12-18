@@ -14,7 +14,9 @@
       <rect class="primary" x="10" y="17" width="4" height="4" rx="2" />
       <rect class="strong" x="17" y="17" width="4" height="4" rx="2" />
     </svg>
-    <span class="wordmark"><span class="moo">moo</span><span class="builder">Builder</span></span>
+    <!-- The wordmark is two spans, so a browser translator would read "moo" and "Builder" as two words and
+         return "Moo Builder". Only the wordmark is kept out of translation: the rest of the site stays translatable. -->
+    <span class="wordmark notranslate" translate="no"><span class="moo">moo</span><span class="builder">Builder</span></span>
   </span>
 </template>
 
