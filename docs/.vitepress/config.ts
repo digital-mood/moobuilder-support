@@ -67,6 +67,7 @@ const administration = [
 
 const help = [
   { text: 'Troubleshooting', link: '/troubleshooting' },
+  { text: 'Known limitations', link: '/known-limitations' },
   { text: 'FAQ', link: '/faq' },
   { text: 'Support', link: '/support' },
   { text: 'Changelog', link: '/changelog' }
