@@ -16,11 +16,13 @@ Four questions that settle most reports before any digging.
 
 1. **Is mooBuilder the active theme?** The editor works with any theme, but the site shows your
    designs only while mooBuilder is selected in **Site administration > Appearance > Themes**.
-   The editor warns you when it is not. A course, category or user with a theme of its own
-   (when Moodle allows them) shows that theme instead.
+   The editor warns you when it is not. Meanwhile every static page answers page not found. A
+   course, category or user with a theme of its own (when Moodle allows them) shows that theme
+   instead.
 2. **Is the design published?** Every change is saved as a draft, and visitors only ever see what
    is published. The status in the top bar of the editor says **Published** when there is nothing
-   left to publish. Each zone, each static page and the global styles are published on their own.
+   left to publish, and **Not published** when nothing was ever published there, so visitors see
+   nothing of it. Each zone, each static page and the global styles are published on their own.
 3. **Can this visitor see the block?** The [visibility](/visibility) of a block can limit it to
    logged in users, guests, some roles or some cohorts. Check the **Visibility** tab of the block,
    and test with an account of the kind of visitor who reports it.
@@ -56,6 +58,7 @@ Four questions that settle most reports before any digging.
 | A block type is missing from **Add a block** | Not every block goes in every zone. The error and maintenance pages take no block that reads data of the site, and the course header goes only in the course zone. See [Blocks](/blocks/). |
 | **Save this block** is refused | Up to 30 blocks can be saved. Delete one from the **Saved blocks** tab first. See [Saved blocks](/saved-blocks). |
 | The status says **Not saved** | Your latest changes could not reach the server. Check your connection and your session, and do not leave the page until the status says **Draft saved**. |
+| A new colour or font does not show in the preview of a zone | The preview of a zone or a page uses the published global styles. Publish the styles, or check them in the preview of the global styles view. See [Known limitations](/known-limitations). |
 | A draft was discarded by mistake | Select **Undo** in the notice that appears after **Discard draft**, or press Ctrl+Z (Cmd+Z on a Mac) while it shows. Once the notice is gone, the discard is final. See [Discard and undo](/editor#discard-and-undo). |
 
 ## Zones and pages
@@ -66,7 +69,7 @@ Four questions that settle most reports before any digging.
 | The maintenance page does not show the design at all | The maintenance mode turned on from the command line (`admin/cli/maintenance.php`) is served before any theme, and the installation and upgrade screens never show the zone. |
 | The maintenance page shows an old version of its design after an update | An update does not render it again. Publish its design again. |
 | The error zone does not show on an error | It shows on the error page Moodle prints before a page has started and on the page not found of Moodle's router. An error that comes once a page has started printing shows no zone. |
-| A static page shows page not found | The page was never published, or its address changed. Visitors see page not found until the first **Publish**; the admins who build the pages see the draft there. See [Static pages](/static-pages#what-visitors-see). |
+| A static page shows page not found | The page was never published, its address changed, the visitor may not see it (outside its cohorts, or the guest user), or mooBuilder is not the active theme. Visitors see page not found until the first **Publish**; the admins who build the pages see the draft there. While another theme is active, every static page answers page not found and the **Pages** view of the editor says so. See [Static pages](/static-pages#what-visitors-see). |
 | The address of a static page changed | When Moodle's router is configured later, addresses move from `/r.php/theme_moobuilder/page/<address>` to the shorter `/theme_moobuilder/page/<address>`. See [The address of a page](/static-pages#the-address-of-a-page). |
 
 ## Import and export
