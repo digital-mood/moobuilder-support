@@ -26,7 +26,7 @@ The secondary colour is a colour of mooBuilder's designs. Moodle's own grey butt
 - **Moodle default**: the font of Boost.
 - **System font**: the font of the visitor's device.
 - **Serif**: a serif font installed on the visitor's device.
-- A font of your own: **Add a font (WOFF2 file)** uploads it, up to 2 MB. A variable font brings every weight in one file. Other font formats have to be converted to WOFF2 first.
+- A font of your own: **Add a font (WOFF2 file)** uploads it, up to 2 MB. A variable font brings every weight in one file. A font with a single weight (a static font) is used as the normal weight (400), and the browser makes bold text from it, so upload the regular file of the family, not its semibold or bold one. Other font formats have to be converted to WOFF2 first.
 
 **Font of the headings**: **Same as the text**, or any of the fonts above.
 
