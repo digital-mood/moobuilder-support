@@ -16,7 +16,7 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
-## Unreleased
+## 0.9.0 (2026-12-18)
 
 ### Added
 
