@@ -22,7 +22,7 @@ No. Until you publish something, a site with mooBuilder looks exactly like a sit
 No. mooBuilder keeps its own configuration, so the settings of the Boost settings form (preset, brand colour, background images, raw SCSS) do not apply while mooBuilder is active. Set colours, fonts and corners in the [global styles](/global-styles). The colour modes setting of Boost is the exception: mooBuilder follows it.
 
 **What happens if I switch back to another theme?**
-Your designs stay stored, but the site stops showing them. Select mooBuilder again and they are back. The editor keeps working meanwhile, and warns you that mooBuilder is not the active theme.
+Your designs stay stored, but the site stops showing them, and the addresses of your [static pages](/static-pages#what-visitors-see) answer page not found. Select mooBuilder again and they are back. The editor keeps working meanwhile, and warns you that mooBuilder is not the active theme.
 
 **In which languages is the editor?**
 English. The texts of your designs are yours: write them in any language, and use the multi-language content filter of Moodle in HTML content if your site has several.
