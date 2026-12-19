@@ -61,7 +61,7 @@ Prints above Moodle's own error message, which stays as it is (the error, the mo
 
 An error that comes once a page has started printing shows no zone. On an error page, the front page and dashboard zones are left out. If anything fails while the zone itself is rendered, which may be the very cause of the error, it prints nothing.
 
-The error page takes no block that reads data of the site: no courses and no course header.
+The error page takes no block that reads data of the site: no courses, no course header, and none of the blocks of Moodle data or of the personal area. See [Which zones take which blocks](/blocks/#which-zones-take-which-blocks).
 
 ## Maintenance page
 

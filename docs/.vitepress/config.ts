@@ -35,21 +35,23 @@ const usingTheEditor = [
   { text: 'Version history', link: '/history' }
 ]
 
+// The blocks by family, as on the All blocks page. Each family folds in the sidebar.
+const b = (text: string, slug: string) => ({ text, link: `/blocks/${slug}` })
+const blockFamilies = [
+  { text: 'Basic', collapsed: true, items: [b('Hero', 'hero'), b('Text', 'text'), b('Image', 'image'), b('Button', 'button'), b('Cards', 'cards'), b('Video', 'video'), b('Frequently asked questions', 'faq'), b('Testimonials', 'testimonials'), b('Stats', 'stats'), b('Divider', 'divider'), b('Columns (legacy)', 'columns')] },
+  { text: 'Header and footer', collapsed: true, items: [b('Links', 'links'), b('Contact details', 'contact'), b('Legal links', 'legal'), b('Copyright', 'copyright'), b('Logo', 'logo'), b('Language selector', 'langselector')] },
+  { text: 'Marketing', collapsed: true, items: [b('Pricing table', 'pricing'), b('Steps', 'steps'), b('Logos and partners', 'logos'), b('Team', 'team'), b('Gallery', 'gallery'), b('Slider', 'slider'), b('Tabs', 'tabs'), b('Countdown', 'countdown'), b('Notice banner', 'notice')] },
+  { text: 'Content', collapsed: true, items: [b('News', 'news'), b('Events', 'events'), b('Blog', 'blog'), b('Map', 'map'), b('Social links', 'social'), b('Table', 'table'), b('Quote', 'quote'), b('Icon list', 'iconlist')] },
+  { text: 'Moodle data', collapsed: true, items: [b('Courses', 'courses'), b('Course header', 'courseheader'), b('Course categories', 'coursecategories'), b('My courses', 'mycourses'), b('Progress', 'progress'), b('Upcoming deadlines', 'deadlines'), b('Recently accessed', 'recentcourses'), b('Badges', 'badges'), b('Calendar', 'calendar'), b('Course search', 'coursesearch')] },
+  { text: 'Personal area', collapsed: true, items: [b('Course analytics', 'courseanalytics'), b('Quiz attempts', 'quizattempts'), b('Participants', 'participants'), b('Recent forum posts', 'forumposts'), b('To do', 'todo'), b('Grades', 'grades')] },
+  { text: 'Forms', collapsed: true, items: [b('Contact form', 'contactform')] }
+]
+
 const blocks = [
   { text: 'All blocks', link: '/blocks/' },
-  { text: 'Hero', link: '/blocks/hero' },
-  { text: 'Text', link: '/blocks/text' },
-  { text: 'Image', link: '/blocks/image' },
-  { text: 'Columns', link: '/blocks/columns' },
-  { text: 'Courses', link: '/blocks/courses' },
-  { text: 'Course header', link: '/blocks/courseheader' },
-  { text: 'Button', link: '/blocks/button' },
-  { text: 'Cards', link: '/blocks/cards' },
-  { text: 'Video', link: '/blocks/video' },
-  { text: 'Frequently asked questions', link: '/blocks/faq' },
-  { text: 'Testimonials', link: '/blocks/testimonials' },
-  { text: 'Stats', link: '/blocks/stats' },
-  { text: 'Divider', link: '/blocks/divider' }
+  { text: 'Variants and headings', link: '/blocks/variants' },
+  { text: 'Icons', link: '/blocks/icons' },
+  ...blockFamilies
 ]
 
 const zonesAndPages = [
