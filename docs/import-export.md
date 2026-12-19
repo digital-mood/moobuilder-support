@@ -26,14 +26,15 @@ What a file contains:
 | Static pages | With **Download everything**: each published page with its settings, by its address. A page is carried even without blocks, because of its settings. |
 | Global styles | The published styles. |
 | Images and uploaded fonts | The ones the designs and styles use, inside the file. |
+| Translations | The [translated texts](/translations) of every block, in every language. |
 
-[Saved blocks](/saved-blocks) are not exported.
+[Saved blocks](/saved-blocks) and the [version history](/history) are not exported.
 
 ## Import
 
 1. Open **Import and export** and drop a mooBuilder file on **Import**, or select **Choose file**.
 2. The editor checks the file (**Checking the file...**) without changing anything, and lists what it would save as drafts: each zone, page and the global styles, marked **Replaces the current one** when there is one already.
-3. It also lists, under **Left out, because this site does not have them:**, any role or cohort the file names that your site lacks.
+3. It also lists, under **Left out, because this site does not have them:**, any role, cohort or language of the [visibility](/visibility) that your site lacks.
 4. Select **Import as drafts**.
 
 **Everything is imported as drafts.** Nothing changes on the site until you publish each zone, page and the global styles. An import from the dialogue of a zone takes any mooBuilder file, including one made with **Download everything**.
@@ -42,14 +43,14 @@ If you have changes that have not been saved yet, the editor asks you to wait un
 
 ### What happens to each part
 
-- **Zones**: the design becomes the draft of the zone. An empty zone that an older file carries is shown as **Empty, skipped** and changes nothing.
+- **Zones**: the design becomes the draft of the zone. A file made before 0.10.0 holds designs as a list of blocks: each block becomes a section of its own, with one row of one column, and looks the same. An empty zone that an older file carries is shown as **Empty, skipped** and changes nothing.
 - **Static pages**: matched by address. The design becomes the draft of the page with that address, or a new page is created with the settings of the file. An empty page in the file leaves a page your site already has as it is (**Empty, design kept**), and creates a missing one empty.
 - **Global styles**: become the draft of the global styles.
 - **Images and fonts**: stored on your site. An image already stored with the same content is reused. A file whose name is taken gets a new name, and the designs are updated to match.
 
-### Roles and cohorts
+### Roles, cohorts and languages
 
-Ids of roles and cohorts change from one site to another, so files carry roles by their **short name** and cohorts by their **id number**. On import, the ones your site does not have are taken out of the blocks and listed. A cohort without an id number is left out of an export. If you limit blocks or pages to cohorts and plan to move designs, give those cohorts an id number.
+Ids of roles and cohorts change from one site to another, so files carry roles by their **short name** and cohorts by their **id number**. Languages go by their code. On import, the ones your site does not have are taken out of the visibility of the sections, rows, columns and blocks, and listed. Translations are kept, also into languages your site has not installed. A cohort without an id number is left out of an export. If you limit parts or pages to cohorts and plan to move designs, give those cohorts an id number.
 
 ### When a file is refused
 

@@ -24,4 +24,4 @@ Every zone and every static page.
 
 - The video is embedded by Moodle's media players, so which addresses work depends on the players your site has enabled (**Site administration > Plugins > Media players**). On a new Moodle 5.3 site, YouTube and video files play; Vimeo plays once its player is enabled.
 - An address no player of the site can play is shown as a link, with the caption as its text when there is one.
-- Players start in the editor preview too, except at **Phone width**.
+- Players start in the editor preview too, except at **Tablet width** and **Phone width**.

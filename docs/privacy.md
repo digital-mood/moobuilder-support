@@ -5,19 +5,22 @@ description: What personal data mooBuilder stores, and how it works with Moodle'
 
 # Privacy
 
-mooBuilder implements Moodle's Privacy API. It stores one piece of personal data.
+mooBuilder implements Moodle's Privacy API. It stores two pieces of personal data, both about the admins who use the editor.
 
 ## What is stored about users
 
 | Data | What it is | Who has it |
 |---|---|---|
 | User preference `theme_moobuilder_sidenav` | Whether the navigation of the mooBuilder editor stays expanded or collapsed. | Admins who expanded or collapsed it in the editor. |
+| The [version history](/history) | The published versions of the designs and of the global styles, with who published each one and when. | Admins who published a zone, a static page or the global styles. |
+
+When Moodle exports the data of a user, the versions they published are included under **Published versions**: what each version is of (a zone, a static page or the global styles), which zone or page, and when it was published. When the data of a user is deleted, their versions stay in the history without a user.
 
 The preference is included when Moodle exports the data of a user (**Site administration > Users > Privacy and policies > Data requests**), described as "The navigation of the editor stays expanded." or "The navigation of the editor stays collapsed."
 
 ## What is not stored
 
-- **Designs, global styles and saved blocks** are site configuration. They do not record who made or changed them.
+- **Designs, drafts, global styles and saved blocks** are site configuration. They do not record who made or changed them; only the [history](/history) records who published each version.
 - **Static pages** are stored in their own table, which records no user: not who created a page, nor who changed it.
 - **Visibility by role and cohort** is worked out each time a page is displayed, from the roles and cohorts Moodle already holds. mooBuilder keeps no copy of them.
 - **Visitors** of the zones and static pages are not tracked by mooBuilder.

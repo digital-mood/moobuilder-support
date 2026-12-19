@@ -1,6 +1,6 @@
 ---
 title: The editor
-description: The mooBuilder editor screen by screen, the navigation, the top bar, the block list, the preview and the settings panel, drafts, publishing and discarding.
+description: The mooBuilder editor screen by screen, the navigation, the top bar, the Structure tree, the preview and the settings panel, drafts, publishing and discarding.
 ---
 
 # The editor
@@ -11,17 +11,17 @@ The editor is where you build every design of the site. It is a full screen page
 
 Only people with the `moodle/site:config` capability, which in a standard Moodle site means the site administrators. They see a **mooBuilder** link in the primary navigation of Moodle, whichever theme is active, and the editor is also at **Site administration > Appearance > Themes > mooBuilder**. Nobody else can open the editor or call its web services.
 
-![The editor with its five areas labelled: navigation, top bar, block list, preview and settings panel](/images/editor-layout.png)
+![The editor with its five areas labelled: navigation, top bar, Structure tree, preview and settings panel](/images/editor-layout.png)
 
 ## Navigation
 
 The navigation at the left chooses what you edit. It has three groups:
 
 - **Site**: the zones of the site, **Front page**, **Login page**, **Dashboard**, **Header**, **Footer** and **Course**.
-- **Pages**: **System pages** (the **Error page** and the **Maintenance page**, with a selector above the block list to switch between the two) and **Pages**, the list of your [static pages](/static-pages).
+- **Pages**: **System pages** (the **Error page** and the **Maintenance page**, with a selector above the Structure tree to switch between the two) and **Pages**, the list of your [static pages](/static-pages).
 - **Design**: **Global styles**.
 
-Following a link loads that view. The **Menu** button at the start of the top bar expands or collapses the navigation. Collapsed, it shows only the icons, with the name of each link as a tooltip. Your choice is remembered for you, in every view, until you change it. Before you choose, the views with a block list open it collapsed and the list of pages opens it expanded. In a narrow window the navigation is hidden and the **Menu** button opens it over the content, with the keyboard focus on its first link and kept inside it while it is open. Escape closes it and takes the focus back to **Menu**; a click outside closes it too.
+Following a link loads that view. The **Menu** button at the start of the top bar expands or collapses the navigation. Collapsed, it shows only the icons, with the name of each link as a tooltip. Your choice is remembered for you, in every view, until you change it. Before you choose, the views with a Structure tree open it collapsed and the list of pages opens it expanded. In a narrow window the navigation is hidden and the **Menu** button opens it over the content, with the keyboard focus on its first link and kept inside it while it is open. Escape closes it and takes the focus back to **Menu**; a click outside closes it too.
 
 ## Top bar
 
@@ -33,39 +33,52 @@ From left to right:
 | Status | Tells you what you are looking at: **Published** (everything is published, this is what visitors see), **Draft saved** (visitors still see the published version until you publish, or see nothing of it when nothing is published yet), **Not published** (the zone or page was never published: visitors see nothing of it until you publish), **Saving...** or **Not saved** (your latest changes could not be saved). |
 | **Undo** and **Redo** | Go back and forward through up to 50 changes. Keyboard: Ctrl+Z and Ctrl+Shift+Z (Cmd on a Mac). A burst of typing counts as one change. |
 | **Import and export** | Opens the [import and export](/import-export) dialogue. Zones and global styles only: a static page has no such button, and travels with **Download everything**. |
-| **Desktop width** and **Phone width** | The width of the preview. At phone width the preview is drawn in a 390 pixel frame, so the styles for small screens apply. Media players do not start inside it. |
+| **Version history** | The clock icon. Lists the last published versions, to preview or restore one. See [Version history](/history). |
+| **Desktop width**, **Tablet width** and **Phone width** | The width of the preview. See [Preview](#preview). |
+| **Language of the texts** | Only on a site with more than one language installed. Chooses whether you edit the default texts or their translation into a language. See [Translations](/translations). |
 | **Discard draft** | Throws the draft away. See [Discard and undo](#discard-and-undo). |
 | **Publish** | Makes the draft live. |
 | **Back to Moodle** | Goes back to the site Home page. |
 
-In a narrow window the bar folds: **Discard draft** becomes a trash icon, then **Back to Moodle** keeps only its arrow. Both keep their names for screen readers and tooltips. Below 992 pixels the bar stays at the top of the screen while you scroll, and the columns stack: the block list, then the settings of the selected block, then the preview. Selecting a block in the list scrolls to its settings.
+In a narrow window the bar folds: **Discard draft** becomes a trash icon, then **Back to Moodle** keeps only its arrow. Both keep their names for screen readers and tooltips. Below 992 pixels the bar stays at the top of the screen while you scroll, and the columns stack: the Structure tree, then the settings of the selected part, then the preview. Selecting a part in the tree scrolls to its settings.
 
-## Block list
+## Structure tree
 
-The column at the left of the preview lists the blocks of the zone in the order they print. For each block:
+The column at the left of the preview shows the design as a tree of sections, rows, columns and blocks, in the order they print. Each level folds. [Sections, rows and columns](/layout) explains each level and their settings.
 
-- **Drag to reorder**: drag the handle to move the block. **Move up** and **Move down** do the same from the keyboard.
+- **Add section**, at the end of the tree, adds a section with one row of one column. **Add row**, inside each section, adds a row with the columns you choose. **Add block** is in the panel of a column.
+- **Drag to reorder**: drag the handle to move a section, a row or a block, also a block to another column. **Move up** and **Move down** do the same from the keyboard; at the edge of its column a block moves into the next or previous column, and at the edge of its section a row moves into the next or previous section.
+- **Duplicate**: the copy appears right below the original, selected. It shares only its images with the original.
+- **Remove**: removes the part, with everything inside. **Undo** brings it back.
+- **Scheduled** or **Limited**: shown next to a part with dates, or with other [visibility](/visibility) rules.
 - **Low contrast** or **Check contrast**: shown next to a block whose text may be hard to read. **Check contrast** marks a block with a background image and no layer over it (see [Design options](/design-options#background-image)).
 
-Selecting a block from the keyboard takes the focus to the title of its settings. After you move, duplicate or remove a block, the focus stays on the nearest control of the list.
-- **Duplicate**: the copy appears right below the original, selected. It shares only its images with the original.
-- **Remove**: removes the block. **Undo** brings it back.
+Selecting a part from the keyboard takes the focus to the title of its settings. After you move, duplicate or remove a part, the focus stays on the nearest control of the tree.
 
 **Add block** opens **Add a block**, with two tabs:
 
 - **Block types**: the [block types](/blocks/) the zone takes. Not every block goes in every zone: the error and maintenance pages take no block that reads data of the site, and the course header goes only in the course zone.
-- **Saved blocks**: the [blocks you saved](/saved-blocks) whose type the zone takes. **Insert block** adds a copy.
+- **Saved blocks**: the [blocks and sections you saved](/saved-blocks) that the zone takes. **Insert block** adds a copy.
 
 ![The Add a block dialogue with the Block types tab open](/images/add-block.png)
 
 ## Preview
 
-The preview is rendered by the server with the same templates the site uses, a moment after each change. It always shows every block, whatever its [visibility](/visibility).
+The preview is rendered by the server with the same templates the site uses, a moment after each change. It always shows every part, whatever its [visibility](/visibility), and dims the parts that are outside their dates.
 
-- Clicking a block selects it.
-- Clicking a one line text (a title, a button label, the name in a testimonial, the question of a frequently asked question...) edits it right there. Enter or a click elsewhere keeps the text, Escape gives the previous text back, a paste is kept as one line of plain text, and **Undo** takes it back. The field in the panel follows as you type. After Enter or Escape the keyboard focus goes to the block in the list.
+- Clicking a block selects it. Clicking around blocks selects the column, row or section there, outlined with its name.
+- Empty sections and columns show as dashed boxes you can click. The site never shows them.
+- Clicking a one line text (a title, a button label, the name in a testimonial, the question of a frequently asked question...) edits it right there. Enter or a click elsewhere keeps the text, Escape gives the previous text back, a paste is kept as one line of plain text, and **Undo** takes it back. The field in the panel follows as you type. After Enter or Escape the keyboard focus goes to the block in the tree.
 - A one line text you empty keeps a dashed box of one line in the preview, so you can still click it to type a new text. The box shows only in the editor: on the site an empty text takes no room.
 - Clicking any other text or an image selects its block and takes the cursor to the field that edits it in the panel.
+
+The width buttons of the top bar draw the preview at three widths, each with the styles of that screen, so you can check how each row [stacks](/layout#tablets-and-phones):
+
+- **Desktop width**: the width of the canvas.
+- **Tablet width**: a frame holding a page exactly 768 pixels wide, under the caption **Tablet, 768 px**. Where the canvas is narrower, the frame keeps that width and is drawn smaller.
+- **Phone width**: a frame 390 pixels wide.
+
+Media players of Moodle do not start inside the tablet and phone frames.
 
 The top bar stays at the top while the page scrolls and, on wide screens, so does the preview.
 
@@ -73,13 +86,13 @@ The preview of a zone or a page is drawn with the published [global styles](/glo
 
 ## Settings panel
 
-The panel at the right shows the settings of the selected block in three tabs:
+The panel at the right shows the settings of the selected part. For a section, a row or a column, see [Settings of each level](/layout#settings-of-each-level). For a block, it has three tabs:
 
 - **Content**: the settings of the block type, described on the page of each [block](/blocks/). At its end, **Save this block** keeps the block to reuse it.
-- **Design**: the [design options](/design-options) every block has: background colour and image, space above and below, alignment and width.
-- **Visibility**: [who can see this block](/visibility).
+- **Design**: the [design options](/design-options) every block has: background colour and image, space above and below, alignment and width (no width in a row of several columns, where the column sets it).
+- **Visibility**: [who can see this block, when and where](/visibility).
 
-Lists inside a block (the columns of a columns block, the cards of a cards block, the questions of a frequently asked questions block...) have **Add another** and **Remove**, and are reordered by their handle or their arrows. Each type has its own maximum.
+Lists inside a block (the columns of the legacy columns block, the cards of a cards block, the questions of a frequently asked questions block...) have **Add another** and **Remove**, and are reordered by their handle or their arrows. Each type has its own maximum.
 
 Texts in HTML are edited with Moodle's own text editor, TinyMCE, with the plugins your site has enabled. Images (JPEG, PNG, GIF, WebP) can be uploaded from it and are stored with the other images of the designs. Videos and audios can only be embedded by their address. If TinyMCE is turned off on your site, those fields are plain text areas.
 

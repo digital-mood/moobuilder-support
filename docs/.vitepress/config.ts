@@ -27,9 +27,12 @@ const gettingStarted = [
 
 const usingTheEditor = [
   { text: 'The editor', link: '/editor' },
+  { text: 'Sections, rows and columns', link: '/layout' },
   { text: 'Design options', link: '/design-options' },
-  { text: 'Block visibility', link: '/visibility' },
-  { text: 'Saved blocks', link: '/saved-blocks' }
+  { text: 'Visibility', link: '/visibility' },
+  { text: 'Translations', link: '/translations' },
+  { text: 'Saved blocks', link: '/saved-blocks' },
+  { text: 'Version history', link: '/history' }
 ]
 
 const blocks = [
@@ -121,7 +124,7 @@ export default defineConfig({
       },
       {
         text: 'Editor',
-        activeMatch: '^/(editor|design-options|visibility|saved-blocks|global-styles|import-export)',
+        activeMatch: '^/(editor|layout|design-options|visibility|translations|saved-blocks|history|global-styles|import-export)',
         items: [
           { text: 'Using the editor', items: usingTheEditor },
           { text: 'Design', items: design }

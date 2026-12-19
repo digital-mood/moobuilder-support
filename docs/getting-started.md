@@ -50,7 +50,9 @@ If you prefer to build one zone at a time, open it in the navigation at the left
 
 ## 3. Edit the blocks
 
-Select a block in the list at the left or click it in the preview. Its settings open in the panel at the right, in three tabs: **Content**, **Design** and **Visibility**. Short texts such as titles and button labels can also be edited right in the preview. See [The editor](/editor) for every control.
+The **Structure** tree at the left shows the design as sections, rows, columns and blocks. Add a section with **Add section**, a row of up to four columns with **Add row**, and blocks with **Add block** in the panel of a column. See [Sections, rows and columns](/layout).
+
+Select a block in the tree or click it in the preview. Its settings open in the panel at the right, in three tabs: **Content**, **Design** and **Visibility**. Short texts such as titles and button labels can also be edited right in the preview. See [The editor](/editor) for every control.
 
 Replace the sample texts of the templates with your own. Texts that look like figures in the templates (for example `000` in the stats of **Training portal**) are placeholders, not data.
 

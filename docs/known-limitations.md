@@ -38,7 +38,32 @@ takes the place of the heading of the course.
 
 Meanwhile, keep the headings of the header zone short, and start a content zone with the heading that names the page.
 
+## Accessibility: the search of languages is not a combo box
+
+In the **Languages** group of the [Visibility](/visibility) tab, the search of languages works like the search of roles
+and cohorts: the matches are a list of buttons under the field, and each language chosen is a chip with a remove button.
+
+Meanwhile, type to filter and use Tab to reach the language to add.
+
+## Hiding by device hides with CSS only
+
+The **Desktop**, **Tablet** and **Phone** switches of the [Visibility](/visibility#devices) tab hide a part with the
+styles of the page at those widths. The part is still in the HTML of the page, so search engines, screen readers in some
+modes and anyone who reads the page source still get it.
+
+Never use it to hide information. To keep a part away from some people, use the audience, the schedule or the
+languages, which leave it out of the page.
+
+## The language selector of the top bar does not fold
+
+When the top bar of the editor runs short of room, **Discard draft** and **Back to Moodle** fold to icons, but the
+**Language of the texts** selector keeps its width. In a narrow window, the bar breaks into two lines sooner on a site
+with several languages.
+
+Meanwhile, a window of 1280 pixels or more keeps the bar on one line.
+
 ## Accessibility: not tested with real screen readers yet
 
 The editor and the zones are checked by automated tests and a review of names, roles, focus order and announcements,
-not yet with VoiceOver, NVDA or JAWS.
+not yet with VoiceOver, NVDA or JAWS. What each reader announces, especially for the lists above, the texts edited on the
+preview, the **Structure** tree and the preview of a version of the history, needs a manual pass.
