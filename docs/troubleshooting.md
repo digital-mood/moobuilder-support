@@ -81,7 +81,7 @@ Four questions that settle most reports before any digging.
 | **This file was made with a newer version of mooBuilder. Update mooBuilder on this site to import it.** | Update mooBuilder on the site that imports. See [Updating](/updating). |
 | **This mooBuilder file holds no design and no styles.** | Nothing was published on the site that exported it. Publish first, then export again: an export holds what is published, never the drafts. |
 | A design is refused because of a block | The design holds a block its zone does not take. |
-| Some roles or cohorts are listed as left out | The importing site does not have them. Roles travel by short name and cohorts by id number: give the cohorts an id number on both sites. See [Roles and cohorts](/import-export#roles-and-cohorts). |
+| Some roles or cohorts are listed as left out | The importing site does not have them. Roles travel by short name and cohorts by id number: give the cohorts an id number on both sites. See [Roles, cohorts and languages](/import-export#roles-cohorts-and-languages). |
 | The import changed nothing on the site | Everything is imported as **drafts**. Publish each zone, page and the global styles. |
 | **Download file** gives nothing | Nothing is published in this zone yet. An export holds only what is published. |
 
