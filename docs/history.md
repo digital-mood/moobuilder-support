@@ -7,7 +7,7 @@ description: The last 20 published versions of each mooBuilder zone, static page
 
 Every time you publish a zone, a static page or the global styles, mooBuilder keeps the version you published, with who published it and when. You can look at an earlier version and bring it back.
 
-<!-- Screenshot pending: ![The Version history dialogue of the front page with the live version and two earlier ones](/images/history.png) -->
+![The Version history dialogue of the front page with the live version and an earlier one](/images/history.png)
 
 ## Open the history
 

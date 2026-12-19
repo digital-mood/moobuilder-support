@@ -9,7 +9,7 @@ Every section, row, column and block has a **Visibility** tab. It decides who se
 
 The tab has four groups, each folding to a short summary of what it says: **Audience**, **Schedule**, **Devices** and **Languages**. A part is shown only when all of them agree, and a part inside another is shown only when that one is too: a block in a hidden section is hidden.
 
-![The Visibility tab of a block, with Logged in users on, Guests off and the Student role chosen](/images/visibility-tab.png)
+![The Visibility tab of a block, with Logged in users on, Guests off and the Student role chosen, and the Schedule, Devices and Languages groups folded with what they say](/images/visibility-tab.png)
 
 ## Audience
 

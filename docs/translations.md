@@ -7,7 +7,7 @@ description: Translate the texts of mooBuilder blocks into each language of the 
 
 On a site with more than one language pack installed, the texts of every block can be translated into each of them, field by field, right in the editor. There is no multi-language syntax to write: each visitor sees the texts in their language.
 
-<!-- Screenshot pending: ![The editor with Spanish chosen as the language of the texts: the panel shows the translated fields of a hero and how many are translated](/images/translations.png) -->
+![The editor with Spanish chosen as the language of the texts: the preview in Spanish, the blocks marked Not translated in the Structure tree, and the translated fields of a hero in the panel](/images/translations.png)
 
 ## Choose the language of the texts
 

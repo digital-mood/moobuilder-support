@@ -9,7 +9,7 @@ Every block, whatever its type, has the same **Design** tab. Left alone, a block
 
 [Sections and rows](/layout) have the same tab, with two differences: a section has no **Alignment**, and a row has no **Width**, since it takes the width of its section. A background on a section or a row spans every row or column inside it. A column has no design tab: its panel sets only the alignment of its blocks.
 
-![The Design tab of a hero block with the brand colour as background, a background image and the dark layer](/images/design-tab.png)
+![The Design tab of a section with a background image, the dark layer, large space above and below and full width](/images/design-tab.png)
 
 ## Background colour
 

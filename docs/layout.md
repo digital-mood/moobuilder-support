@@ -16,7 +16,7 @@ A design is laid out in four levels, each one inside the one before:
 
 Sections, rows and columns have [design options](/design-options) and [visibility](/visibility) of their own, like blocks. A section with a background colour or image, for example, puts every row inside it on that background.
 
-<!-- Screenshot pending: ![The Structure tree of a front page with a section open, its row of two columns and the blocks of each column](/images/editor-structure.png) -->
+![The editor with the row of the second section selected: the Structure tree with the row, its two columns and their blocks, and the Layout tab of the row in the panel](/images/editor-structure.png)
 
 ## The Structure tree
 
