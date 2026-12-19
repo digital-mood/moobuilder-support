@@ -17,13 +17,22 @@ Open **Pages** in the navigation of the editor. The list shows, for each page, i
 
 The **Status** is **Draft** (never published), **Published**, or **Unpublished changes** (published, with a draft that differs).
 
-**New page** asks for a title and makes the address from it. You can change both later, in the settings of the page. **Create page** creates it and opens it.
+**New page** opens a dialogue to start the page:
+
+- **Start from**: **Blank page** (an empty page, to build with sections and blocks) or one of the page templates that come with mooBuilder: **Landing page**, **Courses**, **About us**, **Contact**, **Pricing**, **FAQ** and **Event**. The summary under the fields says what the template holds.
+- **Title**, **Address** (left empty, it is made from the title) and **Who sees it**. You can change them later, in the settings of the page.
+
+**Create page** creates the page with the design of the template as its draft, and opens it. Visitors see nothing of it until you publish it.
+
+![The New page dialogue with the Landing page template chosen and the title Spring open day](/images/editor-new-page.png)
+
+The **Courses** template is built around the [course catalogue](/blocks/catalogue): a heading, the catalogue with its search and filters, and a call to action.
 
 ![The Pages view with three pages in different states and the New page button](/images/pages-list.png)
 
 ## Editing a page
 
-Opening a page edits its design like a zone, with the same automatic draft, **Publish** and **Discard draft**. Until the page is published for the first time, the status in the top bar says **Not published**. It takes every block type except the course header. An empty page offers the **About page** template.
+Opening a page edits its design like a zone, with the same automatic draft, **Publish** and **Discard draft**. Until the page is published for the first time, the status in the top bar says **Not published**. It takes every block type except the personal area blocks and the blocks tied to one zone (course header, course details, category header and menu). A page without blocks also offers the **About page** and **Course catalogue** starter templates.
 
 While no block is selected, the panel shows the **Page settings**. They apply at once: only the design waits for **Publish**.
 

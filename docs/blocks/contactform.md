@@ -62,7 +62,7 @@ Whatever stops a message, the visitor sees the same error, except the limit of t
 
 ## Zones
 
-The **Front page**, **Login page**, **Dashboard**, **Footer** and **Course** zones, and static pages. **Add block** does not offer it in the **Header**, **Error page** or the **Maintenance page**.
+The **Front page**, **Login page**, **Dashboard**, **Footer** and **Course page** zones, and static pages. **Add block** does not offer it in any other zone.
 
 ## Notes
 

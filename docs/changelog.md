@@ -16,6 +16,44 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 0.12.0 (2026-12-19)
+
+### Added
+
+- **Six new zones.** See [Zones](/zones).
+  - [Enrol page](/zones#enrol-page): above the enrolment options of a course.
+  - [Activity pages](/zones#activity-pages): above the content of the pages of an activity that a student sees, never during a quiz or lesson attempt, on the submission page of an assignment or on the pages where a teacher manages an activity.
+  - [Reports](/zones#reports): above every page with the report layout, such as the gradebook and the logs.
+  - [Categories](/zones#categories): above the list of courses of a category, with a general design and a design of its own for any category, inherited by its subcategories.
+  - [Quiz page](/zones#quiz-page): above the question of a quiz with a browser security rule, with text, images, notices and dividers only, and no links or buttons.
+  - [Sign up page](/zones#sign-up-page): beside the sign up form, which shows the login design while it has none.
+- **The footer zone on the login pages.** The footer zone now prints under the split screen of every page of the login flow. See [Login page](/zones#login-page).
+- **Menus.** Build the menus of the site once in **Design > Menus**, with up to three levels, mega menus with a featured item, icons, translations and the visibility of each item, with drafts and history, and show them with the new [menu block](/blocks/menu) of the header or the footer. Links are checked: only web addresses, addresses of the site, and plain `mailto:` and `tel:` links are kept. See [Menus](/menus).
+- **Four block types**: the [course catalogue](/blocks/catalogue), a full list of courses with a search, filters by category, tags and custom fields, pages and the grid and list views; [course details](/blocks/coursedetails), for the course and enrol pages, with the duration, the teachers and the price of a course; [category header](/blocks/categoryheader), for the category zone; and the [menu](/blocks/menu).
+- **The template library.** **Add section** offers a blank section, section templates by category with a live preview, and your saved sections. See [Template library](/editor#template-library).
+- **New page from a template.** **New page** starts a static page blank or from one of seven page templates. See [Static pages](/static-pages#the-list-of-pages).
+- **Designs of the categories and menus in exports.** Categories travel by id number or by the path of their names, and menus by name. See [Import, export and design packs](/import-export#categories).
+- **A design pack can create static pages.** **Company academy** creates a **Courses** page with the course catalogue.
+- **Starter templates** for the six new zones.
+
+### Changed
+
+- **The navigation of the editor** has **Login and sign up**, **Course pages** and **Categories** under **Site**, the quiz page under **System pages**, and **Menus** under **Design**. Zones that share a link have a selector that says where each one prints. See [The editor](/editor#navigation).
+- **Add block** shows every block type with its own icon.
+- **The course header block** also goes in the enrol page zone.
+- **A contact form of the footer zone** can be sent by visitors without a session only from the login page itself while the site forces the login, and does not show on the other pages of the login flow.
+- **A user halfway through the login** (with a second factor to pass, a password to change or a profile to complete) sees the login pages as Boost prints them, without zones.
+
+### Fixed
+
+- **The course search block keeps its order** on every visit: once Moodle had cached the list of courses, a second visit could show them in another order.
+- The label above the title of the **Cards with author** variant of the blog block is aligned like the title.
+
+### Upgrade notes
+
+- The upgrade creates the tables of the menus and of the designs of the categories. Existing designs are kept as they are.
+- The new zones print nothing until you give them a design, so the pages they cover stay as they were.
+
 ## 0.11.0 (2026-12-19)
 
 ### Added

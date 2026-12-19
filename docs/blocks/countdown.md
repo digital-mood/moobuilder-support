@@ -39,7 +39,7 @@ The texts of the heading, the text for the end and the button can be edited righ
 
 ## Zones
 
-The **Front page**, **Login page**, **Dashboard**, **Header**, **Footer**, **Course** and **Error page** zones, and static pages. **Add block** does not offer it in the **Maintenance page**. The maintenance page is stored already rendered, so its figures would never move.
+Every zone but the **Maintenance page** and the **Quiz page**, and static pages. The maintenance page is stored already rendered, so its figures would never move.
 
 ## Notes
 

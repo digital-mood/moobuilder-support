@@ -51,7 +51,7 @@ The texts of the heading, and the name, price, period, description, badge and bu
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.
 
 ## Notes
 

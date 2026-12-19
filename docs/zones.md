@@ -1,6 +1,6 @@
 ---
 title: Zones
-description: Where each mooBuilder zone prints on a Moodle site, the front page, login page, dashboard, header, footer, course, error page and maintenance page.
+description: Where each mooBuilder zone prints on a Moodle site, from the front page, login and sign up pages to the pages of a course, the categories, the quiz page, the error page and the maintenance page.
 ---
 
 # Zones
@@ -12,15 +12,23 @@ A zone is a place on the site where mooBuilder prints a design. Each zone has on
 | Zone | Where it prints |
 |---|---|
 | [Front page](#front-page) | The site Home page |
-| [Login page](#login-page) | The left panel of the login page |
+| [Login page](#login-page) | The left panel of the login page and the other pages of the login flow |
+| [Sign up page](#sign-up-page) | The left panel of the sign up page |
 | [Dashboard](#dashboard) | The top of the Dashboard of every user |
 | [Header](#header-and-footer) | A band under the navigation bar, on almost every page |
-| [Footer](#header-and-footer) | The bottom of almost every page |
-| [Course](#course) | The top of the main page of every course |
+| [Footer](#header-and-footer) | The bottom of almost every page, the pages of the login flow included |
+| [Course page](#course-page) | The top of the main page of every course |
+| [Enrol page](#enrol-page) | Above the enrolment options of a course |
+| [Activity pages](#activity-pages) | Above the content of the pages of an activity that a student sees |
+| [Reports](#reports) | Above every page with the report layout |
+| [Categories](#categories) | Above the list of courses of a category |
+| [Quiz page](#quiz-page) | Above the question, on the quiz pages of the secure layout |
 | [Error page](#error-page) | Error pages, above Moodle's message |
 | [Maintenance page](#maintenance-page) | The page shown while the site is in maintenance mode |
 
 Static pages also have a design each: see [Static pages](/static-pages).
+
+In the editor, some zones share one link of the navigation, with a selector above the Structure tree that says where each one prints: **Login and sign up** (login page and sign up page), **Course pages** (course page, enrol page, activity pages and reports) and **System pages** (error page, maintenance page and quiz page). See [The editor](/editor#navigation).
 
 ## Front page
 
@@ -30,9 +38,23 @@ If **Force login** is on, visitors who are not logged in are sent to the login p
 
 ## Login page
 
-Prints in the left panel of Moodle's split screen login, in place of Boost's welcome panel, on the login page and the other pages of the login flow. A [hero](/blocks/hero) stretches to fill the panel, so a design with a single hero and a background image covers it. Like Boost's panel, it is hidden on small screens.
+Prints in the left panel of Moodle's split screen login, in place of Boost's welcome panel, on the login page and the other pages of the login flow (forgotten password, the second factor of the login and so on). Moodle's forms are never changed. A [hero](/blocks/hero) stretches to fill the panel, so a design with a single hero and a background image covers it. Like Boost's panel, it is hidden on small screens.
 
-![The login page with a hero on a background image in the left panel](/images/zone-login.png)
+The [footer zone](#header-and-footer) prints under the split screen of every page of the login flow, with or without a login design. Without a login design, those pages keep Boost's welcome panel above the footer.
+
+![The login page with the login zone in the left panel and the footer zone under the split screen](/images/zone-login-footer.png)
+
+A user halfway through the login (with a second factor to pass, a password to change or a profile to complete) sees those pages as Boost prints them, without zones.
+
+## Sign up page
+
+Prints in the left panel of the sign up page (`login/signup.php`), in place of the login zone. That page exists only while self registration is on (**Site administration > Plugins > Authentication > Manage authentication > Self registration**, such as **Email-based self-registration**).
+
+While the sign up zone has no design, the sign up page shows the design of the login zone. A sign up design that prints nothing still replaces the login design there.
+
+![The sign up page with the sign up zone in the left panel beside the New account form](/images/zone-signup.png)
+
+A [contact form](/blocks/contactform) of the login zone does not show on the sign up page.
 
 ## Dashboard
 
@@ -42,15 +64,80 @@ A [courses](/blocks/courses) block set to **Courses of the person looking at the
 
 ## Header and footer
 
-Print on every page that uses Boost's main page layout, which is almost all of them: the header as a band right under the navigation bar, the footer at the bottom of the page. Moodle's own navigation bar and its help button stay as they are. The login page, pop-up windows and embedded pages do not show them.
+Print on every page that uses Boost's main page layout, which is almost all of them: the header as a band right under the navigation bar, the footer at the bottom of the page. Moodle's own navigation bar and its help button stay as they are. Pop-up windows and embedded pages do not show them.
+
+The pages of the login flow show the footer zone, under the split screen, and never the header zone: Boost's login has no navigation bar.
 
 Both span the whole width of the window. While the header is on screen, open drawers (the course index, the blocks drawer) and their buttons sit below it, and go back up as it scrolls away. While the footer is on screen, the drawers end above it. Without JavaScript the drawers stay where Boost puts them.
 
-## Course
+The [menu block](/blocks/menu) goes only in these two zones: in the header it shows a navigation that can open mega menus, in the footer groups of links. See [Menus](/menus).
+
+## Course page
 
 One design for every course, printed at the top of the main page of each course, above the course content, which stays as Moodle draws it. It is not shown on the pages of activities or of a single section.
 
-The course zone is the only one that takes the [course header](/blocks/courseheader) block, which shows the category, the name, the teachers and the progress of the course the visitor is in.
+The [course header](/blocks/courseheader) and [course details](/blocks/coursedetails) blocks go only in the course page and enrol page zones: they read the course the visitor is in.
+
+## Enrol page
+
+Prints on the enrolment page of a course (`enrol/index.php`, **Enrolment options**), above the enrolment methods, which Moodle prints as always: the form of the self enrolment, the button of a payment and so on. It is what someone who is not enrolled yet sees of a course, so it is the place for the [course details](/blocks/coursedetails) block: the summary, the duration, the teachers and the price.
+
+![The enrol page with a course details block With image beside a Compact one with the price, above the enrolment options of Moodle](/images/zone-enrol.png)
+
+A [course header](/blocks/courseheader) block here takes the place of the heading of the page, as on the main page of the course.
+
+## Activity pages
+
+One design for every activity, printed above the content of the pages of an activity that a student sees, with Moodle's `incourse` layout:
+
+- the main page of each activity (the page of a resource, a forum, the front page of a quiz...),
+- a discussion of a forum, an entry of a glossary and the form of a feedback.
+
+![The page of a page resource with a notice of the activity zone above its content](/images/zone-activity.png)
+
+::: info Never during work against the clock, never on teacher pages
+The activity zone never prints where a student works against the clock or must not be distracted: the attempt of a quiz, its summary and its review, the review of one question, the page that starts a timed attempt or asks for its password, every page of a lesson (a lesson goes straight into its pages, which can have a time limit, so its front page cannot be told apart from an attempt) and the submission page of an assignment.
+
+It never prints on the pages where a teacher edits or manages an activity either: its settings, the editing of a quiz, its grades, results and overrides, the grading of an assignment, the subscribers of a forum. A page that a module or plugin adds is left out too, until mooBuilder lists it.
+:::
+
+## Reports
+
+Prints above every page with Moodle's `report` layout: the gradebook, the logs, the completion reports and the reports of plugins, of a course or of the site.
+
+![The grader report of a course with a notice of the report zone above it](/images/zone-report.png)
+
+## Categories
+
+Prints above the list of courses of a category (`course/index.php`), and nowhere else. It has a **general design**, and each category can have a **design of its own**:
+
+- The page of a category shows its own design, or else the design of its nearest parent that has one, or else the general design.
+- The top of the list of categories (`course/index.php` without a category) always shows the general design.
+- A category the visitor may not see shows nothing.
+
+![The page of the Business category with the general design: a category header Banner and a course catalogue](/images/zone-category.png)
+
+The [category header](/blocks/categoryheader) block goes only in this zone. It shows the category of the page (its name, description, image and figures), so one general design takes the texts of every category it is shown on. A [course catalogue](/blocks/catalogue) set to **The category of the page** lists the courses of that category.
+
+![The page of the Science category with a design of its own: a category header Split](/images/zone-category-own.png)
+
+In the editor, the **Category** selector above the Structure tree chooses which design you edit: the general design first, then every category, each marked **Own design**, **Uses** and the name of the parent whose design it shows, or **Uses the general design**. See [The editor](/editor#categories).
+
+Deleting a category deletes its design and its history. The designs of the categories travel with an [export](/import-export#categories).
+
+## Quiz page
+
+Prints above the question on the pages of a quiz that use the secure layout of Moodle, that is a quiz with a browser security rule, such as **Full screen pop-up with some JavaScript security** or Safe Exam Browser.
+
+![A quiz attempt in the secure layout with a notice of the quiz page zone above the question](/images/zone-quiz-page.png)
+
+::: warning A zone made so that nobody leaves the attempt
+- It takes only the **Text**, **Image**, **Notice banner** and **Divider** blocks, and never a block that reads data of the site.
+- A notice here has no button, no link and no close button.
+- No block here has a link: the links in a text keep their words without the link. They are removed when the design is saved, imported and displayed, and the links that the filters of Moodle add while the page is displayed (an address or the name of an activity turned into a link) are taken out too.
+:::
+
+It prints only for a user who has completed the login: never on the other pages of that layout (the acceptance of the site policies and the second factor of the login, which stay exactly as in Boost), never to a visitor without a session or the guest user, and never while the user still has site policies to accept, a second factor to pass, a password to change or a profile to complete. Wherever it prints nothing, the page is Boost's own secure layout.
 
 ## Error page
 
@@ -76,13 +163,15 @@ That page must not touch the database, so the zone works differently:
 
 The maintenance mode turned on from the command line (`admin/cli/maintenance.php`) is not covered: Moodle serves that page before it loads any theme. The installation and upgrade screens do not show the zone either.
 
-In the editor, the error and maintenance pages share the **System pages** link of the navigation, with a selector (**Error** and **Maintenance**) above the Structure tree.
+## A zone never breaks the page
+
+A design that cannot be read, or anything that fails while a zone is rendered, prints nothing in that zone, and the page under it is Moodle's.
 
 ## Drawers and the width of zones
 
 On pages with a limited width (a course, the dashboard, the site Home page), Moodle 5.3 shows an open drawer as a card beside the content column, on wide screens. The zones then behave in two ways:
 
 - The **header** and **footer** frame the page: they keep spanning the whole width with a drawer open.
-- The **front page**, **dashboard**, **course** and **error** zones are content: with a drawer open, they take the width of the content column, and the drawer sits beside them. With the drawers closed, and on smaller screens, they span the whole width.
+- The **front page**, **dashboard**, **course page**, **enrol page**, **activity pages**, **reports**, **categories** and **error page** zones are content: with a drawer open, they take the width of the content column, and the drawer sits beside them. With the drawers closed, and on smaller screens, they span the whole width. They are part of the main region of the page, so **Skip to main content** lands on them.
 
 A page with a zone gives the zone the whole width and gives the side room back to the content column, so the content keeps its place. With a drawer open, it may sit a few pixels away from where Boost puts it.

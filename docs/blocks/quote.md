@@ -35,4 +35,4 @@ The texts of the heading, the quotation, the name and the role can be edited rig
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.

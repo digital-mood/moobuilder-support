@@ -45,7 +45,7 @@ The texts of the heading, and the title, place and button of each event, can be 
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.
 
 ## Notes
 

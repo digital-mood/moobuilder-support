@@ -20,6 +20,7 @@ Uninstalling mooBuilder deletes every design, static page, global style and imag
 |---|---|
 | Designs of the zones and their drafts, global styles and their drafts, saved blocks | Yes, with the configuration of the theme |
 | Static pages | Yes, with their table |
+| Menus and the designs of the categories | Yes, with their tables |
 | The [version history](/history) | Yes, with its table |
 | Images of the designs and uploaded fonts | Yes, with the files of the theme |
 | The scheduled task and the web services of the editor | Yes |

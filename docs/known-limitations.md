@@ -42,7 +42,7 @@ Meanwhile, type to filter and use Tab to reach the match to add.
 
 ## Accessibility: the headings of the zones come before the h1 of Moodle
 
-The headings of the header zone, and of a content zone (front page, dashboard, course, error), come before the main
+The headings of the header zone, and of a content zone (front page, dashboard, the zones of the pages of a course, categories, error), come before the main
 heading that Moodle prints for the page. A static page has its own main heading, its title, and the course header block
 takes the place of the heading of the course.
 
@@ -103,13 +103,23 @@ block.
 Meanwhile, an admin who wants them can write them in the HTML of the cell with the classes of Bootstrap, such as
 `badge text-bg-success`.
 
-## The footer zone does not print on the login page
+## The footer of the login page starts below the first screen
 
-The login page has a layout of its own, which prints the [login zone](/zones#login-page) in the left panel of the split
-screen. It does not print the header and footer zones: below the login form the page shows the footer of Boost, not
-your footer zone.
+The pages of the login flow print the [footer zone](/zones#login-page) under Moodle's split screen login. The split screen of Moodle fills the height of the window, so on a computer the footer starts just below the first screen, and visitors scroll to reach it. The design of mooBuilder showed it under a shorter login, on the same screen: the product keeps the layout of Moodle's login as it is, and never changes its forms.
 
-Meanwhile, a site whose footer carries its legal links or its contact details can repeat them in the login zone.
+Meanwhile, keep what a visitor needs before logging in (a help text, a link to the sign up page) in the login zone, beside the form, and use the footer for the links that every page has.
+
+## The activity zone leaves out the pages that mooBuilder does not list
+
+The [activity zone](/zones#activity-pages) prints only on the pages of an activity that mooBuilder knows a student sees: the main page of each activity, a discussion of a forum, an entry of a glossary and the form of a feedback. Any other page a module or plugin adds shows no zone, so that the zone never appears where a student works against the clock or a teacher manages the activity.
+
+Meanwhile, put what an activity needs on every page in the activity itself, for example in its description.
+
+## The course catalogue shows no counts next to its filters and no price
+
+The filters of the [course catalogue](/blocks/catalogue) list the categories, tags and values of the custom fields without the number of courses of each one, and the courses show no price.
+
+Meanwhile, the [course details](/blocks/coursedetails) block of the enrol page shows the price of each course.
 
 ## The upcoming deadlines of a teacher with many courses take longer to read
 

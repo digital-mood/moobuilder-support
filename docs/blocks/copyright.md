@@ -33,7 +33,7 @@ The text and the text of the link can be edited right in the preview.
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.
 
 ## Notes
 

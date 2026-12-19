@@ -52,4 +52,4 @@ With **Can be dismissed** on, the notice has a close button. It hides the notice
 
 ## Zones
 
-Every zone and every static page.
+Every zone and every static page. In the **Quiz page**, a notice has no button, no link and no close button: see [Quiz page](/zones#quiz-page).

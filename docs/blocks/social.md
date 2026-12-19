@@ -40,7 +40,7 @@ The texts of the heading, and the account and detail of each card, can be edited
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.
 
 ## Notes
 

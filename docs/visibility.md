@@ -1,6 +1,6 @@
 ---
 title: Visibility
-description: Show a mooBuilder section, row, column or block to some people, between two dates, on some devices or in some languages.
+description: Show a mooBuilder section, row, column, block or menu item to some people, between two dates, on some devices or in some languages.
 ---
 
 # Visibility
@@ -49,6 +49,10 @@ On a site with more than one language installed, **Only in these languages** sho
 A language also covers the languages that come from it: Spanish (`es`) matches Mexican Spanish (`es_mx`), and English (`en`) matches English of the United States (`en_us`).
 
 To show the same block with its texts in each language, you do not need one block per language: [translate its texts](/translations) instead.
+
+## Menu items
+
+Every item of a [menu](/menus) has the same **Visibility** tab, with the four groups: an item can be only for logged in users, for a role or a cohort, between two dates, on some devices or in some languages. On the site, an item a person may not see is left out, with the items under it. The preview of the menu editor shows every item.
 
 ## In the error and maintenance pages
 

@@ -40,7 +40,7 @@ The figures are counted at most once an hour and kept in a cache of Moodle, as n
 
 ## Zones
 
-The **Dashboard** and **Course** zones. **Add block** does not offer it in the **Front page**, **Login page**, **Header**, **Footer**, **Error page** or the **Maintenance page**.
+The **Dashboard** and **Course page** zones. **Add block** does not offer it in any other zone.
 
 ## Notes
 

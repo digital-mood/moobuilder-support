@@ -40,7 +40,7 @@ The texts of the heading and the line below each logo can be edited right in the
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.
 
 ## Notes
 

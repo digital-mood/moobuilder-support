@@ -23,7 +23,7 @@ Since 0.10.0 a design is laid out in [sections, rows and columns](/layout), and 
 
 ## Zones
 
-Every zone and every static page, where a design already has it.
+Every zone but the **Quiz page**, and every static page, where a design already has it.
 
 ## Notes
 
