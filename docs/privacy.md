@@ -5,7 +5,7 @@ description: What personal data mooBuilder stores, and how it works with Moodle'
 
 # Privacy
 
-mooBuilder implements Moodle's Privacy API. It stores two pieces of personal data, both about the admins who use the editor.
+mooBuilder implements Moodle's Privacy API. It stores two pieces of personal data, both about the admins who use the editor. Two blocks send data elsewhere when you use them: the contact form and the map.
 
 ## What is stored about users
 
@@ -24,10 +24,34 @@ The preference is included when Moodle exports the data of a user (**Site admini
 - **Static pages** are stored in their own table, which records no user: not who created a page, nor who changed it.
 - **Visibility by role and cohort** is worked out each time a page is displayed, from the roles and cohorts Moodle already holds. mooBuilder keeps no copy of them.
 - **Visitors** of the zones and static pages are not tracked by mooBuilder.
+- **Messages of the [contact form](/blocks/contactform)** are sent by email and never stored: no table and no log. To limit how many messages are sent, the form keeps for an hour the times of the last messages under a one-way code made from the session, the IP address and the form, which cannot be turned back into any of them.
+
+## Contact form
+
+What a visitor writes in a [contact form block](/blocks/contactform) is sent by email to the address set in the block, from the no-reply address of the site, with the address of the visitor as the address to reply to:
+
+| Data | What it is |
+|---|---|
+| Name | The name the visitor gives. |
+| Email | The email address of the visitor, as the address to reply to. |
+| Subject | The subject of the message, when the form asks for one. |
+| Message | The message of the visitor. |
+
+The block can ask the visitor to accept a privacy policy before sending: the policies of the site, or the address you give in the block.
+
+When the site has set up reCAPTCHA (its two keys, in **Site administration > Login > Login settings**), a visitor without an account or the guest user passes it before sending, as in the forms of Moodle. The check then sends the IP address of the visitor and their answer to the check to Google. Logged in users never see it.
+
+These locations are declared to Moodle's privacy registry (**Site administration > Users > Privacy and policies > Plugin privacy registry**).
 
 ## Network
 
-mooBuilder makes no outbound connection. It has no licence check and sends nothing to digitalMood. Uploaded fonts and images are served from your own site. The only outside content a design loads is what you add to it yourself, such as a video from an external service, or links and embeds in HTML content.
+mooBuilder makes no outbound connection. It has no licence check and sends nothing to digitalMood. Uploaded fonts and images are served from your own site. The only outside content a design loads is what you add to it yourself:
+
+- a video from an external service, or links and embeds in HTML content;
+- the [map block](/blocks/map), which the browser of each visitor loads from openstreetmap.org, sending it the IP address of the visitor and the address of your site without its path (see [Known limitations](/known-limitations#the-map-block-is-loaded-from-openstreetmap-org-by-the-browser-of-the-visitor));
+- the reCAPTCHA of a [contact form](#contact-form), when the site has set it up.
+
+The fonts of the editor, the icons and the logos of social networks ship with the theme and are served from your site.
 
 ## Images are public
 

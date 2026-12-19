@@ -20,7 +20,7 @@ Until you publish something, a site with mooBuilder looks exactly like a site wi
 
 - [The editor](/editor): the navigation, the top bar, the Structure tree, the panel, drafts and publishing.
 - [Sections, rows and columns](/layout): lay a page out in columns that stack on tablets and phones.
-- [Blocks](/blocks/): the thirteen block types and their settings.
+- [Blocks](/blocks/): the fifty block types, by family, and their settings.
 - [Design options](/design-options): background, background image, spacing, alignment and width of any block, section or row.
 - [Visibility](/visibility): show a part to some people, between two dates, on some devices or in some languages.
 - [Translations](/translations): translate the texts of every block into the languages of the site.

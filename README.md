@@ -45,7 +45,7 @@ The Inter files in `docs/.vitepress/theme/fonts/` are under the SIL Open Font Li
 
 ## Screenshots
 
-The 31 screenshots of the pages are in place, in `docs/public/images/`, each shown with a short
+The 110 screenshots of the pages are in place, in `docs/public/images/`, each shown with a short
 alternative text:
 
 ```
@@ -66,6 +66,18 @@ Moodle 5.3.2+ site (build 20261215) with mooBuilder 0.11.0 (build 2026121906, ta
 installed from its zip), with a Spanish language pack of its `langconfig.php` alone so that the
 editor offers translations: `editor-layout`, `editor-overview`, `design-tab`, `visibility-tab`,
 and the new `editor-structure`, `translations` and `history`.
+
+The 81 screenshots of release 0.11.0 were taken on 2026-12-19 on the same site, the same way:
+the two variants of each new block type and of the frequently asked questions block
+(`block-<type>-<variant>.png`), `block-variant-field`, `icon-picker`, and `add-block` again with
+the new block types. Each block was published on a static page of its own and captured there, as a
+visitor without a session, cropped to the block. The blocks that show the data of the person
+looking (Moodle data and personal area: badges, calendar, upcoming deadlines, my courses,
+progress, recently accessed, course analytics, recent forum posts, grades, participants, quiz
+attempts and to do) show the example values of the preview of the editor: they were rendered for
+that preview and captured on the dashboard of the site. The capture environment could not reach
+openstreetmap.org, so the map area of the two map screenshots is a plain stand-in labelled
+"Map of OpenStreetMap"; on a real site the map of OpenStreetMap shows there.
 
 To replace one, take it again on a clean site at the same viewport and keep its file name. A
 new screenshot goes in the same folder, with a name in lower case and hyphens.

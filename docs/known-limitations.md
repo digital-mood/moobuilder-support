@@ -16,6 +16,16 @@ show only in the preview of the global styles view, and in every zone once they 
 To see a design with new global styles, publish the styles first, or check them in the preview of the global styles
 view.
 
+## The brand colour as text depends on the colour chosen
+
+The label above the title of a [shared heading](/blocks/variants#the-shared-heading) and the mark of an open question
+of the FAQ block take the brand colour. On a dark page they take a lighter shade of it, made to read on dark. On a
+light page they keep the colour as it is: a light brand colour (a yellow, a light green) can fall below the 4.5:1
+contrast of WCAG AA there. The global styles editor warns about it under the brand colour.
+
+Meanwhile, choose a brand colour that the global styles editor does not warn about, or give the block a background
+colour of its own, over which these texts take the colour of the text.
+
 ## Accessibility: choices in a list are one tab stop each
 
 The block types of **Add block**, the design packs and the starter templates are offered as a list, but each choice is
@@ -67,3 +77,62 @@ Meanwhile, a window of 1280 pixels or more keeps the bar on one line.
 The editor and the zones are checked by automated tests and a review of names, roles, focus order and announcements,
 not yet with VoiceOver, NVDA or JAWS. What each reader announces, especially for the lists above, the texts edited on the
 preview, the **Structure** tree and the preview of a version of the history, needs a manual pass.
+
+## The map block is loaded from openstreetmap.org by the browser of the visitor
+
+The [map block](/blocks/map) shows the map of OpenStreetMap in an embedded frame. The server of your site never
+contacts OpenStreetMap and needs no key: it only checks the latitude, longitude and zoom and builds the address of the
+map from those numbers. The browser of each visitor then loads the map and its tiles from openstreetmap.org, which
+receives the IP address of the visitor and the address of your site without its path. Nothing else of the page or of
+the user is sent. The map loads only when it comes near the screen. The tiles are served under the usage policy of
+the OpenStreetMap Foundation, which is meant for moderate traffic.
+
+There is no search of addresses: you copy the latitude and longitude of the place by hand, for example from the
+**Share** panel of openstreetmap.org.
+
+Meanwhile, a site whose privacy policy does not allow a third party to see its visitors should not use the map block,
+or should name OpenStreetMap in its privacy policy (see [Privacy](/privacy)).
+
+## The table block has no badges inside its cells
+
+The content of the [table block](/blocks/table) is written with the text editor of Moodle: the block draws the table
+(its stripes or its borders, its header row and its sideways scroll on a phone), but what goes inside a cell is text,
+links and the formatting of the editor. Coloured status badges (Open, Full, Starts 3 Mar) are not a choice of the
+block.
+
+Meanwhile, an admin who wants them can write them in the HTML of the cell with the classes of Bootstrap, such as
+`badge text-bg-success`.
+
+## The footer zone does not print on the login page
+
+The login page has a layout of its own, which prints the [login zone](/zones#login-page) in the left panel of the split
+screen. It does not print the header and footer zones: below the login form the page shows the footer of Boost, not
+your footer zone.
+
+Meanwhile, a site whose footer carries its legal links or its contact details can repeat them in the login zone.
+
+## The upcoming deadlines of a teacher with many courses take longer to read
+
+The [upcoming deadlines block](/blocks/deadlines) asks Moodle for its deadlines the same way as the Timeline block of
+Moodle, so it keeps the permissions and the rules of Moodle. Moodle reads the events of every course of the user and
+drops the ones that ask nothing of them, so the cost grows with the courses and activities of the user, not with the
+number of deadlines shown.
+
+Measured with warm caches, for a user with 50 courses and 100 assignments due in the next days (reads of the
+database):
+
+| Case | Student | Teacher |
+|---|---|---|
+| The block, 5 deadlines (the default) | 99 | 781 |
+| The block, 20 deadlines (the maximum) | 329 | 722 |
+| The Timeline block of Moodle, 20 events | 282 | 718 |
+
+A teacher costs the most, since the assignments they grade are events Moodle reads and then drops for them. This goes
+down only if Moodle makes that reading cheaper.
+
+## The information tone of the notice follows Bootstrap
+
+The tones Information, Success, Warning and Danger of the [notice block](/blocks/notice) take the colours of
+Bootstrap, which follow the colour mode of Moodle, so that a notice looks like the alerts of Moodle around it. The
+information blue is not the blue of the mooBuilder design. The tone Brand, the default of the callout, takes the brand
+colour of the global styles.

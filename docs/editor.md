@@ -57,7 +57,7 @@ Selecting a part from the keyboard takes the focus to the title of its settings.
 
 **Add block** opens **Add a block**, with two tabs:
 
-- **Block types**: the [block types](/blocks/) the zone takes. Not every block goes in every zone: the error and maintenance pages take no block that reads data of the site, and the course header goes only in the course zone.
+- **Block types**: the [block types](/blocks/) the zone takes. Not every block goes in every zone: the error and maintenance pages take no block that reads data of the site, the course header goes only in the course zone, and the blocks of the personal area only in the dashboard and course zones. See [Which zones take which blocks](/blocks/#which-zones-take-which-blocks).
 - **Saved blocks**: the [blocks and sections you saved](/saved-blocks) that the zone takes. **Insert block** adds a copy.
 
 ![The Add a block dialogue with the Block types tab open](/images/add-block.png)

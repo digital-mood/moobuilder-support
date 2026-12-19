@@ -16,6 +16,56 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 0.11.0 (2026-12-19)
+
+### Added
+
+- **Thirty eight block types**, in six families. See [Blocks](/blocks/).
+  - Header and footer: [Links](/blocks/links), [Contact details](/blocks/contact),
+    [Legal links](/blocks/legal), [Copyright](/blocks/copyright), [Logo](/blocks/logo) and
+    [Language selector](/blocks/langselector).
+  - Marketing: [Pricing table](/blocks/pricing), [Steps](/blocks/steps), [Logos and partners](/blocks/logos),
+    [Team](/blocks/team), [Gallery](/blocks/gallery), [Slider](/blocks/slider),
+    [Tabs](/blocks/tabs), [Countdown](/blocks/countdown) and [Notice banner](/blocks/notice).
+  - Content: [News](/blocks/news), [Events](/blocks/events), [Blog](/blocks/blog),
+    [Map](/blocks/map), [Social links](/blocks/social), [Table](/blocks/table),
+    [Quote](/blocks/quote) and [Icon list](/blocks/iconlist).
+  - Moodle data: [Course categories](/blocks/coursecategories), [My courses](/blocks/mycourses),
+    [Progress](/blocks/progress), [Upcoming deadlines](/blocks/deadlines),
+    [Recently accessed](/blocks/recentcourses), [Badges](/blocks/badges),
+    [Calendar](/blocks/calendar) and [Course search](/blocks/coursesearch).
+  - Personal area, for the dashboard and course zones: [Course analytics](/blocks/courseanalytics),
+    [Quiz attempts](/blocks/quizattempts), [Participants](/blocks/participants),
+    [Recent forum posts](/blocks/forumposts), [To do](/blocks/todo) and [Grades](/blocks/grades).
+  - The [contact form](/blocks/contactform), which sends messages by email, with protection
+    against spam.
+- **Variants.** Each new block type has two designs, chosen with **Variant** in its **Content**
+  tab. Fields that only one variant uses show only with it, and keep their value in the other.
+  See [Variants and headings](/blocks/variants).
+- **The shared heading.** The new block types have the same optional label, title, introduction
+  and level of the title. See [Variants and headings](/blocks/variants#the-shared-heading).
+- **Icons.** A set of 189 icons and logos of social networks, chosen from a picker by group, ships
+  with the theme. See [Icons](/blocks/icons).
+- **Starter templates** for the header (**Logo, links and language**) and the footer
+  (**Columns and closing line**), built with the new blocks.
+- **Course search in place.** The course search block filters by the custom course fields of
+  type menu, sorts, and loads its results without reloading the page. See
+  [Course search](/blocks/coursesearch).
+
+### Changed
+
+- **The frequently asked questions block has two variants**, **Boxed** and **With intro**, and the
+  shared heading. Existing blocks take **Boxed**, which draws each question in a box. See
+  [Frequently asked questions](/blocks/faq).
+- **A block with nothing to show takes no room on the site.** A block whose content is empty for
+  the person looking (a courses block for a user without courses, a personal block without its
+  permission) prints nothing. In a row of several columns, its column keeps its place. See
+  [Blocks with nothing to show](/blocks/#blocks-with-nothing-to-show).
+- **Blocks that show courses, categories, the calendar or the course search print nothing for
+  visitors without a session when the site forces the login**, as Moodle sends them to the login
+  page for the same content.
+- **The privacy registry declares the contact form and reCAPTCHA.** See [Privacy](/privacy).
+
 ## 0.10.0 (2026-12-18)
 
 ### Added

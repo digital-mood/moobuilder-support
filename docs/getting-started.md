@@ -39,8 +39,8 @@ If you prefer to build one zone at a time, open it in the navigation at the left
 | Front page | **Academy** (hero, cards, courses and questions), **Catalogue** (courses first, then questions), **Training portal** (hero, three steps, figures, courses and quotes) |
 | Login page | **Greeting** (a greeting and where to get help) |
 | Dashboard | **Overview** |
-| Header | **Banner** |
-| Footer | **Links** |
+| Header | **Banner**, **Logo, links and language** (the logo of the site, a line of links and the language selector) |
+| Footer | **Links**, **Columns and closing line** (logo, links and contact details in four columns, then the copyright, the legal links and the languages) |
 | Course | **Introduction** |
 | Error page | **Way back** |
 | Maintenance page | **Back soon** |
