@@ -1,11 +1,15 @@
 ---
 title: Columns block
-description: The columns block of mooBuilder, up to four columns side by side, each with a title and HTML content.
+description: The legacy columns block of mooBuilder, up to four columns side by side, each with a title and HTML content, kept for designs made before 0.10.0.
 ---
 
 # Columns
 
-A columns block sets up to four columns side by side, each with a title and free content. It works well for features, steps, or the links of a footer.
+A columns block sets up to four columns side by side, each with a title and free content.
+
+::: info A block of earlier releases
+Since 0.10.0 a design is laid out in [sections, rows and columns](/layout), and a row of several columns can hold any block. The columns block is kept so that the designs that have it render and can be edited as before, but **Add block** no longer offers it. For new designs, use a row with the columns you need.
+:::
 
 ![A columns block with three columns in the footer zone](/images/block-columns.png)
 
@@ -19,9 +23,9 @@ A columns block sets up to four columns side by side, each with a title and free
 
 ## Zones
 
-Every zone and every static page.
+Every zone and every static page, where a design already has it.
 
 ## Notes
 
 - Each column is at least 220 pixels wide. When the block is too narrow for all of them, it takes fewer columns, down to one. See [grids that follow the block](/blocks/#grids-that-follow-the-block).
-- The **Links** template of the footer zone is built with a columns block.
+- Its columns are not the columns of a row: they cannot hold other blocks, and they follow the width of the block, not the settings **On tablet** and **On phone** of a row.

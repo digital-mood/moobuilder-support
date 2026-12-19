@@ -16,6 +16,45 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 0.10.0 (2026-12-18)
+
+### Added
+
+- **Sections, rows and columns.** A design is now laid out in sections, which hold rows, which
+  hold columns of blocks. A row has one of eight layouts, from one column to four, with its gap,
+  its vertical alignment, and whether its columns keep side by side or stack on a tablet and on a
+  phone. Sections and rows have design options and visibility of their own, and columns have
+  their visibility and the alignment of their blocks. See [Sections, rows and columns](/layout).
+- **The Structure tree.** The editor shows the design as a tree of sections, rows, columns and
+  blocks, which fold, in place of the block list. Blocks are dragged to another column, row or
+  section, also with the arrows from the keyboard, and clicking around blocks in the preview
+  selects the column, row or section there. See [The editor](/editor#structure-tree).
+- **Save a whole section** with its rows, columns and blocks, to insert a copy in any zone. See
+  [Saved blocks](/saved-blocks).
+- **Tablet preview.** **Tablet width** draws the preview in a frame 768 pixels wide, with the
+  styles of a tablet, next to **Desktop width** and **Phone width**. See [Preview](/editor#preview).
+- **Visibility by date, device and language.** Any section, row, column or block can show from a
+  date and until another, in the time zone of the site, be hidden on desktop, tablet or phone, and
+  show only in some languages. The **Visibility** tab groups its settings in **Audience**,
+  **Schedule**, **Devices** and **Languages**. See [Visibility](/visibility).
+- **Translations.** On a site with several languages, the texts of every block are translated
+  field by field from the editor, with no multi-language syntax to write. Visitors see the
+  translation of their language, then of its parent language, then the default text. See
+  [Translations](/translations).
+- **Version history.** The last 20 published versions of each zone, static page and the global
+  styles are kept, with who published them and when, to preview read only and to restore as a
+  draft. See [Version history](/history).
+
+### Changed
+
+- **Designs of earlier releases are upgraded and look the same.** On the update, each block of a
+  design is put in a section of its own with one row of one column, keeping its design options and
+  its visibility. Import files and saved blocks of earlier releases are upgraded the same way.
+- **The columns block is no longer offered** for new blocks: use a row of several columns. Designs
+  that have it render and edit as before. See [Columns](/blocks/columns).
+- **The maintenance page is rendered in the default language of the site**, whoever publishes it.
+- **The privacy export includes the versions a user published.** See [Privacy](/privacy).
+
 ## 0.9.0 (2026-12-18)
 
 ### Added

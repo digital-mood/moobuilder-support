@@ -70,13 +70,13 @@ Prints on the page **This site is undergoing maintenance**, shown while maintena
 That page must not touch the database, so the zone works differently:
 
 - It is rendered once, when you publish its design, as a visitor without a session sees it. Blocks hidden from guests, or limited to roles or cohorts, are left out.
-- Its texts are formatted in the language of the admin who publishes.
+- Its texts are formatted, and their [translations](/translations) chosen, in the default language of the site, whoever publishes.
 - It is stored as a file in the data folder of the site, and the maintenance page only reads that file. Without it, the page is Boost's.
 - Like the error page, it takes no block that reads data of the site.
 
 The maintenance mode turned on from the command line (`admin/cli/maintenance.php`) is not covered: Moodle serves that page before it loads any theme. The installation and upgrade screens do not show the zone either.
 
-In the editor, the error and maintenance pages share the **System pages** link of the navigation, with a selector (**Error** and **Maintenance**) above the block list.
+In the editor, the error and maintenance pages share the **System pages** link of the navigation, with a selector (**Error** and **Maintenance**) above the Structure tree.
 
 ## Drawers and the width of zones
 

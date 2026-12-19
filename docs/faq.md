@@ -25,7 +25,7 @@ No. mooBuilder keeps its own configuration, so the settings of the Boost setting
 Your designs stay stored, but the site stops showing them, and the addresses of your [static pages](/static-pages#what-visitors-see) answer page not found. Select mooBuilder again and they are back. The editor keeps working meanwhile, and warns you that mooBuilder is not the active theme.
 
 **In which languages is the editor?**
-English. The texts of your designs are yours: write them in any language, and use the multi-language content filter of Moodle in HTML content if your site has several.
+English. The texts of your designs are yours: write them in any language. On a site with several languages, [translate the texts](/translations) of each block in the editor, field by field; the multi-language content filter of Moodle keeps working too.
 
 ## Plans, pricing and licence
 
@@ -65,7 +65,7 @@ No. Every change is saved as a draft a moment after you make it. Visitors see it
 Yes, if you act at once: the **Undo** of the notice that appears after **Discard draft**, or Ctrl+Z (Cmd+Z on a Mac) at any time before your next change, even once the notice is gone. A new change, or leaving the page, makes the discard final. See [Discard and undo](/editor#discard-and-undo).
 
 **Can I show a block only to some people?**
-Yes: to people who are logged in, to guests, to some roles or to some system cohorts. See [Block visibility](/visibility).
+Yes: to people who are logged in, to guests, to some roles or to some system cohorts. See [Visibility](/visibility).
 
 **Can I reuse a block?**
 Duplicate it within a zone, or save it and insert a copy in any zone. See [Saved blocks](/saved-blocks).

@@ -1,13 +1,15 @@
 ---
 title: Design options
-description: The Design tab every mooBuilder block has, background colour, background image and its layer, space above and below, alignment and width.
+description: The Design tab of mooBuilder blocks, sections and rows, background colour, background image and its layer, space above and below, alignment and width.
 ---
 
 # Design options
 
 Every block, whatever its type, has the same **Design** tab. Left alone, a block looks as its type draws it: every option starts at **Default**.
 
-![The Design tab of a hero block with the brand colour as background, a background image and the dark layer](/images/design-tab.png)
+[Sections and rows](/layout) have the same tab, with two differences: a section has no **Alignment**, and a row has no **Width**, since it takes the width of its section. A background on a section or a row spans every row or column inside it. A column has no design tab: its panel sets only the alignment of its blocks.
+
+![The Design tab of a section with a background image, the dark layer, large space above and below and full width](/images/design-tab.png)
 
 ## Background colour
 
@@ -43,6 +45,6 @@ Adding, changing or removing the image is a step of its own for **Undo**. A dupl
 
 ## Width
 
-**Width**: **Default** (same as the page content), **Narrow** or **Full width**.
+**Width**: **Default** (same as the page content), **Narrow** or **Full width**. A block inside a row of several columns has no width option: the column sets it.
 
 On pages with a limited width (a course, the dashboard, the site Home page), Moodle shows an open drawer, such as the course index or the blocks drawer, as a card beside the content column. With a drawer open, the content zones (front page, dashboard, course, error) take the width of the content column, and a full width block spans that column. With the drawers closed they span the whole width. The header and footer zones always span the whole width. See [Zones](/zones).

@@ -5,7 +5,7 @@ description: How to install mooBuilder, build the pages of a Moodle site with bl
 
 # mooBuilder documentation
 
-mooBuilder (`theme_moobuilder`) is a theme for Moodle with a visual builder. It is a child theme of Boost: site administrators compose the front page, the login page, the dashboard, the header, the footer, the course page, the error and maintenance pages and their own static pages from blocks, without writing code. It is a digitalMood product.
+mooBuilder (`theme_moobuilder`) is a theme for Moodle with a visual builder. It is a child theme of Boost: site administrators compose the front page, the login page, the dashboard, the header, the footer, the course page, the error and maintenance pages and their own static pages from sections, rows, columns and blocks, without writing code. It is a digitalMood product.
 
 Until you publish something, a site with mooBuilder looks exactly like a site with Boost. Every zone you leave empty keeps the look Boost gives it.
 
@@ -18,11 +18,14 @@ Until you publish something, a site with mooBuilder looks exactly like a site wi
 
 ## Build your site
 
-- [The editor](/editor): the navigation, the top bar, the block list, the panel, drafts and publishing.
+- [The editor](/editor): the navigation, the top bar, the Structure tree, the panel, drafts and publishing.
+- [Sections, rows and columns](/layout): lay a page out in columns that stack on tablets and phones.
 - [Blocks](/blocks/): the thirteen block types and their settings.
-- [Design options](/design-options): background, background image, spacing, alignment and width of any block.
-- [Block visibility](/visibility): show a block to people who are logged in, to guests, to some roles or to some cohorts.
-- [Saved blocks](/saved-blocks): keep a block to insert it again in any zone.
+- [Design options](/design-options): background, background image, spacing, alignment and width of any block, section or row.
+- [Visibility](/visibility): show a part to some people, between two dates, on some devices or in some languages.
+- [Translations](/translations): translate the texts of every block into the languages of the site.
+- [Version history](/history): preview and restore an earlier published version.
+- [Saved blocks](/saved-blocks): keep a block or a section to insert it again in any zone.
 - [Zones](/zones): where each zone prints on the site.
 - [Static pages](/static-pages): standalone pages built with blocks, with their own address.
 - [Global styles and dark mode](/global-styles): colours, fonts and corners of the whole site.

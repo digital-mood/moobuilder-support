@@ -5,14 +5,14 @@ description: The thirteen block types of mooBuilder, what each one shows and whi
 
 # Blocks
 
-A design is an ordered list of blocks. mooBuilder has thirteen block types. Each one has its own settings in the **Content** tab, and they all share the [design options](/design-options) and the [visibility](/visibility) settings.
+A design is laid out in [sections, rows and columns](/layout), and each column holds blocks. mooBuilder has thirteen block types. Each one has its own settings in the **Content** tab, and they all share the [design options](/design-options) and the [visibility](/visibility) settings.
 
 | Block | What it shows |
 |---|---|
 | [Hero](/blocks/hero) | A large title, a subtitle and a button |
 | [Text](/blocks/text) | Free HTML content |
 | [Image](/blocks/image) | One image with its alternative text and a caption |
-| [Columns](/blocks/columns) | Up to four columns, each with a title and HTML content |
+| [Columns](/blocks/columns) | Up to four columns, each with a title and HTML content. Kept for designs made before 0.10.0, no longer offered |
 | [Courses](/blocks/courses) | Cards of courses of the site, a category, the visitor's own courses, or courses you choose |
 | [Course header](/blocks/courseheader) | The category, name, teachers, activities and progress of the current course |
 | [Button](/blocks/button) | A single call to action |

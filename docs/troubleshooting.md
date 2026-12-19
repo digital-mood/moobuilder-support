@@ -53,10 +53,10 @@ Four questions that settle most reports before any digging.
 |---|---|
 | HTML fields are plain text areas, without a toolbar | TinyMCE is not an enabled text editor on the site. Enable it in **Site administration > Plugins > Text editors > Manage editors**, or type HTML in the field. |
 | A video shows as a link, or does not play | The [video block](/blocks/video) uses the media players of the site, so which addresses play depends on **Site administration > Plugins > Media players**. On a new Moodle 5.3 site YouTube and video files play; Vimeo plays once its player is enabled. An address no player can play is shown as a link. |
-| A video does not start in the preview | Players do not start at **Phone width**. Switch to **Desktop width**. |
+| A video does not start in the preview | Players do not start at **Tablet width** or **Phone width**. Switch to **Desktop width**. |
 | An image cannot be uploaded | Designs take JPEG, PNG, GIF and WebP images, up to the upload limit of the site. SVG files are not accepted. Uploads also go through the antivirus scanners the site has enabled. |
 | A block type is missing from **Add a block** | Not every block goes in every zone. The error and maintenance pages take no block that reads data of the site, and the course header goes only in the course zone. See [Blocks](/blocks/). |
-| **Save this block** is refused | Up to 30 blocks can be saved. Delete one from the **Saved blocks** tab first. See [Saved blocks](/saved-blocks). |
+| **Save this block** is refused | Up to 30 blocks and sections can be saved together. Delete one from the **Saved blocks** tab first. See [Saved blocks](/saved-blocks). |
 | The status says **Not saved** | Your latest changes could not reach the server. Check your connection and your session, and do not leave the page until the status says **Draft saved**. |
 | A new colour or font does not show in the preview of a zone | The preview of a zone or a page uses the published global styles. Publish the styles, or check them in the preview of the global styles view. See [Known limitations](/known-limitations). |
 | A draft was discarded by mistake | Select **Undo** in the notice that appears after **Discard draft**, or press Ctrl+Z (Cmd+Z on a Mac) before making any other change. A new change, or leaving the page, makes the discard final. See [Discard and undo](/editor#discard-and-undo). |
@@ -81,7 +81,7 @@ Four questions that settle most reports before any digging.
 | **This file was made with a newer version of mooBuilder. Update mooBuilder on this site to import it.** | Update mooBuilder on the site that imports. See [Updating](/updating). |
 | **This mooBuilder file holds no design and no styles.** | Nothing was published on the site that exported it. Publish first, then export again: an export holds what is published, never the drafts. |
 | A design is refused because of a block | The design holds a block its zone does not take. |
-| Some roles or cohorts are listed as left out | The importing site does not have them. Roles travel by short name and cohorts by id number: give the cohorts an id number on both sites. See [Roles and cohorts](/import-export#roles-and-cohorts). |
+| Some roles or cohorts are listed as left out | The importing site does not have them. Roles travel by short name and cohorts by id number: give the cohorts an id number on both sites. See [Roles, cohorts and languages](/import-export#roles-cohorts-and-languages). |
 | The import changed nothing on the site | Everything is imported as **drafts**. Publish each zone, page and the global styles. |
 | **Download file** gives nothing | Nothing is published in this zone yet. An export holds only what is published. |
 

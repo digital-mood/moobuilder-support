@@ -45,7 +45,7 @@ The Inter files in `docs/.vitepress/theme/fonts/` are under the SIL Open Font Li
 
 ## Screenshots
 
-The 28 screenshots of the pages are in place, in `docs/public/images/`, each shown with a short
+The 31 screenshots of the pages are in place, in `docs/public/images/`, each shown with a short
 alternative text:
 
 ```
@@ -60,6 +60,12 @@ at 1280 by 900 each, scaled to 75 %. Most are cropped to the element they show (
 dialogue or the settings panel). The content is example content: the images are abstract
 illustrations and initials made for the purpose, and the names are invented. The address of the
 site is shown as `https://moodle.example.org` where the editor prints it.
+
+Seven of them were taken again on 2026-12-19 for release 0.10.0, the same way, on a clean
+Moodle 5.3.2+ site (build 20261215) with mooBuilder 0.11.0 (build 2026121906, tag `v0.11.0`,
+installed from its zip), with a Spanish language pack of its `langconfig.php` alone so that the
+editor offers translations: `editor-layout`, `editor-overview`, `design-tab`, `visibility-tab`,
+and the new `editor-structure`, `translations` and `history`.
 
 To replace one, take it again on a clean site at the same viewport and keep its file name. A
 new screenshot goes in the same folder, with a name in lower case and hyphens.
