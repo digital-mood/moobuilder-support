@@ -26,20 +26,6 @@ contrast of WCAG AA there. The global styles editor warns about it under the bra
 Meanwhile, choose a brand colour that the global styles editor does not warn about, or give the block a background
 colour of its own, over which these texts take the colour of the text.
 
-## Accessibility: choices in a list are one tab stop each
-
-The block types of **Add block**, the design packs and the starter templates are offered as a list, but each choice is
-a stop of the Tab key and the arrow keys do not move between them.
-
-Meanwhile, Tab and Shift+Tab reach every choice, and Enter or Space chooses it.
-
-## Accessibility: the search of roles and cohorts is not a combo box
-
-In the [Visibility](/visibility) tab, the matches of the search of roles and cohorts are a list of buttons under the
-field, not a combo box. A role or a cohort that is added or removed is announced.
-
-Meanwhile, type to filter and use Tab to reach the match to add.
-
 ## Accessibility: the headings of the zones come before the h1 of Moodle
 
 The headings of the header zone, and of a content zone (front page, dashboard, the zones of the pages of a course, categories, error), come before the main
@@ -47,13 +33,6 @@ heading that Moodle prints for the page. A static page has its own main heading,
 takes the place of the heading of the course.
 
 Meanwhile, keep the headings of the header zone short, and start a content zone with the heading that names the page.
-
-## Accessibility: the search of languages is not a combo box
-
-In the **Languages** group of the [Visibility](/visibility) tab, the search of languages works like the search of roles
-and cohorts: the matches are a list of buttons under the field, and each language chosen is a chip with a remove button.
-
-Meanwhile, type to filter and use Tab to reach the language to add.
 
 ## Hiding by device hides with CSS only
 
@@ -75,7 +54,7 @@ Meanwhile, a window of 1280 pixels or more keeps the bar on one line.
 ## Accessibility: not tested with real screen readers yet
 
 The editor and the zones are checked by automated tests and a review of names, roles, focus order and announcements,
-not yet with VoiceOver, NVDA or JAWS. What each reader announces, especially for the lists above, the texts edited on the
+not yet with VoiceOver, NVDA or JAWS. What each reader announces, especially for the lists of choices and the searches of the editor, the texts edited on the
 preview, the **Structure** tree and the preview of a version of the history, needs a manual pass.
 
 ## The map block is loaded from openstreetmap.org by the browser of the visitor

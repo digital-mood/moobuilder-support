@@ -28,7 +28,8 @@ Until you publish something, a site with mooBuilder looks exactly like a site wi
 - [Saved blocks](/saved-blocks): keep a block or a section to insert it again in any zone.
 - [Zones](/zones): where each zone prints on the site.
 - [Static pages](/static-pages): standalone pages built with blocks, with their own address.
-- [Menus](/menus): the menus of the site, with mega menus, shown in the header and the footer.
+- [Navigation bar](/navbar): the bar at the top of the pages of Moodle, built from the pieces of Moodle and your own links, buttons and menus.
+- [Menus](/menus): the menus of the site, with mega menus, shown in the navigation bar, the header and the footer.
 - [Global styles and dark mode](/global-styles): colours, fonts and corners of the whole site.
 - [Import, export and design packs](/import-export): move designs between sites, or start from a pack.
 

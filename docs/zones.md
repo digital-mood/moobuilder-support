@@ -64,13 +64,13 @@ A [courses](/blocks/courses) block set to **Courses of the person looking at the
 
 ## Header and footer
 
-Print on every page that uses Boost's main page layout, which is almost all of them: the header as a band right under the navigation bar, the footer at the bottom of the page. Moodle's own navigation bar and its help button stay as they are. Pop-up windows and embedded pages do not show them.
+Print on every page that uses Boost's main page layout, which is almost all of them: the header as a band right under the navigation bar, the footer at the bottom of the page. The navigation bar itself is not a zone: it is Moodle's, or the one you build in [Navigation bar](/navbar). Pop-up windows and embedded pages do not show them.
 
 The pages of the login flow show the footer zone, under the split screen, and never the header zone: Boost's login has no navigation bar.
 
 Both span the whole width of the window. While the header is on screen, open drawers (the course index, the blocks drawer) and their buttons sit below it, and go back up as it scrolls away. While the footer is on screen, the drawers end above it. Without JavaScript the drawers stay where Boost puts them.
 
-The [menu block](/blocks/menu) goes only in these two zones: in the header it shows a navigation that can open mega menus, in the footer groups of links. See [Menus](/menus).
+The [menu block](/blocks/menu) goes only in these two zones: in the header it shows a navigation that can open mega menus, in the footer groups of links. For the main navigation in the bar at the very top, use the **Menu** piece of the [navigation bar](/navbar). See [Menus](/menus).
 
 ## Course page
 

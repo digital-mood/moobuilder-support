@@ -1,21 +1,21 @@
 ---
 title: Menus
-description: Build the menus of the site once in mooBuilder, with levels, mega menus, icons, translations and visibility, and show them with the menu block of the header or the footer.
+description: Build the menus of the site once in mooBuilder, with levels, mega menus, icons, translations and visibility, and show them in the navigation bar or with the menu block of the header or the footer.
 ---
 
 # Menus
 
-A menu is kept once and shown by the [menu block](/blocks/menu) of the header or the footer zone. In the header it is a navigation that can open panels and mega menus; in the footer it is groups of links. Menus have their own draft, **Publish**, **Discard draft** and [version history](/history), like a zone: the site only ever shows the published menu.
+A menu is kept once and shown by a **Menu** piece of the [navigation bar](/navbar), or by the [menu block](/blocks/menu) of the header or the footer zone. In the header it is a navigation that can open panels and mega menus; in the footer it is groups of links. Menus have their own draft, **Publish**, **Discard draft** and [version history](/history), like a zone: the site only ever shows the published menu.
 
 ## The list of menus
 
-Open **Menus**, in the **Design** group of the navigation of the editor. The list shows, for each menu, its **Name** with how many items it has and how many open a mega menu, where it is **Used in** (the zones whose menu block shows it, or **Not used yet**) and its **Status**: **Not published**, **Published** or **Unpublished changes**. Each row has **Edit menu**, **Duplicate** and **Delete menu**.
+Open **Menus**, in the **Design** group of the navigation of the editor. The list shows, for each menu, its **Name** with how many items it has and how many open a mega menu, where it is **Used in** (the navigation bar or the zones whose menu block shows it, or **Not used yet**) and its **Status**: **Not published**, **Published** or **Unpublished changes**. Each row has **Edit menu**, **Duplicate** and **Delete menu**.
 
 ![The Menus view with two published menus, one used in the footer and one in the header](/images/editor-menus-list.png)
 
 **New menu** creates an empty menu and opens it. You can rename it later.
 
-**Delete menu** deletes the menu and its history, after you confirm. A menu block that showed it is left empty: the zone prints the rest, never an error, and the editor preview of that block says that its menu was deleted. This cannot be undone.
+**Delete menu** deletes the menu and its history, after you confirm. A menu block or a **Menu** piece of the navigation bar that showed it is left empty: the page prints the rest, never an error, and the editor preview says that its menu was deleted. This cannot be undone.
 
 ## Editing a menu
 
@@ -58,6 +58,8 @@ The links of a menu are checked when it is saved, when it is imported and when i
 - `mailto:` links with one valid email address and nothing else, such as `mailto:hello@example.org`: no `?subject`, `?cc` or `?bcc`, no list of addresses, no percent encoding,
 - `tel:` links with only digits, a `+` at the start, spaces and hyphens, such as `tel:+34 600 123 456`.
 
+The help under the **Link** field of an item sums up these rules, with an example of a `tel:` link.
+
 Anything else, such as a `javascript:` or `data:` address, written in any case, with spaces in front or with HTML entities, is removed. A link to another site gets `rel="noopener"`.
 
 ## Translations and history
@@ -79,6 +81,10 @@ The menu is a navigation named by the name of the menu, and its panels follow th
 
 In the footer, each item of the bar is a group with its items as links, without panels.
 
-## Menu block or links block
+## Menu piece, menu block or links block
 
-Use the [menu block](/blocks/menu) for the navigation of the site, kept once and shared by the header and the footer, with panels, levels, icons and the visibility of each item. Use the [links block](/blocks/links) for a short list of links that belongs to one place, such as a column of a footer, edited in the block itself.
+- Use the **Menu** piece of the [navigation bar](/navbar) for the main navigation of the site, in the bar of Moodle at the very top of every page, beside the pieces of Moodle. On phones it goes into the navigation drawer as an accordion. A bar holds up to two, one per row.
+- Use the [menu block](/blocks/menu) to show a menu inside a zone: in the header zone, under the navigation bar, for example in a banner, or as groups of links in the footer.
+- Use the [links block](/blocks/links) for a short list of links that belongs to one place, such as a column of a footer, edited in the block itself.
+
+The piece and the block show the same menus, kept once in **Menus**: a change you publish there reaches every place that shows the menu.

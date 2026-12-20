@@ -16,6 +16,39 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 0.13.0 (2026-12-20)
+
+### Added
+
+- **The navigation bar.** Build the bar at the top of the pages of Moodle from pieces, in **Design > Navigation bar**: a main row and an optional top row, each with a left, a centre and a right area. See [Navigation bar](/navbar).
+  - The pieces of Moodle (the logo, the primary navigation, the search, the language menu, the notifications, the user menu, the edit mode, the output of other plugins and the colour mode) keep working as they do in Moodle. The user menu, the edit mode and the output of other plugins always print.
+  - Pieces of your own: a link, a button, a text, a divider and up to two of your [menus](/menus), with their mega menus, translations and the [visibility](/visibility#pieces-of-the-navigation-bar) of each piece.
+  - Three heights, full or contained width, sticky or static, a shadow or a lower bar on scroll, five backgrounds, the active link marked by colour, underline or pill, and a bar that is transparent over the first block of the page where its text stays readable.
+  - On phones, the pieces you choose stay in the bar and the rest go into the navigation drawer of Boost, in the order of the design, with the menus as an accordion.
+  - The text of the bar, and every colour laid over it, always reaches a contrast of 4.5:1, whatever background you choose.
+  - Drafts, **Publish**, the [version history](/history), and [import and export](/import-export#navigation-bar) with the menus it shows. **Delete navigation bar** gives the site the bar of Boost again and keeps the deleted version in the history.
+
+### Changed
+
+- **The lists of choices of the editor** (the block types of **Add a block**, the design packs, the starter templates and the templates of the library) are one stop of the Tab key, and the arrow keys move among the choices. See [Keyboard](/editor#keyboard).
+- **The searches of roles, cohorts and languages** of the Visibility tab keep the focus in the field: the arrow keys move among the matches and Enter adds one.
+- **New images and fonts get an address nobody can guess**: a prefix worked out from the content of the file and a secret of the site. Files uploaded before keep their names. See [Privacy](/privacy#images-are-public).
+- **The navigation of the editor** has **Navigation bar** in the **Design** group, between **Global styles** and **Menus**.
+- The fields of the dialogues of the editor, such as **New page**, have the look of the editor.
+
+### Fixed
+
+- **The List view of the course catalogue** shows its courses as rows beside the filters on a computer, as it should, instead of falling back to the layout of a narrow block.
+- **The preview of the category zone** no longer fails when the chosen category has a description.
+- The help of the **Link** of a menu item now names `mailto:` and `tel:` links and their rules.
+- Counts of one are said in the singular, such as **1 page**, **1 menu** or **1 mega menu**.
+- The switch of the menu editor has the margins of its column.
+
+### Upgrade notes
+
+- Nothing changes on the site until you publish a navigation bar: until then every page shows the bar of Boost, as before.
+- The known limitations about the keyboard in lists of choices and in the searches of roles, cohorts and languages are gone. See [Known limitations](/known-limitations).
+
 ## 0.12.0 (2026-12-19)
 
 ### Added

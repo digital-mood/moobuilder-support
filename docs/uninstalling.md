@@ -5,7 +5,7 @@ description: Remove mooBuilder from a Moodle site, and what is deleted with it.
 
 # Uninstalling
 
-Uninstalling mooBuilder deletes every design, static page, global style and image it stored. To keep them, export everything first (**Import and export** > **Download everything**): the file can be imported again on any site with mooBuilder.
+Uninstalling mooBuilder deletes every design, static page, menu, navigation bar, global style and image it stored. The pages show the navigation bar of the theme you choose instead. To keep them, export everything first (**Import and export** > **Download everything**): the file can be imported again on any site with mooBuilder.
 
 ## Steps
 
@@ -18,7 +18,7 @@ Uninstalling mooBuilder deletes every design, static page, global style and imag
 
 | Data | Removed |
 |---|---|
-| Designs of the zones and their drafts, global styles and their drafts, saved blocks | Yes, with the configuration of the theme |
+| Designs of the zones and their drafts, global styles and their drafts, the navigation bar and its draft, saved blocks | Yes, with the configuration of the theme |
 | Static pages | Yes, with their table |
 | Menus and the designs of the categories | Yes, with their tables |
 | The [version history](/history) | Yes, with its table |
