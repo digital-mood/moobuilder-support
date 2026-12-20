@@ -32,7 +32,7 @@ The help at the top of the **Content** tab says: *Shows nothing on the site whil
 
 ## Zones
 
-The **Front page**, **Login page**, **Dashboard**, **Header**, **Footer**, **Course** and **Error page** zones, and static pages. **Add block** does not offer it in the **Maintenance page**. The maintenance page is stored already rendered, so a selector would not work there.
+Every zone but the **Maintenance page** and the **Quiz page**, and static pages. The maintenance page is stored already rendered, so a selector would not work there.
 
 ## Notes
 

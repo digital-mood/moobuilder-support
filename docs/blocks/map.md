@@ -44,7 +44,7 @@ The texts of the heading, and the name, address, hours and phone, can be edited 
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.
 
 ## Notes
 

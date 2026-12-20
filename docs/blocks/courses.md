@@ -23,7 +23,7 @@ With **Specific courses** empty, the block shows the courses of the category, in
 
 ## Zones
 
-Every zone except the error and maintenance pages, and every static page.
+Every zone except the error, maintenance and quiz pages, and every static page.
 
 ## Notes
 

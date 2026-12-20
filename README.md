@@ -45,7 +45,7 @@ The Inter files in `docs/.vitepress/theme/fonts/` are under the SIL Open Font Li
 
 ## Screenshots
 
-The 110 screenshots of the pages are in place, in `docs/public/images/`, each shown with a short
+The screenshots of the pages are in place, in `docs/public/images/`, each shown with a short
 alternative text:
 
 ```
@@ -78,6 +78,19 @@ attempts and to do) show the example values of the preview of the editor: they w
 that preview and captured on the dashboard of the site. The capture environment could not reach
 openstreetmap.org, so the map area of the two map screenshots is a plain stand-in labelled
 "Map of OpenStreetMap"; on a real site the map of OpenStreetMap shows there.
+
+The 24 screenshots of release 0.12.0 were taken on 2026-12-19 the same way, on a new clean
+Moodle 5.3.2+ site (build 20261215, PostgreSQL 18) with mooBuilder 0.12.0 (build 2026121910,
+tag `v0.12.0`, installed from its zip), with the Company academy design pack, an invented menu
+and invented categories, courses and people: the six new zones (`zone-enrol`, `zone-activity`,
+`zone-report`, `zone-category`, `zone-category-own`, `zone-quiz-page`, `zone-signup` and
+`zone-login-footer`, which replaces `zone-login`), the two variants of the new block types
+(`block-catalogue-*`, `block-coursedetails-*`, `block-categoryheader-*`, `block-menu-header` and
+`block-menu-footer`), the editor (`editor-navigation`, `editor-zone-group`,
+`editor-category-select`, `editor-section-library`, `editor-new-page`, `editor-menus-list` and
+`editor-menu`) and `add-block` again with the icons of every block type. The enrol, category and
+catalogue pages were captured as a logged in user who is not enrolled, the activity and quiz pages
+as an enrolled student, and the report as the administrator.
 
 To replace one, take it again on a clean site at the same viewport and keep its file name. A
 new screenshot goes in the same folder, with a name in lower case and hyphens.

@@ -5,7 +5,7 @@ description: The block types of mooBuilder by family, what each one shows, its v
 
 # Blocks
 
-A design is laid out in [sections, rows and columns](/layout), and each column holds blocks. mooBuilder has 50 block types you can add, plus the legacy [columns](/blocks/columns) block. Each one has its own settings in the **Content** tab, and they all share the [design options](/design-options) and the [visibility](/visibility) settings. Most of them come in two [variants](/blocks/variants).
+A design is laid out in [sections, rows and columns](/layout), and each column holds blocks. mooBuilder has 54 block types you can add, plus the legacy [columns](/blocks/columns) block. Each one has its own settings in the **Content** tab, and they all share the [design options](/design-options) and the [visibility](/visibility) settings. Most of them come in two [variants](/blocks/variants).
 
 ## Basic
 
@@ -35,6 +35,7 @@ Small blocks made to be combined in the columns of a row of the header and foote
 | [Copyright](/blocks/copyright) | A line with the current year and the name of the site, optionally with Back to top |
 | [Logo](/blocks/logo) | The logo of the site with its name, as a link to the home page |
 | [Language selector](/blocks/langselector) | The installed languages, in a menu or as codes |
+| [Menu](/blocks/menu) | A menu of **Design > Menus**: a navigation with mega menus in the header, groups of links in the footer. Header and footer only |
 
 ## Marketing
 
@@ -73,6 +74,8 @@ These blocks read live data of Moodle each time the page is displayed, with the 
 |---|---|
 | [Courses](/blocks/courses) | Cards of courses of the site, a category, the visitor's own courses, or courses you choose |
 | [Course header](/blocks/courseheader) | The category, name, teachers, activities and progress of the current course |
+| [Course details](/blocks/coursedetails) | The summary, duration, start date, custom fields, teachers and price of the current course |
+| [Category header](/blocks/categoryheader) | The name, description, image and figures of the category of the page |
 | [Course categories](/blocks/coursecategories) | The subcategories of a category with their number of courses |
 | [My courses](/blocks/mycourses) | The courses the person looking is enrolled in, with their progress |
 | [Progress](/blocks/progress) | The progress of the person looking in their courses |
@@ -80,11 +83,12 @@ These blocks read live data of Moodle each time the page is displayed, with the 
 | [Recently accessed](/blocks/recentcourses) | The courses or activities the person looking opened last |
 | [Badges](/blocks/badges) | The badges the person looking has earned |
 | [Calendar](/blocks/calendar) | The events of the calendar of Moodle in the current month or week |
+| [Course catalogue](/blocks/catalogue) | The full list of courses with a search, filters, an order, pages and the grid and list views |
 | [Course search](/blocks/coursesearch) | A search box for the courses of the site, with filters and results |
 
 ## Personal area
 
-These blocks show data of the person looking, or of the course being shown, and go only in the dashboard and course zones. They print nothing to visitors without a session or to the guest user, and follow the permissions of Moodle:
+These blocks show data of the person looking, or of the course being shown, and go only in the dashboard and course page zones. They print nothing to visitors without a session or to the guest user, and follow the permissions of Moodle:
 
 | Block | What it shows | Who sees it |
 |---|---|---|
@@ -105,19 +109,25 @@ These blocks show data of the person looking, or of the course being shown, and 
 
 Most blocks go anywhere. These rules limit them:
 
+- The **Quiz page** takes only the **Text**, **Image**, **Notice banner** and **Divider** blocks, without links or buttons, so that nobody leaves a quiz attempt from the zone. See [Quiz page](/zones#quiz-page).
 - The **Error page** and the **Maintenance page** print while the site may be in a limited state, so they take no block that reads data of the site when it is displayed: none of the Moodle data and personal area blocks, and no contact form.
-- The **Course header** goes only in the **Course** zone.
-- The personal area blocks go only in the **Dashboard** and **Course** zones.
-- The **Contact form** goes in the **Front page**, **Login page**, **Dashboard**, **Footer** and **Course** zones and in static pages.
-- The **Language selector** and the **Countdown** go everywhere but the **Maintenance page**, which is stored already rendered.
+- The **Course header** and the **Course details** go only in the **Course page** and **Enrol page** zones.
+- The **Category header** goes only in the **Categories** zone.
+- The **Menu** goes only in the **Header** and **Footer** zones.
+- The personal area blocks go only in the **Dashboard** and **Course page** zones.
+- The **Contact form** goes in the **Front page**, **Login page**, **Dashboard**, **Footer** and **Course page** zones and in static pages.
+- The **Language selector** and the **Countdown** go everywhere but the **Maintenance page**, which is stored already rendered, and the **Quiz page**.
 
-| Blocks | Front page, login, header, footer | Dashboard | Course | Error page | Maintenance page | Static pages |
+| Blocks | Front page, login, sign up, dashboard, header, footer | Course page, enrol page, activity pages, reports, categories | Error page | Maintenance page | Quiz page | Static pages |
 |---|---|---|---|---|---|---|
-| Basic, header and footer, marketing and content blocks | Yes | Yes | Yes | Yes | Yes, but no language selector or countdown | Yes |
-| Moodle data blocks, but the course header | Yes | Yes | Yes | No | No | Yes |
-| Course header | No | No | Yes | No | No | No |
-| Personal area blocks | No | Yes | Yes | No | No | No |
-| Contact form | Yes, but not in the header | Yes | Yes | No | No | Yes |
+| Text, image, notice banner and divider | Yes | Yes | Yes | Yes | Yes | Yes |
+| Other basic, header and footer, marketing and content blocks | Yes | Yes | Yes | Yes, but no language selector or countdown | No | Yes |
+| Moodle data blocks, catalogue and course search included | Yes | Yes | No | No | No | Yes |
+| Course header and course details | No | Course page and enrol page only | No | No | No | No |
+| Category header | No | Categories only | No | No | No | No |
+| Menu | Header and footer only | No | No | No | No | No |
+| Personal area blocks | Dashboard only | Course page only | No | No | No | No |
+| Contact form | Front page, login, dashboard and footer | Course page only | No | No | No | Yes |
 
 **Add block** only offers the types the zone takes, and the **Saved blocks** tab only the saved blocks it takes. A design with a block its zone does not take is refused, also on [import](/import-export).
 
@@ -125,7 +135,7 @@ Most blocks go anywhere. These rules limit them:
 
 On the site, a block with nothing to show to the person looking takes no room on the page, like a block hidden by its [visibility](/visibility): a courses block for a user with no courses, a personal area block for someone without the capability, a language selector on a site with one language. In a row of several columns its column keeps its place, empty, so that the other columns keep their width. A row or a section with nothing left to show is left out. The preview of the editor always shows every block, with a note or example values where the site would show nothing.
 
-While the site forces the login, the blocks that show content of the site (**Courses**, **Course categories**, **Calendar** and **Course search**) are left out for visitors without a session, as Moodle would send them to the login page for the same content. This matters in the login zone, the only one such a visitor sees.
+While the site forces the login, the blocks that show content of the site (**Courses**, **Course details**, **Course categories**, **Calendar**, **Course search**, **Course catalogue** and **Category header**) are left out for visitors without a session, as Moodle would send them to the login page for the same content. This matters on the pages of the login flow (the login or sign up zone and the footer zone), the only ones such a visitor sees.
 
 ## Grids that follow the block
 

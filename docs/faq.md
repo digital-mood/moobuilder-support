@@ -10,7 +10,7 @@ Short answers, each pointing to the page with the full picture.
 ## About mooBuilder
 
 **What is mooBuilder?**
-A theme for Moodle with a visual builder. It is a child theme of Boost: site administrators compose the front page, login page, dashboard, header, footer, course page, error and maintenance pages and their own static pages from blocks, without writing code. It is a digitalMood product. Start with [First steps](/getting-started).
+A theme for Moodle with a visual builder. It is a child theme of Boost: site administrators compose the front page, the login and sign up pages, the dashboard, the header, the footer, the pages of a course, the categories, the quiz page, the error and maintenance pages and their own static pages from blocks, without writing code. It is a digitalMood product. Start with [First steps](/getting-started).
 
 **Which Moodle versions does it support?**
 Moodle 5.3 LTS. Moodle 4.x is not supported. See [Requirements and installation](/installation).
@@ -82,7 +82,7 @@ Yes, as a WOFF2 file of up to 2 MB. It is stored on your site and served from it
 Check that mooBuilder is the active theme, that the design is published, and that **Enable Home** is on in **Site administration > Appearance > Navigation**. Moodle 5.3 turns the Home page off on new sites. With **Force login** on, visitors who are not logged in never reach the front page.
 
 **Can each course have its own design?**
-No. The course zone is one design for every course, printed at the top of the main page of each course. The [course header](/blocks/courseheader) block fills in the name, teachers and progress of each course.
+No. The course zone is one design for every course, printed at the top of the main page of each course. The [course header](/blocks/courseheader) block fills in the name, teachers and progress of each course. The same goes for the enrol page, the activity pages and the reports. Categories are different: they have a general design, and any category can have a design of its own. See [Categories](/zones#categories).
 
 **Why does my maintenance page not show a block?**
 The maintenance page is rendered once, when it is published, as a visitor without a session sees it. Blocks hidden from guests, or limited to roles or cohorts, never show there, and it takes no block that reads data of the site. See [Maintenance page](/zones#maintenance-page).

@@ -24,7 +24,7 @@ The background image of a hero is set in the [design options](/design-options), 
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.
 
 ## Notes
 

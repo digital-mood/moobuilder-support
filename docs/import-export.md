@@ -1,6 +1,6 @@
 ---
 title: Import, export and design packs
-description: Move mooBuilder designs, static pages and global styles between Moodle sites as one file, and start from a design pack.
+description: Move mooBuilder designs, static pages, the designs of the categories, menus and global styles between Moodle sites as one file, and start from a design pack.
 ---
 
 # Import, export and design packs
@@ -13,8 +13,8 @@ Designs move between sites as one JSON file: from a test site to production, fro
 
 The dialogue offers two downloads:
 
-- **Download file**: the published design of the zone you are in, with its images. In the global styles, the published styles, with their uploaded fonts.
-- **Download everything**: every published zone and static page, and the global styles, in one file.
+- **Download file**: the published design of the zone you are in, with its images. In the global styles, the published styles, with their uploaded fonts. In the header and the footer, also the published menus that their [menu blocks](/blocks/menu) show; in the category zone, also the published designs of the categories.
+- **Download everything**: every published zone and static page, the published designs of the categories and menus, and the global styles, in one file.
 
 An export holds what is **published**, never the drafts. When nothing is published yet, there is nothing to export.
 
@@ -24,6 +24,8 @@ What a file contains:
 |---|---|
 | Designs of the zones | Only zones that have blocks. A zone without blocks is left out, so importing the file never empties a zone of another site. |
 | Static pages | With **Download everything**: each published page with its settings, by its address. A page is carried even without blocks, because of its settings. |
+| Designs of the categories | With **Download everything** and with the export of the category zone. See [Categories](#categories). |
+| Menus | With **Download everything**, and with the export of the header or the footer the menus their menu blocks show. See [Menus](#menus). |
 | Global styles | The published styles. |
 | Images and uploaded fonts | The ones the designs and styles use, inside the file. |
 | Translations | The [translated texts](/translations) of every block, in every language. |
@@ -45,12 +47,33 @@ If you have changes that have not been saved yet, the editor asks you to wait un
 
 - **Zones**: the design becomes the draft of the zone. A file made before 0.10.0 holds designs as a list of blocks: each block becomes a section of its own, with one row of one column, and looks the same. An empty zone that an older file carries is shown as **Empty, skipped** and changes nothing.
 - **Static pages**: matched by address. The design becomes the draft of the page with that address, or a new page is created with the settings of the file. An empty page in the file leaves a page your site already has as it is (**Empty, design kept**), and creates a missing one empty.
+- **Designs of the categories**: each becomes the draft of the design of the category it names. See [Categories](#categories).
+- **Menus**: matched by name. Each becomes the draft of the menu with that name, or a new menu. See [Menus](#menus).
 - **Global styles**: become the draft of the global styles.
 - **Images and fonts**: stored on your site. An image already stored with the same content is reused. A file whose name is taken gets a new name, and the designs are updated to match.
 
 ### Roles, cohorts and languages
 
 Ids of roles and cohorts change from one site to another, so files carry roles by their **short name** and cohorts by their **id number**. Languages go by their code. On import, the ones your site does not have are taken out of the visibility of the sections, rows, columns and blocks, and listed. Translations are kept, also into languages your site has not installed. A cohort without an id number is left out of an export. If you limit parts or pages to cohorts and plan to move designs, give those cohorts an id number.
+
+### Categories
+
+The ids of categories change from one site to another, so a file names each category in two ways:
+
+- its **id number**, when it has one (**Category ID number** in the settings of the category), and
+- the **path of its names** from the top, separated by ` / `, such as `Science / Physics`. A slash inside a name is written `\/` and a backslash `\\`, so that `Arts \/ Crafts / Pottery` is the category Pottery inside a category named "Arts / Crafts".
+
+On import, mooBuilder looks for the category by its id number first, then by its path, name by name and exactly, capital letters included. A design is not imported, and the summary and the warnings say why, when:
+
+- the site has no category with that id number or that path,
+- more than one category of the site has that id number or that path, or
+- the file holds another design for the same category.
+
+Give your categories an id number if you plan to move their designs between sites: a path breaks as soon as a category is renamed or moved.
+
+### Menus
+
+Menus go by their **name**, which is unique on a site. Importing a menu saves it as the draft of the menu with that name, or creates a new menu, and the [menu blocks](/blocks/menu) of the imported header and footer are pointed at it. A menu block that points at a menu the file does not carry is left without a menu. The links of a menu are checked again on import, as when it is saved: see [Menus](/menus#links). The editor of a menu has no import and export button of its own: menus travel with the export of the header, the footer or everything.
 
 ### When a file is refused
 
@@ -86,6 +109,6 @@ A design pack gives every zone a design and sets the global styles at once. mooB
 - While no zone of the site has a design, the editor offers **Start the whole site from a design pack**.
 - At any time, select **Design packs** in the import and export dialogue.
 
-Choosing a pack lists what it replaces, like an import. **Use as drafts** saves everything as drafts: visitors see it only when you publish each zone and the styles. Packs hold no images and do not create static pages.
+Choosing a pack lists what it replaces, like an import. **Use as drafts** saves everything as drafts: visitors see it only when you publish each zone and the styles. A pack can also create static pages: **Company academy** creates a **Courses** page with the [course catalogue](/blocks/catalogue), as a draft, or gives that design to a page your site already has at the address `courses`, keeping its settings. Packs hold no images, and they fill only the zones of earlier releases, never the enrol page, activity pages, reports, categories, quiz page or sign up page: a pack that set up the whole site at once would otherwise print a notice above every activity and every exam.
 
 ![The Design packs dialogue with the University pack chosen and the zones it saves as drafts](/images/pack-summary.png)

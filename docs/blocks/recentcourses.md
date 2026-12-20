@@ -38,7 +38,7 @@ The help at the top of the **Content** tab says: *Shows nothing to visitors with
 
 ## Zones
 
-The **Front page**, **Login page**, **Dashboard**, **Header**, **Footer** and **Course** zones, and static pages. **Add block** does not offer it in the **Error page** or the **Maintenance page**. It reads data of the site, so it does not go in the error and maintenance pages, which print while the site may be in a limited state.
+Every zone but the **Error page**, the **Maintenance page** and the **Quiz page**, and static pages. It reads data of the site, so it does not go in the error and maintenance pages, which print while the site may be in a limited state.
 
 ## Notes
 

@@ -18,7 +18,7 @@ A video block plays a video from its address, with an optional caption below it.
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.
 
 ## Notes
 

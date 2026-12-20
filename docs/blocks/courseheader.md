@@ -1,6 +1,6 @@
 ---
 title: Course header block
-description: The course header block of mooBuilder, the category, name, teachers, activities and progress of the current course, for the course zone.
+description: The course header block of mooBuilder, the category, name, teachers, activities and progress of the current course, for the course page and enrol page zones.
 ---
 
 # Course header
@@ -19,7 +19,7 @@ A course header introduces the course a visitor is in: its category, its name, i
 
 ## Zones
 
-The **Course** zone only. **Add block** does not offer it anywhere else.
+The **Course page** and **Enrol page** zones only. **Add block** does not offer it anywhere else. On the enrol page, as on the main page of the course, the block takes the place of the heading of the page.
 
 ## What it shows
 

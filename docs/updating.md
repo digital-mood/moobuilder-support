@@ -26,7 +26,7 @@ Moodle does not allow going back to an older version of a plugin. To return to a
 ## What the upgrade does
 
 - Designs saved in an older format are stored again in the current one. Older designs are also upgraded whenever they are read, so nothing changes in how they look.
-- Database changes, such as the table of the static pages, are applied.
+- Database changes, such as the tables of the static pages, the menus and the designs of the categories, are applied.
 - Moodle rebuilds the theme CSS. Until that is done, the first pages may show the default look of Boost.
 
 The [maintenance page](/zones#maintenance-page) is not rendered again by an update, only when its design is published. To bring it in line with a new version, publish its design again.

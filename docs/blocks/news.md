@@ -45,4 +45,4 @@ The texts of the heading, and the category, title and summary of each item, can 
 
 ## Zones
 
-Every zone and every static page.
+Every zone but the **Quiz page**, which takes only text, images, notices and dividers, and every static page.

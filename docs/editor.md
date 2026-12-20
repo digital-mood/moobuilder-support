@@ -17,11 +17,27 @@ Only people with the `moodle/site:config` capability, which in a standard Moodle
 
 The navigation at the left chooses what you edit. It has three groups:
 
-- **Site**: the zones of the site, **Front page**, **Login page**, **Dashboard**, **Header**, **Footer** and **Course**.
-- **Pages**: **System pages** (the **Error page** and the **Maintenance page**, with a selector above the Structure tree to switch between the two) and **Pages**, the list of your [static pages](/static-pages).
-- **Design**: **Global styles**.
+- **Site**: **Front page**, **Login and sign up** (the login page and the sign up page), **Dashboard**, **Header**, **Footer**, **Course pages** (the course page, the enrol page, the activity pages and the reports) and **Categories**.
+- **Pages**: **System pages** (the error page, the maintenance page and the quiz page) and **Pages**, the list of your [static pages](/static-pages).
+- **Design**: **Global styles** and **Menus**, the [menus](/menus) of the site.
+
+![The navigation of the editor expanded, with the Site, Pages and Design groups](/images/editor-navigation.png)
 
 Following a link loads that view. The **Menu** button at the start of the top bar expands or collapses the navigation. Collapsed, it shows only the icons, with the name of each link as a tooltip. Your choice is remembered for you, in every view, until you change it. Before you choose, the views with a Structure tree open it collapsed and the list of pages opens it expanded. In a narrow window the navigation is hidden and the **Menu** button opens it over the content, with the keyboard focus on its first link and kept inside it while it is open. Escape closes it and takes the focus back to **Menu**; a click outside closes it too.
+
+### Zones that share a link
+
+**Login and sign up**, **Course pages** and **System pages** each hold several [zones](/zones). Above the Structure tree, the **Zone** selector lists them, each with a line that says where it prints, and loads the one you choose. The quiz page has a note under the selector that sums up its rules: see [Quiz page](/zones#quiz-page).
+
+![The Zone selector of Course pages open, with Course page, Enrol page, Activity pages and Reports and where each one prints](/images/editor-zone-group.png)
+
+### Categories
+
+**Categories** edits the [category zone](/zones#categories). The **Category** selector above the Structure tree chooses which design you edit: **General design** (*Every category without a design of its own*), then every category under its parent, with a search. Each category says **Own design**, **Uses** and the name of the parent whose design its page shows, or **Uses the general design**.
+
+![The Category selector open, with the general design and categories marked Own design, Uses Science or Uses the general design](/images/editor-category-select.png)
+
+Choosing a category and changing anything gives it a design of its own, as a draft: publish it to show it on its page. While a category is chosen, a line above the preview says which category the preview shows and which design its page uses. With the general design, the [category header](/blocks/categoryheader) block shows an example category.
 
 ## Top bar
 
@@ -46,7 +62,7 @@ In a narrow window the bar folds: **Discard draft** becomes a trash icon, then *
 
 The column at the left of the preview shows the design as a tree of sections, rows, columns and blocks, in the order they print. Each level folds. [Sections, rows and columns](/layout) explains each level and their settings.
 
-- **Add section**, at the end of the tree, adds a section with one row of one column. **Add row**, inside each section, adds a row with the columns you choose. **Add block** is in the panel of a column.
+- **Add section**, at the end of the tree, opens the [template library](#template-library). **Add row**, inside each section, adds a row with the columns you choose. **Add block** is in the panel of a column.
 - **Drag to reorder**: drag the handle to move a section, a row or a block, also a block to another column. **Move up** and **Move down** do the same from the keyboard; at the edge of its column a block moves into the next or previous column, and at the edge of its section a row moves into the next or previous section.
 - **Duplicate**: the copy appears right below the original, selected. It shares only its images with the original.
 - **Remove**: removes the part, with everything inside. **Undo** brings it back.
@@ -57,10 +73,22 @@ Selecting a part from the keyboard takes the focus to the title of its settings.
 
 **Add block** opens **Add a block**, with two tabs:
 
-- **Block types**: the [block types](/blocks/) the zone takes. Not every block goes in every zone: the error and maintenance pages take no block that reads data of the site, the course header goes only in the course zone, and the blocks of the personal area only in the dashboard and course zones. See [Which zones take which blocks](/blocks/#which-zones-take-which-blocks).
+- **Block types**: the [block types](/blocks/) the zone takes, each with its icon. Not every block goes in every zone: the error and maintenance pages take no block that reads data of the site, the quiz page takes only four, the course header and course details go only in the course page and enrol page zones, and the blocks of the personal area only in the dashboard and course page zones. See [Which zones take which blocks](/blocks/#which-zones-take-which-blocks).
 - **Saved blocks**: the [blocks and sections you saved](/saved-blocks) that the zone takes. **Insert block** adds a copy.
 
 ![The Add a block dialogue with the Block types tab open](/images/add-block.png)
+
+## Template library
+
+**Add section** opens **Add a section**, with two tabs:
+
+- **Templates**: **Blank section** (one row of one column, ready for blocks) and the section templates that come with mooBuilder, by category (Heroes, Features, Courses, Testimonials, Pricing, Calls to action, FAQ, Figures, Team, Steps, News and events, Contact, Notices and Footers), with a search. Each template shows a sketch of its layout, and the one you choose shows in a live preview, with your global styles and its texts ready to change.
+- **Saved sections**: the [sections you saved](/saved-blocks).
+
+![The Add a section dialogue with the Hero with highlights template chosen and its live preview](/images/editor-section-library.png)
+
+**Insert section** adds a copy after the section of the selected part, or at the end of the design. It is an ordinary change, saved as a draft: **Undo** takes it back. Only the templates whose blocks the zone takes are offered: the quiz page gets only the templates of text, images, notices and dividers, and the error and maintenance pages none that reads data of the site.
+
 
 ## Preview
 

@@ -36,7 +36,7 @@ The help at the top of the **Content** tab says: *Shows nothing to visitors with
 
 ## Zones
 
-The **Dashboard** and **Course** zones. **Add block** does not offer it in the **Front page**, **Login page**, **Header**, **Footer**, **Error page** or the **Maintenance page**.
+The **Dashboard** and **Course page** zones. **Add block** does not offer it in any other zone.
 
 ## Notes
 
