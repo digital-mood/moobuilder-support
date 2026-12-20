@@ -12,9 +12,9 @@ mooBuilder implements Moodle's Privacy API. It stores two pieces of personal dat
 | Data | What it is | Who has it |
 |---|---|---|
 | User preference `theme_moobuilder_sidenav` | Whether the navigation of the mooBuilder editor stays expanded or collapsed. | Admins who expanded or collapsed it in the editor. |
-| The [version history](/history) | The published versions of the designs, the menus and the global styles, with who published each one and when. | Admins who published a zone, the design of a category, a static page, a menu or the global styles. |
+| The [version history](/history) | The published versions of the designs, the menus, the navigation bar and the global styles, with who published each one and when. | Admins who published a zone, the design of a category, a static page, a menu, the navigation bar or the global styles. |
 
-When Moodle exports the data of a user, the versions they published are included under **Published versions**: what each version is of (a zone, a static page, a menu or the global styles), which zone or page, and when it was published. When the data of a user is deleted, their versions stay in the history without a user.
+When Moodle exports the data of a user, the versions they published are included under **Published versions**: what each version is of (a zone, a static page, a menu, the navigation bar or the global styles), which zone or page, and when it was published. When the data of a user is deleted, their versions stay in the history without a user.
 
 The preference is included when Moodle exports the data of a user (**Site administration > Users > Privacy and policies > Data requests**), described as "The navigation of the editor stays expanded." or "The navigation of the editor stays collapsed."
 
@@ -57,3 +57,5 @@ The fonts of the editor, the icons and the logos of social networks ship with th
 ## Images are public
 
 Images uploaded to designs are served without login, because the pages that show them, such as the front page or the login page, can be seen by visitors who are not logged in. Do not upload images to a design that should not be public, even to a block whose visibility is limited.
+
+Since 0.13.0 the address of a new image or uploaded font cannot be guessed: each file is stored under its name with a prefix of 16 characters worked out from its content and a secret of your site, such as `3f9a1c2e4b7d6a10-photo.jpg`. Knowing the name of the file, or having the file itself, is not enough to find it on your site. The secret is created the first time a file is stored, stays in the configuration of the theme and is never exported, neither by the export of designs nor by the admin presets of Moodle. Files uploaded before 0.13.0 keep their names. Anyone who has the address of an image can still open it, so this does not make an image private.

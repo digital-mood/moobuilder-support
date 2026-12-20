@@ -61,6 +61,7 @@ const zonesAndPages = [
 
 const design = [
   { text: 'Global styles and dark mode', link: '/global-styles' },
+  { text: 'Navigation bar', link: '/navbar' },
   { text: 'Menus', link: '/menus' },
   { text: 'Import, export and design packs', link: '/import-export' }
 ]

@@ -19,9 +19,9 @@ The navigation at the left chooses what you edit. It has three groups:
 
 - **Site**: **Front page**, **Login and sign up** (the login page and the sign up page), **Dashboard**, **Header**, **Footer**, **Course pages** (the course page, the enrol page, the activity pages and the reports) and **Categories**.
 - **Pages**: **System pages** (the error page, the maintenance page and the quiz page) and **Pages**, the list of your [static pages](/static-pages).
-- **Design**: **Global styles** and **Menus**, the [menus](/menus) of the site.
+- **Design**: **Global styles**, **Navigation bar**, the [navigation bar](/navbar) at the top of the pages of Moodle, and **Menus**, the [menus](/menus) of the site.
 
-![The navigation of the editor expanded, with the Site, Pages and Design groups](/images/editor-navigation.png)
+![The navigation of the editor expanded, with the Site, Pages and Design groups, and Navigation bar selected](/images/editor-navigation.png)
 
 Following a link loads that view. The **Menu** button at the start of the top bar expands or collapses the navigation. Collapsed, it shows only the icons, with the name of each link as a tooltip. Your choice is remembered for you, in every view, until you change it. Before you choose, the views with a Structure tree open it collapsed and the list of pages opens it expanded. In a narrow window the navigation is hidden and the **Menu** button opens it over the content, with the keyboard focus on its first link and kept inside it while it is open. Escape closes it and takes the focus back to **Menu**; a click outside closes it too.
 
@@ -70,6 +70,12 @@ The column at the left of the preview shows the design as a tree of sections, ro
 - **Low contrast** or **Check contrast**: shown next to a block whose text may be hard to read. **Check contrast** marks a block with a background image and no layer over it (see [Design options](/design-options#background-image)).
 
 Selecting a part from the keyboard takes the focus to the title of its settings. After you move, duplicate or remove a part, the focus stays on the nearest control of the tree.
+
+## Keyboard
+
+- **Lists of choices**: the block types of **Add a block**, the design packs, the starter templates and the templates of the [template library](#template-library) are one stop of the Tab key. The arrow keys move among the choices, in rows and columns, Home and End go to the first and the last, Page Up and Page Down move eight choices at a time, and Enter or Space chooses. Where the dialogue has a button to confirm, a double click chooses and confirms.
+- **Searches of roles, cohorts and languages**, in the [Visibility](/visibility) tab: the focus stays in the field while you type. The down and up arrows move among the matches, Enter adds the one reached (or the first match), and Escape closes the matches, then empties the search. When nothing matches, screen readers say so.
+- The preview is left out of the order of the keyboard: you edit the design from the Structure tree and the settings panel.
 
 **Add block** opens **Add a block**, with two tabs:
 
@@ -128,7 +134,7 @@ Image fields upload straight from the panel (**Upload**) and show a thumbnail of
 
 ## Drafts and publishing
 
-Every change is saved as a draft a moment after you make it. There is no save button. Visitors only ever see what is published, until you select **Publish**. Each zone, each static page and the global styles have their own draft and are published on their own.
+Every change is saved as a draft a moment after you make it. There is no save button. Visitors only ever see what is published, until you select **Publish**. Each zone, each static page, each menu, the navigation bar and the global styles have their own draft and are published on their own.
 
 If you try to leave the page while a change has not reached the server, your browser asks you to confirm.
 

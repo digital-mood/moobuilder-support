@@ -5,7 +5,7 @@ description: The menu block of mooBuilder shows a menu of Design > Menus, as a n
 
 # Menu
 
-A menu block shows one of the [menus](/menus) of the site. The menu is built and published in **Design > Menus**; the block only chooses which one to show, so the same menu can be shared by the header and the footer.
+A menu block shows one of the [menus](/menus) of the site inside a zone. The menu is built and published in **Design > Menus**; the block only chooses which one to show, so the same menu can be shared by the header, the footer and the [navigation bar](/navbar).
 
 ## In the header
 
@@ -36,6 +36,10 @@ The help at the top of the **Content** tab says: *Shows a menu of Design > Menus
 
 The **Header** and **Footer** zones only. **Add block** does not offer it anywhere else.
 
-## Menu block or links block
+## Menu block, Menu piece or links block
 
-Use the menu block for the navigation of the site, kept once and shared. Use the [links block](/blocks/links) for a short list of links that belongs to one place, edited in the block itself.
+- For the main navigation of the site, in the bar at the very top of every page, use the **Menu** piece of the [navigation bar](/navbar) instead: it sits beside the logo, the search and the user menu of Moodle, and goes into the navigation drawer on phones.
+- Use the menu block to show a menu inside the header zone, under the navigation bar, or as groups of links in the footer.
+- Use the [links block](/blocks/links) for a short list of links that belongs to one place, edited in the block itself.
+
+See [Menus](/menus#menu-piece-menu-block-or-links-block).

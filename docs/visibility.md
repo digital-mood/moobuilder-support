@@ -1,6 +1,6 @@
 ---
 title: Visibility
-description: Show a mooBuilder section, row, column, block or menu item to some people, between two dates, on some devices or in some languages.
+description: Show a mooBuilder section, row, column, block, menu item or piece of the navigation bar to some people, between two dates, on some devices or in some languages.
 ---
 
 # Visibility
@@ -53,6 +53,14 @@ To show the same block with its texts in each language, you do not need one bloc
 ## Menu items
 
 Every item of a [menu](/menus) has the same **Visibility** tab, with the four groups: an item can be only for logged in users, for a role or a cohort, between two dates, on some devices or in some languages. On the site, an item a person may not see is left out, with the items under it. The preview of the menu editor shows every item.
+
+## Pieces of the navigation bar
+
+The pieces of the [navigation bar](/navbar) that do not always print (the logo, the primary navigation, the search, the language, the colour mode, and your links, buttons, texts, dividers and menus) have the same **Visibility** tab, with the four groups. For example, an **Enrol now** button can be only for guests, or a notice in the top row only until a date.
+
+**User menu**, **Edit mode**, **Plugin output** and **Notifications** always print, for everyone, so that nobody loses the way to their account, to the edit mode or to what other plugins add: their **Visibility** tab only says so.
+
+On the site, a piece a person may not see is left out of the bar, and of the navigation drawer on phones. The preview of the navigation bar shows every piece.
 
 ## In the error and maintenance pages
 
