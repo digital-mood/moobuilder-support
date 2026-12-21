@@ -30,25 +30,25 @@ English. The texts of your designs are yours: write them in any language. On a s
 ## Plans, pricing and licence
 
 **How is mooBuilder sold?**
-On the Moodle Marketplace, in three annual plans:
+On the Moodle Marketplace, in one yearly plan of 133 USD per year, billed yearly. It renews automatically every year until you cancel it. The plan includes every block and zone, the updates of its year and support. Prices are in US dollars, without taxes, which are added at checkout where they apply. See [Pricing](https://moobuilder.io/#pricing) and the [Terms of use and sale](https://moobuilder.io/terms).
 
-| Plan | Sites | Price |
-|---|---|---|
-| Standard | 1 site | 89 USD per year |
-| Pro | Up to 10 sites | 199 USD per year |
-| Agency | Unlimited sites | 399 USD per year |
+**How many sites does the plan cover?**
+Every Moodle site of the buyer: your own sites and the ones you manage for your clients. See [The plan and your sites](https://moobuilder.io/terms#the-plan-and-your-sites).
 
-The three plans are billed yearly and renew automatically. They include the same theme and differ in the number of sites.
+**Who gets support?**
+Only the buyer of the plan, a person or an organisation. The clients of the buyer and their users are not supported: the buyer stays their point of contact. See [Support](/support).
 
 **Can I cancel?**
-Yes, you can cancel before the renewal.
+Yes, at any time, from the Moodle Marketplace. The plan stays active until the end of the year you already paid for. See [Renewal and cancellation](https://moobuilder.io/terms#renewal-and-cancellation).
 
-::: warning Placeholder
-Cancellation details as set by the Moodle Marketplace: pending, to be provided by Joaquin.
-:::
+**Can I get a refund?**
+On a first purchase, you can ask for a full refund within 14 days, for any reason. Renewals are not refunded. See [Refunds](https://moobuilder.io/terms#refunds).
+
+**What happens if I do not renew?**
+The theme keeps working on your site as it is. Renewing keeps the updates and the support coming.
 
 **Is there a licence key?**
-No. mooBuilder has no licence check and makes no outbound connection. The number of sites of your plan is not checked by the code.
+No. mooBuilder has no licence check and makes no outbound connection: it works the same with or without a plan. The code does not count your sites.
 
 **What is the licence of the code?**
 The GNU General Public License, version 3 or later, like Moodle itself.
