@@ -8,6 +8,10 @@ description: How to get help with mooBuilder, report a bug or request a feature,
 mooBuilder support is handled publicly through GitHub Issues in the
 [moobuilder-support](https://github.com/digital-mood/moobuilder-support) repository.
 
+Support is for the buyer of the plan, a person or an organisation. If you build or run Moodle
+sites for clients, your clients and their users are not supported directly: you stay their
+point of contact. See [Support](https://moobuilder.io/terms#support) in the Terms of use and sale.
+
 Before you post, check [Troubleshooting](/troubleshooting) and the [FAQ](/faq): most questions
 about a design that does not show are answered there.
 
