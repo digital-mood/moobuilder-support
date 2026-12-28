@@ -7,7 +7,7 @@ description: The video block of mooBuilder, a video played by the media players 
 
 A video block plays a video from its address, with an optional caption below it.
 
-![A video block with a YouTube video in the player of the site and a caption](/images/block-video.png)
+![A video block with its caption](/images/block-video.webp)
 
 ## Settings
 

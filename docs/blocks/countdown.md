@@ -13,13 +13,13 @@ A countdown block counts the days, hours, minutes and seconds left until a date,
 
 Each figure in a box under the heading.
 
-![A countdown block in the variant Boxes](/images/block-countdown-boxes.png)
+![A countdown block in the variant Boxes](/images/block-countdown-boxes.webp)
 
 ### Bar
 
 The title, the figures and the button in a band in the brand colour.
 
-![A countdown block in the variant Bar](/images/block-countdown-bar.png)
+![A countdown block in the variant Bar](/images/block-countdown-bar.webp)
 
 ## Settings
 

@@ -18,7 +18,7 @@ hero:
 
 features:
   - title: Installation & First steps
-    details: Install the theme on Moodle 5.3 LTS, open the editor and start from a template or a design pack.
+    details: Install the theme on Moodle 5.3 LTS, open the editor and start from one of eight design packs or a template.
     link: /installation
   - title: Blocks, Zones & Styles
     details: Build the front page, login, dashboard, course and your own pages from blocks, and set the look of the whole site.

@@ -1,6 +1,6 @@
 ---
 title: Upcoming deadlines block
-description: The upcoming deadlines block of mooBuilder, the activities the person looking has to do in the next days, as a list or grouped by day.
+description: The upcoming deadlines block of mooBuilder, the activities the person looking has to do in the next days, as a list, grouped by day, in date boxes or as a table.
 ---
 
 # Upcoming deadlines
@@ -13,13 +13,25 @@ An upcoming deadlines block lists the activities the person looking has to do in
 
 One deadline per line, with a pill that says how soon (due today, tomorrow, in some days) and the day and time.
 
-![A upcoming deadlines block in the variant List](/images/block-deadlines-list.png)
+![An upcoming deadlines block in the variant List](/images/block-deadlines-list.webp)
 
 ### Grouped by day
 
 The deadlines in columns under today, tomorrow, the days of the week, next week and later.
 
-![A upcoming deadlines block in the variant Grouped by day](/images/block-deadlines-grouped.png)
+![An upcoming deadlines block in the variant Grouped by day](/images/block-deadlines-grouped.webp)
+
+### Date boxes
+
+Each deadline in a box with its day in a mark of the brand colour.
+
+![An upcoming deadlines block in the variant Date boxes](/images/block-deadlines-dates.webp)
+
+### Table
+
+A table with the activity, the date and how soon it is.
+
+![An upcoming deadlines block in the variant Table](/images/block-deadlines-table.webp)
 
 ## Settings
 
@@ -27,7 +39,7 @@ The help at the top of the **Content** tab says: *Shows nothing to visitors with
 
 | Setting | What it does |
 |---|---|
-| **Variant** | **List** or **Grouped by day**. See [Variants](#variants). |
+| **Variant** | **List**, **Grouped by day**, **Date boxes** or **Table**. See [Variants](#variants). |
 | **Label above the title** | A short label above the title. |
 | **Title** | The heading of the block. Left empty, it is not shown. |
 | **Introduction** | A short text under the title. |
@@ -36,6 +48,7 @@ The help at the top of the **Content** tab says: *Shows nothing to visitors with
 | **Link next to the title** | Where the link next to the title goes. The link shows only with a text and an address. |
 | **Number of deadlines** | How many deadlines to show. **3** to **20**, **5** by default. |
 | **Look ahead** | How far ahead it looks: **7 days**, **14 days** (the default) or **30 days**. |
+| **This course only** | On, only the deadlines of the course of the page. Off (the default), those of every course of the person. It matters in the **Course page** zone. |
 
 ## Zones
 

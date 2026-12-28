@@ -13,13 +13,13 @@ A course categories block shows the subcategories of a category, each with the n
 
 A grid of cards, with a link to all the courses beside the heading.
 
-![A course categories block in the variant Cards](/images/block-coursecategories-cards.png)
+![A course categories block in the variant Cards](/images/block-coursecategories-cards.webp)
 
 ### Chips
 
 Pills on a line that wraps, centred.
 
-![A course categories block in the variant Chips](/images/block-coursecategories-chips.png)
+![A course categories block in the variant Chips](/images/block-coursecategories-chips.webp)
 
 ## Settings
 

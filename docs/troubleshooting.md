@@ -36,6 +36,7 @@ Four questions that settle most reports before any digging.
 | The front page design never shows | Moodle 5.3 turns the site Home page off on new sites. Turn on **Enable Home** in **Site administration > Appearance > Navigation**. The editor warns you while it is off. |
 | Visitors who are not logged in never see the front page | **Force login** is on, so they are sent to the login page. Design the [login zone](/zones) for them, or turn **Force login** off. The editor warns you about this too. |
 | The dashboard design never shows | The Dashboard is off. Turn on **Enable Dashboard** in **Site administration > Appearance > Navigation**. The zone is not shown on the **My courses** page. |
+| The course list of the front page, or the blocks of the dashboard, are gone | A page with a published design shows only the design. Turn on [Show the content of Moodle too](/zones#the-content-of-moodle-under-a-design) in the panel of the zone, with nothing selected. |
 
 ## The look of the site
 
@@ -45,6 +46,8 @@ Four questions that settle most reports before any digging.
 | The settings of the Boost settings form (preset, brand colour, background images, raw SCSS) have no effect | Expected: mooBuilder keeps its own configuration. Set colours, fonts and corners in the [global styles](/global-styles). |
 | A new colour or font does not show on the site | The global styles have their own draft. Select **Publish** in the global styles view: it compiles the theme CSS, which takes a few seconds, then reloads the page. |
 | The site went back to the font of the theme | The uploaded font the styles used was deleted. Choose another font and publish the styles. See [Fonts](/global-styles#fonts). |
+| The quizzes or the calendar still look as in Boost | On a site updated from an earlier release their design is off. Turn it on and publish it in [Moodle pages](/moodle-pages). |
+| The navigation bar shows a menu button on a wide screen | Its pieces do not fit. See [When the pieces do not fit](/navbar#when-the-pieces-do-not-fit). |
 | There is no dark mode | mooBuilder follows the colour modes of Boost: turn on **Enable colour modes** in the Experimental settings of Boost. See [Dark mode](/global-styles#dark-mode). |
 
 ## The editor
@@ -57,9 +60,10 @@ Four questions that settle most reports before any digging.
 | An image cannot be uploaded | Designs take JPEG, PNG, GIF and WebP images, up to the upload limit of the site. SVG files are not accepted. Uploads also go through the antivirus scanners the site has enabled. |
 | A block type is missing from **Add a block** | Not every block goes in every zone. The error and maintenance pages take no block that reads data of the site, and the course header goes only in the course zone. See [Blocks](/blocks/). |
 | **Save this block** is refused | Up to 30 blocks and sections can be saved together. Delete one from the **Saved blocks** tab first. See [Saved blocks](/saved-blocks). |
-| The status says **Not saved** | Your latest changes could not reach the server. Check your connection and your session, and do not leave the page until the status says **Draft saved**. |
-| A new colour or font does not show in the preview of a zone | The preview of a zone or a page uses the published global styles. Publish the styles, or check them in the preview of the global styles view. See [Known limitations](/known-limitations). |
-| A draft was discarded by mistake | Select **Undo** in the notice that appears after **Discard draft**, or press Ctrl+Z (Cmd+Z on a Mac) before making any other change. A new change, or leaving the page, makes the discard final. See [Discard and undo](/editor#discard-and-undo). |
+| The status says **Not saved** | Your latest changes could not reach the server. The editor sends them again on its own, or with **Try now**. Do not leave the page until the status says **Draft saved**. See [When a change cannot be saved](/publishing#when-a-change-cannot-be-saved). |
+| The page I published does not have the colours of the preview | The preview shows your unpublished global styles. Publish them too, from [Unpublished](/publishing#unpublished-changes). |
+| A background colour of my own does not show | The [custom colours](/global-styles#custom-colours) of the site are locked. Unlock them in the global styles. |
+| A draft was discarded by mistake | Select **Undo** in the notice that appears after **Discard draft**, or press Ctrl+Z (Cmd+Z on a Mac) before making any other change. A new change, or leaving the page, makes the discard final. See [Discard and undo](/publishing#discard-and-undo). |
 
 ## Zones and pages
 
@@ -67,7 +71,6 @@ Four questions that settle most reports before any digging.
 |---|---|
 | The maintenance page does not show a block | The maintenance page is rendered once, when its design is published, as a visitor without a session sees it. Blocks hidden from guests or limited to roles or cohorts are left out. See [Maintenance page](/zones#maintenance-page). |
 | The maintenance page does not show the design at all | The maintenance mode turned on from the command line (`admin/cli/maintenance.php`) is served before any theme, and the installation and upgrade screens never show the zone. |
-| The maintenance page shows an old version of its design after an update | An update does not render it again. Publish its design again. |
 | The error zone does not show on an error | It shows on the error page Moodle prints before a page has started and on the page not found of Moodle's router. An error that comes once a page has started printing shows no zone. |
 | A static page shows page not found | The page was never published, its address changed, the visitor may not see it (outside its cohorts, or the guest user), or mooBuilder is not the active theme. Visitors see page not found until the first **Publish**; the admins who build the pages see the draft there. While another theme is active, every static page answers page not found and the **Pages** view of the editor says so. See [Static pages](/static-pages#what-visitors-see). |
 | The address of a static page changed | When Moodle's router is configured later, addresses move from `/r.php/theme_moobuilder/page/<address>` to the shorter `/theme_moobuilder/page/<address>`. See [The address of a page](/static-pages#the-address-of-a-page). |

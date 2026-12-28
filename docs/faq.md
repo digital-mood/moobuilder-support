@@ -16,7 +16,7 @@ A theme for Moodle with a visual builder. It is a child theme of Boost: site adm
 Moodle 5.3 LTS. Moodle 4.x is not supported. See [Requirements and installation](/installation).
 
 **Will my site change when I activate it?**
-No. Until you publish something, a site with mooBuilder looks exactly like a site with Boost. A zone you never design keeps Boost's look.
+Hardly. Until you publish something, your pages look as with Boost, and a zone you never design keeps that look. On a new installation only the quizzes and the calendar take the look of mooBuilder, which you can turn off in [Moodle pages](/moodle-pages).
 
 **Do my Boost settings still apply?**
 No. mooBuilder keeps its own configuration, so the settings of the Boost settings form (preset, brand colour, background images, raw SCSS) do not apply while mooBuilder is active. Set colours, fonts and corners in the [global styles](/global-styles). The colour modes setting of Boost is the exception: mooBuilder follows it.
@@ -62,7 +62,7 @@ Only people with the `moodle/site:config` capability, that is, site administrato
 No. Every change is saved as a draft a moment after you make it. Visitors see it only after **Publish**.
 
 **I discarded a draft by mistake. Can I get it back?**
-Yes, if you act at once: the **Undo** of the notice that appears after **Discard draft**, or Ctrl+Z (Cmd+Z on a Mac) at any time before your next change, even once the notice is gone. A new change, or leaving the page, makes the discard final. See [Discard and undo](/editor#discard-and-undo).
+Yes, if you act at once: the **Undo** of the notice that appears after **Discard draft**, or Ctrl+Z (Cmd+Z on a Mac) at any time before your next change, even once the notice is gone. A new change, or leaving the page, makes the discard final. See [Discard and undo](/publishing#discard-and-undo).
 
 **Can I show a block only to some people?**
 Yes: to people who are logged in, to guests, to some roles or to some system cohorts. See [Visibility](/visibility).
@@ -81,6 +81,12 @@ Yes, as a WOFF2 file of up to 2 MB. It is stored on your site and served from it
 **My front page design does not show.**
 Check that mooBuilder is the active theme, that the design is published, and that **Enable Home** is on in **Site administration > Appearance > Navigation**. Moodle 5.3 turns the Home page off on new sites. With **Force login** on, visitors who are not logged in never reach the front page.
 
+**Where did the course list of my front page go?**
+A page with a published design shows only the design. Turn on **Show the content of Moodle too** to show both. See [Zones](/zones#the-content-of-moodle-under-a-design).
+
+**Can I change the look of the quizzes?**
+Yes, in [Moodle pages](/moodle-pages), which also covers the calendar. Answering, saving and grading stay the ones of Moodle.
+
 **Can each course have its own design?**
 No. The course zone is one design for every course, printed at the top of the main page of each course. The [course header](/blocks/courseheader) block fills in the name, teachers and progress of each course. The same goes for the enrol page, the activity pages and the reports. Categories are different: they have a general design, and any category can have a design of its own. See [Categories](/zones#categories).
 
@@ -96,7 +102,7 @@ It follows the colour modes of Boost: turn on **Enable colour modes** in the Exp
 ## Moving and removing
 
 **Can I copy my designs to another site?**
-Yes, with **Download everything** on one site and an import on the other. Everything arrives as drafts. See [Import, export and design packs](/import-export).
+Yes, with **Download everything** on one site and an import on the other. Everything arrives as drafts. See [Import and export](/import-export).
 
 **What do I lose if I uninstall?**
 Every design, static page, global style and image mooBuilder stored. Export everything first if you may need them again. See [Uninstalling](/uninstalling).

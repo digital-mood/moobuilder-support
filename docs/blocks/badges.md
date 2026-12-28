@@ -1,6 +1,6 @@
 ---
 title: Badges block
-description: The badges block of mooBuilder, the badges the person looking has earned, and optionally those still to earn, as a grid or a list.
+description: The badges block of mooBuilder, the badges the person looking has earned, and optionally those still to earn, as a grid, a list or a compact row.
 ---
 
 # Badges
@@ -13,13 +13,19 @@ A badges block shows the badges of the site and of the courses that the person l
 
 A card for each badge, with the date it was earned.
 
-![A badges block in the variant Grid](/images/block-badges-grid.png)
+![A badges block in the variant Grid](/images/block-badges-grid.webp)
 
 ### List
 
 A line for each badge, with its description and when it was earned.
 
-![A badges block in the variant List](/images/block-badges-list.png)
+![A badges block in the variant List](/images/block-badges-list.webp)
+
+### Compact
+
+Small pieces in a row, each with the image of the badge, its name and the date. Made for a narrow column or a dashboard with other blocks.
+
+![A badges block in the variant Compact](/images/block-badges-compact.webp)
 
 ## Settings
 
@@ -27,7 +33,7 @@ The help at the top of the **Content** tab says: *Shows nothing while badges are
 
 | Setting | What it does |
 |---|---|
-| **Variant** | **Grid** or **List**. See [Variants](#variants). |
+| **Variant** | **Grid**, **List** or **Compact**. See [Variants](#variants). |
 | **Label above the title** | A short label above the title. |
 | **Title** | The heading of the block. Left empty, it is not shown. |
 | **Introduction** | A short text under the title. |

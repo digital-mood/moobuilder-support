@@ -13,13 +13,13 @@ A language selector lists the languages installed on the site, each by its own n
 
 A button with the current language that opens the list of languages. Escape or a click outside closes it.
 
-![A language selector block in the variant Menu](/images/block-langselector-menu.png)
+![A language selector block in the variant Menu](/images/block-langselector-menu.webp)
 
 ### Inline codes
 
 The codes of the languages side by side (EN, ES, FR...), the current one marked.
 
-![A language selector block in the variant Inline codes](/images/block-langselector-inline.png)
+![A language selector block in the variant Inline codes](/images/block-langselector-inline.webp)
 
 ## Settings
 

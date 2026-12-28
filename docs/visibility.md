@@ -9,7 +9,7 @@ Every section, row, column and block has a **Visibility** tab. It decides who se
 
 The tab has four groups, each folding to a short summary of what it says: **Audience**, **Schedule**, **Devices** and **Languages**. A part is shown only when all of them agree, and a part inside another is shown only when that one is too: a block in a hidden section is hidden.
 
-![The Visibility tab of a block, with Logged in users on, Guests off and the Student role chosen, and the Schedule, Devices and Languages groups folded with what they say](/images/visibility-tab.png)
+![The Visibility tab of a block, with Logged in users on, Guests off, the Student role chosen and two dates in Schedule](/images/visibility-tab.webp){width=340}
 
 ## Audience
 
@@ -69,7 +69,7 @@ The **Error page** and the **Maintenance page** have no **Schedule** and no **La
 ## Good to know
 
 - The visibility is applied each time a page is displayed, never when the design is saved, and nothing of it is cached. A change of a user's roles or cohorts takes effect on the next page they open, and a scheduled part appears on the first page displayed after its date.
-- In a row of several columns, a column with nothing to show keeps its place, empty, so that the other columns keep their width. A row or a section with nothing left to show is left out.
+- In a row of several columns, a column with nothing to show keeps its place, empty, so that the other columns keep their width, unless the row says **Gives its room**. A row or a section with nothing left to show is left out.
 - If a role or cohort you chose is deleted later, it matches nobody. The editor shows it as **Deleted, matches nobody** so you can remove it.
 - When a design moves to another site with [import](/import-export), roles travel by their short name, cohorts by their id number and languages by their code. The ones the other site does not have are removed from the parts and listed.
 - Visibility hides a part, it does not protect content. To restrict a whole page, use the access setting of a [static page](/static-pages).

@@ -13,13 +13,13 @@ A news block shows up to twelve news items, each with an image, a category, a da
 
 A grid of cards, each with its image above.
 
-![A news block in the variant Cards](/images/block-news-cards.png)
+![A news block in the variant Cards](/images/block-news-cards.webp)
 
 ### List
 
 One item per line, the date and the category first and the image at the end.
 
-![A news block in the variant List](/images/block-news-list.png)
+![A news block in the variant List](/images/block-news-list.webp)
 
 ## Settings
 
@@ -35,6 +35,7 @@ One item per line, the date and the category first and the image at the end.
 | **News** | The list of news items, up to twelve. **Add another** adds one, **Remove** takes one away; drag the handle or use the arrows to reorder them. A new block starts with three. |
 | &nbsp;&nbsp;**Image** | An image for the item. |
 | &nbsp;&nbsp;**Alternative text of the image** | What the image shows, for screen readers. Leave it empty for an image that only decorates. |
+| &nbsp;&nbsp;**Decorative image** | On, the image adds nothing to the text around it: screen readers skip it and its alternative text is not used. |
 | &nbsp;&nbsp;**Category** | A short label, such as *Events* or *Campus*. |
 | &nbsp;&nbsp;**Date** | The date of the item, shown in the language of the visitor. |
 | &nbsp;&nbsp;**Title** | The title. An item without a title is not shown. |

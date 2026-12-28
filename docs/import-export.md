@@ -1,13 +1,13 @@
 ---
-title: Import, export and design packs
-description: Move mooBuilder designs, static pages, the designs of the categories, menus, the navigation bar and global styles between Moodle sites as one file, and start from a design pack.
+title: Import and export
+description: Move mooBuilder designs, static pages, the designs of the categories, menus, the navigation bar, global styles and Moodle pages between Moodle sites as one file.
 ---
 
-# Import, export and design packs
+# Import and export
 
-Designs move between sites as one JSON file: from a test site to production, from one client site to the next, or as a backup before a big change. Open the dialogue with **Import and export**, the download icon of the top bar, in any zone, in the global styles or in the navigation bar.
+Designs move between sites as one JSON file: from a test site to production, from one client site to the next, or as a backup before a big change. To start from a ready made look, see [Design packs](/design-packs). Open the dialogue with **Import and export**, the download icon of the top bar, in any zone, in the global styles or in the navigation bar.
 
-![The Import or export this zone dialogue with its Export and Import sections](/images/import-export.png)
+![The Import or export this zone dialogue with its Export and Import sections](/images/import-export.webp){width=640}
 
 ## Export
 
@@ -28,6 +28,7 @@ What a file contains:
 | Menus | With **Download everything**, and with the export of the header, the footer or the navigation bar the menus their menu blocks or **Menu** pieces show. See [Menus](#menus). |
 | Navigation bar | With **Download everything** and with the export of the navigation bar. See [Navigation bar](#navigation-bar). |
 | Global styles | The published styles. |
+| Moodle pages | With **Download everything**: the design of the [quizzes and the calendar](/moodle-pages). |
 | Images and uploaded fonts | The ones the designs and styles use, inside the file. |
 | Translations | The [translated texts](/translations) of every block, in every language. |
 
@@ -40,7 +41,7 @@ What a file contains:
 3. It also lists, under **Left out, because this site does not have them:**, any role, cohort or language of the [visibility](/visibility) that your site lacks.
 4. Select **Import as drafts**.
 
-**Everything is imported as drafts.** Nothing changes on the site until you publish each zone, page and the global styles. An import from the dialogue of a zone takes any mooBuilder file, including one made with **Download everything**.
+**Everything is imported as drafts.** Nothing changes on the site until you publish, one by one or together from [Unpublished](/publishing#unpublished-changes). An import from the dialogue of a zone takes any mooBuilder file, including one made with **Download everything**.
 
 If you have changes that have not been saved yet, the editor asks you to wait until they are saved before importing.
 
@@ -52,6 +53,8 @@ If you have changes that have not been saved yet, the editor asks you to wait un
 - **Menus**: matched by name. Each becomes the draft of the menu with that name, or a new menu. See [Menus](#menus).
 - **Navigation bar**: becomes the draft of the navigation bar. See [Navigation bar](#navigation-bar).
 - **Global styles**: become the draft of the global styles.
+- **Moodle pages**: each becomes the draft of that page.
+- **Custom colours**: a colour of the palette travels as a plain colour. If the [custom colours](/global-styles#custom-colours) of your site are locked, the import warns you: those parts show no background colour until you unlock them.
 - **Images and fonts**: stored on your site. An image already stored with the same content is reused. A file whose name is taken gets a new name, and the designs are updated to match.
 
 ### Roles, cohorts and languages
@@ -107,14 +110,3 @@ php theme/moobuilder/cli/import_design.php --delete --zone=footer
 - `--help` prints the options.
 
 The script prints one line for each zone, page and the styles it imported, and any warning, such as roles or cohorts the site does not have.
-
-## Design packs
-
-A design pack gives every zone a design and sets the global styles at once. mooBuilder comes with three: **University**, **Company academy** and **Community school**. See [First steps](/getting-started) for what each one brings.
-
-- While no zone of the site has a design, the editor offers **Start the whole site from a design pack**.
-- At any time, select **Design packs** in the import and export dialogue.
-
-Choosing a pack lists what it replaces, like an import. **Use as drafts** saves everything as drafts: visitors see it only when you publish each zone and the styles. A pack can also create static pages: **Company academy** creates a **Courses** page with the [course catalogue](/blocks/catalogue), as a draft, or gives that design to a page your site already has at the address `courses`, keeping its settings. Packs hold no images, and they fill only the zones of earlier releases, never the enrol page, activity pages, reports, categories, quiz page or sign up page: a pack that set up the whole site at once would otherwise print a notice above every activity and every exam.
-
-![The Design packs dialogue with the University pack chosen and the zones it saves as drafts](/images/pack-summary.png)

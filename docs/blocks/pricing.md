@@ -13,13 +13,13 @@ A pricing table block shows up to four plans, each with a name, a price and a bu
 
 A card for each plan, side by side, with its badge, description, what it includes and its button.
 
-![A pricing table block in the variant Cards](/images/block-pricing-cards.png)
+![A pricing table block in the variant Cards](/images/block-pricing-cards.webp)
 
 ### Comparison
 
 A table with a column for each plan, its name, price and button at the top, and a row for each feature. On a narrow block the table scrolls sideways.
 
-![A pricing table block in the variant Comparison](/images/block-pricing-comparison.png)
+![A pricing table block in the variant Comparison](/images/block-pricing-comparison.webp)
 
 ## Settings
 
@@ -40,6 +40,8 @@ A table with a column for each plan, its name, price and button at the top, and 
 | &nbsp;&nbsp;**What the plan includes** | The list of what the plan includes. HTML, edited with Moodle's TinyMCE: a list shows its points with checks. Only in **Cards**. |
 | &nbsp;&nbsp;**Button text** | The text of the button of the plan. |
 | &nbsp;&nbsp;**Button link** | Where the button goes. The button shows only with a text and an address. |
+| **Colour of the highlighted plan** | Fills the highlighted plan with a colour. Its text is dark or white, whichever reads better. Without a colour, the plan has a border of the brand colour. Only in **Cards**, while the [custom colours](/global-styles#custom-colours) are unlocked. |
+| **Button of the highlighted plan** | A colour for the button of that plan. Only in **Cards**, with the custom colours unlocked. |
 | **Rows of the comparison** | The list of rows of features of the table, up to fifteen. **Add another** adds one, **Remove** takes one away; drag the handle or use the arrows to reorder them. A new block starts with three. Only in **Comparison**. |
 | &nbsp;&nbsp;**Feature** | The name of the feature, in the first column. |
 | &nbsp;&nbsp;**First plan (empty: included, a hyphen: not included)** | The cell of the first plan: a text shows it, an empty cell means the plan includes the feature (a check), and a hyphen (`-`) that it does not (**Not included**). |

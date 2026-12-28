@@ -13,13 +13,13 @@ A contact form block sends what a visitor writes (their name, email address, an 
 
 The heading above the form.
 
-![A contact form block in the variant Centered](/images/block-contactform-centered.png)
+![A contact form block in the variant Centered](/images/block-contactform-centered.webp)
 
 ### Split with details
 
 The heading, an email address and a phone number beside the form.
 
-![A contact form block in the variant Split with details](/images/block-contactform-split.png)
+![A contact form block in the variant Split with details](/images/block-contactform-split.webp)
 
 ## Settings
 

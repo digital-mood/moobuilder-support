@@ -5,17 +5,17 @@ description: The block types of mooBuilder by family, what each one shows, its v
 
 # Blocks
 
-A design is laid out in [sections, rows and columns](/layout), and each column holds blocks. mooBuilder has 54 block types you can add, plus the legacy [columns](/blocks/columns) block. Each one has its own settings in the **Content** tab, and they all share the [design options](/design-options) and the [visibility](/visibility) settings. Most of them come in two [variants](/blocks/variants).
+A design is laid out in [sections, rows and columns](/layout), and each column holds blocks. mooBuilder has 56 block types you can add, plus the legacy [columns](/blocks/columns) block. Each one has its own settings in the **Content** tab, and they all share the [design options](/design-options) and the [visibility](/visibility) settings. Most of them come in two or more [variants](/blocks/variants).
 
 ## Basic
 
 | Block | What it shows |
 |---|---|
-| [Hero](/blocks/hero) | A large title, a subtitle and a button |
+| [Hero](/blocks/hero) | A large title, a subtitle and up to two buttons |
 | [Text](/blocks/text) | Free HTML content |
-| [Image](/blocks/image) | One image with its alternative text and a caption |
+| [Image](/blocks/image) | One image with its shape, its alternative text and a caption |
 | [Button](/blocks/button) | A single call to action |
-| [Cards](/blocks/cards) | Up to six cards, each with an image, a title, a short text and a link |
+| [Cards](/blocks/cards) | Up to six cards with an image or an icon, a title, a short text and a link |
 | [Video](/blocks/video) | A video played by the media players of the site |
 | [Frequently asked questions](/blocks/faq) | Up to ten questions that open their answer |
 | [Testimonials](/blocks/testimonials) | Up to six quotes, each with a name, a role and a photo |
@@ -42,7 +42,7 @@ Small blocks made to be combined in the columns of a row of the header and foote
 | Block | What it shows |
 |---|---|
 | [Pricing table](/blocks/pricing) | Up to four plans, as cards or as a comparison table |
-| [Steps](/blocks/steps) | Up to eight numbered steps, in a row or down a timeline |
+| [Steps](/blocks/steps) | Up to eight numbered steps, in a row, down a timeline or under bars |
 | [Logos and partners](/blocks/logos) | Up to twelve logos, each with an optional link |
 | [Team](/blocks/team) | Up to twelve people with a photo, a name, a role and links |
 | [Gallery](/blocks/gallery) | Up to twelve images that open in a viewer |
@@ -62,7 +62,7 @@ The items of these blocks are written in the block: they read nothing from Moodl
 | [Blog](/blocks/blog) | Up to nine posts with their author |
 | [Map](/blocks/map) | A place on a map of OpenStreetMap, with its address and hours |
 | [Social links](/blocks/social) | Up to twelve links to social networks |
-| [Table](/blocks/table) | A table written with TinyMCE |
+| [Table](/blocks/table) | A table written with TinyMCE, with statuses shown as badges |
 | [Quote](/blocks/quote) | One quotation with who said it |
 | [Icon list](/blocks/iconlist) | Up to twelve items, each an icon with a title and a text |
 
@@ -75,6 +75,8 @@ These blocks read live data of Moodle each time the page is displayed, with the 
 | [Courses](/blocks/courses) | Cards of courses of the site, a category, the visitor's own courses, or courses you choose |
 | [Course header](/blocks/courseheader) | The category, name, teachers, activities and progress of the current course |
 | [Course details](/blocks/coursedetails) | The summary, duration, start date, custom fields, teachers and price of the current course |
+| [Course progress](/blocks/courseprogress) | The progress of the person looking in the current course and the activity to continue with. Course page only |
+| [Course cards](/blocks/coursecards) | Up to four cards about the current course: progress, next activity, deadline, group, forum or a text. Course page only |
 | [Category header](/blocks/categoryheader) | The name, description, image and figures of the category of the page |
 | [Course categories](/blocks/coursecategories) | The subcategories of a category with their number of courses |
 | [My courses](/blocks/mycourses) | The courses the person looking is enrolled in, with their progress |
@@ -112,6 +114,7 @@ Most blocks go anywhere. These rules limit them:
 - The **Quiz page** takes only the **Text**, **Image**, **Notice banner** and **Divider** blocks, without links or buttons, so that nobody leaves a quiz attempt from the zone. See [Quiz page](/zones#quiz-page).
 - The **Error page** and the **Maintenance page** print while the site may be in a limited state, so they take no block that reads data of the site when it is displayed: none of the Moodle data and personal area blocks, and no contact form.
 - The **Course header** and the **Course details** go only in the **Course page** and **Enrol page** zones.
+- The **Course progress** and the **Course cards** go only in the **Course page** zone.
 - The **Category header** goes only in the **Categories** zone.
 - The **Menu** goes only in the **Header** and **Footer** zones.
 - The personal area blocks go only in the **Dashboard** and **Course page** zones.
@@ -124,16 +127,17 @@ Most blocks go anywhere. These rules limit them:
 | Other basic, header and footer, marketing and content blocks | Yes | Yes | Yes | Yes, but no language selector or countdown | No | Yes |
 | Moodle data blocks, catalogue and course search included | Yes | Yes | No | No | No | Yes |
 | Course header and course details | No | Course page and enrol page only | No | No | No | No |
+| Course progress and course cards | No | Course page only | No | No | No | No |
 | Category header | No | Categories only | No | No | No | No |
 | Menu | Header and footer only | No | No | No | No | No |
 | Personal area blocks | Dashboard only | Course page only | No | No | No | No |
 | Contact form | Front page, login, dashboard and footer | Course page only | No | No | No | Yes |
 
-**Add block** only offers the types the zone takes, and the **Saved blocks** tab only the saved blocks it takes. A design with a block its zone does not take is refused, also on [import](/import-export).
+**Add a block** only offers the types the zone takes, and the **Saved blocks** tab only the saved blocks it takes. A design with a block its zone does not take is refused, also on [import](/import-export).
 
 ## Blocks with nothing to show
 
-On the site, a block with nothing to show to the person looking takes no room on the page, like a block hidden by its [visibility](/visibility): a courses block for a user with no courses, a personal area block for someone without the capability, a language selector on a site with one language. In a row of several columns its column keeps its place, empty, so that the other columns keep their width. A row or a section with nothing left to show is left out. The preview of the editor always shows every block, with a note or example values where the site would show nothing.
+On the site, a block with nothing to show to the person looking takes no room on the page, like a block hidden by its [visibility](/visibility): a courses block for a user with no courses, a personal area block for someone without the capability, a language selector on a site with one language. In a row of several columns its column keeps its place, empty, so that the other columns keep their width, unless the row says that empty columns [give their room](/layout#row). A row or a section with nothing left to show is left out. The preview of the editor always shows every block, with a note or example values where the site would show nothing.
 
 While the site forces the login, the blocks that show content of the site (**Courses**, **Course details**, **Course categories**, **Calendar**, **Course search**, **Course catalogue** and **Category header**) are left out for visitors without a session, as Moodle would send them to the login page for the same content. This matters on the pages of the login flow (the login or sign up zone and the footer zone), the only ones such a visitor sees.
 

@@ -18,7 +18,7 @@ Uninstalling mooBuilder deletes every design, static page, menu, navigation bar,
 
 | Data | Removed |
 |---|---|
-| Designs of the zones and their drafts, global styles and their drafts, the navigation bar and its draft, saved blocks | Yes, with the configuration of the theme |
+| Designs of the zones and their drafts, global styles and their drafts, the navigation bar and its draft, the Moodle pages, the palette, saved blocks | Yes, with the configuration of the theme |
 | Static pages | Yes, with their table |
 | Menus and the designs of the categories | Yes, with their tables |
 | The [version history](/history) | Yes, with its table |
@@ -30,7 +30,7 @@ Uninstalling mooBuilder deletes every design, static page, menu, navigation bar,
 mooBuilder also removes what Moodle would leave behind:
 
 - The file the [maintenance page](/zones#maintenance-page) reads, `theme_moobuilder/maintenance.html` in the data folder of the site (`moodledata`), and that folder when nothing else is in it.
-- The editor preference of each admin who expanded or collapsed its navigation (`theme_moobuilder_sidenav`, see [Privacy](/privacy)).
+- The preferences of the users: how each admin left the navigation and the preview of the editor, and the notices each user dismissed. See [Privacy](/privacy).
 
 ## What stays
 

@@ -13,13 +13,13 @@ A gallery block shows up to twelve images, each with its alternative text and an
 
 The images in a grid, all of the same shape, with the caption below each one.
 
-![A gallery block in the variant Grid](/images/block-gallery-grid.png)
+![A gallery block in the variant Grid](/images/block-gallery-grid.webp)
 
 ### Featured
 
 The first image large beside the next four, with the captions over the images on a dark layer that keeps them readable over a light image. Any number of images, from one to twelve, is laid out as a mosaic without holes.
 
-![A gallery block in the variant Featured](/images/block-gallery-featured.png)
+![A gallery block in the variant Featured](/images/block-gallery-featured.webp)
 
 ## Settings
 

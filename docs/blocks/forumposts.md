@@ -13,13 +13,13 @@ A recent forum posts block lists the discussions with the latest posts in the fo
 
 One discussion per line.
 
-![A recent forum posts block in the variant List](/images/block-forumposts-list.png)
+![A recent forum posts block in the variant List](/images/block-forumposts-list.webp)
 
 ### Cards with excerpt
 
 A card for each discussion with the start of its first post.
 
-![A recent forum posts block in the variant Cards with excerpt](/images/block-forumposts-cards.png)
+![A recent forum posts block in the variant Cards with excerpt](/images/block-forumposts-cards.webp)
 
 ## Settings
 

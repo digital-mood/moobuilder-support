@@ -13,13 +13,13 @@ A notice banner shows a short message in the colours of its tone, with the icon 
 
 A band as wide as the block, with one line and a link.
 
-![A notice banner block in the variant Bar](/images/block-notice-bar.png)
+![A notice banner block in the variant Bar](/images/block-notice-bar.webp)
 
 ### Callout
 
 A box with a title, a text, a button and a link.
 
-![A notice banner block in the variant Callout](/images/block-notice-callout.png)
+![A notice banner block in the variant Callout](/images/block-notice-callout.webp)
 
 ## Settings
 
@@ -42,13 +42,21 @@ The title, the text, the button and the link can be edited right in the preview.
 | Tone | Colours |
 |---|---|
 | **Brand** | A soft version of the brand colour of the [global styles](/global-styles), mixed with the background of the page, in light and dark mode. The text takes the colour that keeps a contrast of at least 4.5:1 over it. |
-| **Information**, **Success**, **Warning**, **Danger** | The colours Bootstrap gives each tone in Moodle, in light and dark mode. |
+| **Information**, **Warning** | A soft blue and a soft amber with a dark text, a coloured icon and a blue link, with their own values in dark mode. |
+| **Success**, **Danger** | The colours Bootstrap gives each tone in Moodle, in light and dark mode. |
 
 Each tone shows its icon, and screen readers hear the tone in words (for example *Warning*) before the message. The default tone follows the variant: **Brand** in **Callout**, **Information** in **Bar**.
 
 ## Dismissing a notice
 
-With **Can be dismissed** on, the notice has a close button. It hides the notice for that visitor, in the storage of their browser, until you edit the notice: an edited notice shows again to everyone. The close button needs JavaScript: without it, the notice has none and stays. In the preview of the editor, the close button only hides the notice until the preview is drawn again.
+With **Can be dismissed** on, the notice has a close button. It hides the notice for that person, on every page, until you edit the notice: an edited notice shows again to everyone.
+
+- A user with an account keeps it in a preference of their account, so it stays hidden on any device.
+- A visitor without a session, or the guest user, keeps it in a cookie of the site for 180 days. If they log in later, it is added to their account.
+
+Only which notices were dismissed is kept, the last 30 at most. See [Privacy](/privacy).
+
+ The close button needs JavaScript: without it, the notice has none and stays. In the preview of the editor, the close button only hides the notice until the preview is drawn again.
 
 ## Zones
 

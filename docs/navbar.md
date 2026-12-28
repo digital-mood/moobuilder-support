@@ -7,7 +7,7 @@ description: Build the navigation bar at the top of the pages of Moodle from pie
 
 The navigation bar is the bar at the top of the pages of Moodle, with the logo, the navigation, the search and the user menu. mooBuilder lets you build it from pieces: the pieces of Moodle, which keep working as they do in Moodle, and pieces of your own, such as a link, a button or one of your [menus](/menus).
 
-![The navigation bar of a site with a top row of links and a main row with the logo, the Main navigation menu, the search and an Enrol now button](/images/navbar-site.png)
+![The navigation bar of a site with a top row with a text and links, and a main row with the logo, a menu, the Enrol now button and the Log in link](/images/navbar-site.webp)
 
 The site has one navigation bar, with a draft, **Publish**, **Discard draft** and a [version history](/history), like the global styles. Until you publish one, every page shows the navigation bar of Boost, exactly as Boost prints it, so a site that never builds one sees no change.
 
@@ -21,18 +21,24 @@ If the stored bar cannot be read or drawn, the page prints the bar of Boost inst
 
 Open **Navigation bar**, in the **Design** group of the navigation of the editor, between **Global styles** and **Menus**. The first time, the editor starts from the bar of Boost: the logo and the primary navigation at the left, and the search, the language, the colour mode, the edit mode, the notifications, the output of other plugins and the user menu at the right.
 
-![The navigation of the editor with Navigation bar selected in the Design group](/images/editor-navigation.png)
+![The navigation of the editor with Navigation bar selected in the Design group](/images/editor-navigation.webp){width=232}
 
 The editor has the usual three columns: the tree of the bar at the left, the preview in the middle and the settings at the right. The top bar has the same status, **Undo**, **Redo**, **Import and export**, **Version history**, the width buttons, **Discard draft** and **Publish** as a zone (see [The editor](/editor#top-bar)).
 
+<video controls muted playsinline preload="none" width="1600" height="1000" poster="/videos/navbar-poster.webp" aria-label="Video: changing the navigation bar">
+  <source src="/videos/navbar.mp4" type="video/mp4">
+</video>
+
+*Video without sound, 27 seconds: adding the Colour mode piece, giving the bar the brand colour, checking it at phone width, publishing it and seeing it on the site.*
+
 ## Rows and areas
 
-A bar has a **Main row** and, if you want one, a **Top row** above it, for short links or a notice. Each row has three areas, **Left**, **Centre** and **Right**, which hold the pieces in the order they print.
+A bar has a **Main** row and, if you want one, a **Top** row above it, for short links or a notice. The tree names them **Row 1** and **Row 2** from the top, each with its role. Each row has three areas, **Left**, **Centre** and **Right**, which hold the pieces in the order they print.
 
-![The tree of the navigation bar: the Top row and the Main row, each with its Left, Centre and Right areas and their pieces](/images/editor-navbar-tree.png)
+![The tree of the navigation bar: Row 1 and Row 2, each with its Left, Centre and Right areas and their pieces](/images/editor-navbar-tree.webp){width=280}
 
-- **Rows**, in the **Layout** tab of the bar, chooses **One row** or **Two rows**. **Add top row** and **Remove top row** in the tree do the same. Removing the top row can be undone.
-- The **+** button of an area adds a piece to it, and **Add piece**, at the end of the tree, adds one at the end of the main row.
+- **Rows**, in the **Layout** tab of the bar, chooses **One row** or **Two rows**. **Add row**, under the tree, adds the top row too. Removing the top row can be undone.
+- **Add piece**, under the tree, adds a piece after the selected one, or at the right of the main row when none is selected. **Where**, in its dialogue, chooses any other area.
 - The handle drags a piece, also to another area or row. The arrows move it from the keyboard, and at the edge of an area they move it into the next or previous area, or row.
 - **Duplicate** copies one of your own pieces, and **Remove** removes a piece. **Undo** brings it back.
 
@@ -42,7 +48,7 @@ An area holds up to twelve pieces.
 
 **Add a piece** lists the pieces in two groups. A piece that cannot go where you are adding it says why: **Added** (a piece of Moodle already in the bar), **Main row only**, **One per row** or **Area full**.
 
-![The Add a piece dialogue with the pieces From Moodle and Your own](/images/editor-navbar-add-piece.png)
+![The Add a piece dialogue with the pieces From Moodle and Your own](/images/editor-navbar-add-piece.webp){width=640}
 
 ### Pieces of Moodle
 
@@ -76,7 +82,7 @@ Links follow the rules of the links of the menus: an address that starts with `h
 
 A bar holds up to two **Menu** pieces, one per row, and shows the published version of the menu only: a menu that was never published, or was deleted, prints nothing.
 
-![The settings of the Enrol now button: its Text and its Link, with the Design and Visibility tabs](/images/editor-navbar-piece.png)
+![The settings of the Enrol now button: its Text and its Link, with the Content, Design and Visibility tabs](/images/editor-navbar-piece.webp){width=340}
 
 The texts of your pieces are [translatable](/translations): with a language chosen in the top bar, you edit the text in that language. The look of a piece is the same in every language.
 
@@ -85,9 +91,9 @@ The texts of your pieces are [translatable](/translations): with a language chos
 | Setting | What it does |
 |---|---|
 | **Show** | **Logo**, **Site name** or **Both**. A site without a logo shows its name. |
-| **Logo image** | An image for the bar. Empty: the compact logo of the site (**Site administration > Appearance > Logos**), or its name while it has none. |
+| **Logo image** | An image for the bar. **Change** uploads one. Empty: the compact logo of the site (**Site administration > Appearance > Logos**), or its name while it has none. |
 | **Height** | The height of the image, from 16 pixels to the height of the row less 16. |
-| **Link** | Where a click on the logo goes. Empty: the home page of the site. |
+| **Link** | Where a click on the logo goes. Empty: **Site home**. |
 
 ### Visibility of a piece
 
@@ -110,13 +116,13 @@ While no piece is selected, the panel shows the settings of the bar in three tab
 
 ### Layout
 
-![The Layout tab of the navigation bar, with Rows, Height, Width, Position and On scroll](/images/editor-navbar-layout.png)
+![The Layout tab of the navigation bar, with Rows, Height, Width, Position and On scroll](/images/editor-navbar-layout.webp){width=340}
 
 | Setting | What it does |
 |---|---|
 | **Rows** | **One row** or **Two rows**. |
-| **Height** | The height of the main row: **Small** (56 pixels), **Default** (64) or **Large** (80). The top row is 40 pixels high. |
-| **Width** | **Full width**, from edge to edge, or **Contained**, lined up with the content of the page. |
+| **Height** | The height of the main row: **Small** (56 pixels), **Default** (72) or **Large** (80). The top row is 40 pixels high. |
+| **Width** | **Full width**, from edge to edge, **Contained**, lined up with the content of the page, or **Wide**, lined up with the blocks of width **Wide**. |
 | **Position** | **Sticky** keeps the bar at the top of the screen while the page scrolls, as in Boost. **Static** lets it scroll away with the page. |
 | **On scroll** | **Nothing**, **Shadow** (a shadow once the page scrolls) or **Shrink** (a main row 16 pixels lower, never below 48, from 992 pixels wide up). |
 
@@ -124,27 +130,29 @@ The side drawers of Moodle, the space at the top of the page and the timer of a 
 
 ### Design
 
-![The Design tab of the navigation bar, with Background, Transparent over the first block, Active link and Border and shadow](/images/editor-navbar-design.png)
+![The Design tab of the navigation bar, with Background, Transparent over the first block, Hover and active link, and Border and shadow](/images/editor-navbar-design.webp){width=340}
 
 | Setting | What it does |
 |---|---|
-| **Background** | **Page background**, **Subtle grey**, **Brand colour**, **Secondary colour** (the colours of the [global styles](/global-styles)) or **Custom colour**, which stays the same in light and dark mode. |
+| **Background** | **Page background**, **Subtle grey**, **Brand colour**, **Secondary colour** (the colours of the [global styles](/global-styles)) or, once the [custom colours](/global-styles#custom-colours) are unlocked, a colour of the palette or your own, which stays the same in light and dark mode. |
+| **Text and links** | For a bar of one colour: **Automatic**, which picks dark or white, whichever reads better, **Dark** or **White**. |
 | **Transparent over the first block** | The first block of the page slides under the bar. See [A transparent bar](#a-transparent-bar). |
-| **After scrolling** | With a transparent bar: **Solid** once the page scrolls, or **Stay transparent**. |
-| **Active link** | How the link of the page shown is marked, in the primary navigation and in a menu: **Colour**, **Underline** or **Pill**. |
-| **Border and shadow** | **Border**, **None** or **Shadow** under the bar. |
+| **After scrolling** | With a transparent bar: **Stay transparent**, or **Solid** once the page scrolls. |
+| **Hover and active link** | How the link of the page shown is marked, in the primary navigation and in a menu: **Colour**, **Underline** or **Pill**. |
+| **Colour of the pill and the hover** | **Automatic**, or a colour of the palette while the custom colours are unlocked. |
+| **Border and shadow** | **None**, **Border** or **Shadow** under the bar. |
 
-The text of the bar always takes a colour that reads on its background, with a contrast of at least 4.5:1, and so does everything laid over it: the pill of the active link, an outline button or a menu under the pointer, and the brand button. The search field keeps the colours of the page, with a border of the colour of the text of the bar, so that it reads on any background, in both colour modes. No colour you choose can make the bar hard to read, so the editor has no contrast warning to give.
+Left on **Automatic**, the text of the bar, and everything laid over it (the pill of the active link, a button under the pointer), always reaches a contrast of 4.5:1 on its background. Short checks under the fields show the contrast of the text, the hover and the active link, and warn you if a colour you chose falls below it. The search field keeps the colours of the page, so that it reads on any background.
 
 ### Mobile
 
-![The Mobile tab of the navigation bar, with Height on phones, Menu button and the pieces that stay in the bar](/images/editor-navbar-mobile.png)
+![The Mobile tab of the navigation bar, with Height on phones, Menu button and the pieces that stay in the bar](/images/editor-navbar-mobile.webp){width=340}
 
 | Setting | What it does |
 |---|---|
 | **Height on phones** | **Small** (48 pixels), **Default** (56) or **Large** (64). |
 | **Menu button** | The side of the button that opens the navigation drawer: **Left** or **Right**. |
-| **Stays in the bar** | The pieces of the main row that stay in the bar on phones. |
+| **Stays in the bar** | The pieces of the main row that stay in the bar on phones, and wherever the bar folds. **Notifications**, **Edit mode**, **Plugin output** and **Colour mode** always stay. |
 
 See [On phones](#on-phones).
 
@@ -152,7 +160,7 @@ See [On phones](#on-phones).
 
 With **Transparent over the first block** on, the bar has no background over the first block of the page, which slides under it, and takes the text colour of that block.
 
-![A transparent navigation bar over a hero block with the brand colour as its background](/images/navbar-transparent.png)
+![A transparent navigation bar over the image of a hero block](/images/navbar-transparent.webp)
 
 The bar is transparent only where it can be sure the text stays readable:
 
@@ -167,11 +175,11 @@ A transparent bar needs JavaScript. It becomes solid as soon as the page scrolls
 
 Below 992 pixels the bar shows only the main row, at the height of **Height on phones**, with the pieces of **Stays in the bar** and the menu button.
 
-![The navigation bar on a phone, with the menu button, the site name, an Enrol now button and the Log in link](/images/navbar-phone.png)
+![The navigation bar on a phone, with the menu button, the site name and the Log in link](/images/navbar-phone.webp){width=390}
 
 The menu button opens the navigation drawer of Boost. It holds the primary navigation of Moodle, as in Boost, then every other piece the bar hides, in the order of the design: the top row first, then the left, centre and right areas of the main row.
 
-![The navigation drawer on a phone, with the primary navigation, the notice and links of the top row, the Main navigation menu as an accordion and the search](/images/navbar-phone-drawer.png)
+![The navigation drawer on a phone, with the primary navigation, the text and links of the top row, the menu and the Enrol now button](/images/navbar-phone-drawer.webp){width=390}
 
 - A link, a button and a text are items of the drawer.
 - A menu shows under its name, and its panels open in place as an accordion.
@@ -182,11 +190,19 @@ The menu button opens the navigation drawer of Boost. It holds the primary navig
 
 Without a published bar, or with one that hides nothing on phones, the drawer is exactly the one of Boost.
 
+## When the pieces do not fit
+
+The pieces of the bar are never drawn over each other. On a wide screen, when the pieces of a row need more room than there is, the whole bar folds as on a phone: the menu button, the pieces of **Stays in the bar**, and the others in the drawer.
+
+The editor warns you when a row does not fit on a screen 1280 pixels wide: the tree marks it **Does not fit**, and the **Layout** tab says why. It is only a warning. It counts the pieces you see as an administrator: other people may have fewer, and a wider bar.
+
+To keep the bar wide on a laptop, put texts and links in the top row, leave out the pieces you do not need, and check the site at 1280 pixels as an administrator, a teacher and a student.
+
 ## How visitors use the menus of the bar
 
 A **Menu** piece works like the [menu block](/blocks/menu) of the header: an item with a panel opens it below the bar with a click or with Enter, never when the pointer only passes over it, Escape closes it, and only one panel is open at a time.
 
-![A Menu piece with the Courses mega menu open below the bar: three columns of links](/images/navbar-mega-menu.png)
+![A Menu piece with the Courses mega menu open below the bar: three columns of links and a featured course](/images/navbar-mega-menu.webp)
 
 ## Publish, history and delete
 

@@ -13,13 +13,13 @@ A contact details block holds up to eight lines, such as an address, an email ad
 
 The lines one under another, each with its icon, under a small title.
 
-![A contact details block in the variant Stacked with icons](/images/block-contact-stacked.png)
+![A contact details block in the variant Stacked with icons](/images/block-contact-stacked.webp)
 
 ### Inline
 
 The lines side by side, each with its icon, wrapping when the row is full.
 
-![A contact details block in the variant Inline](/images/block-contact-inline.png)
+![A contact details block in the variant Inline](/images/block-contact-inline.webp)
 
 ## Settings
 

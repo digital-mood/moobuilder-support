@@ -11,13 +11,13 @@ A menu block shows one of the [menus](/menus) of the site inside a zone. The men
 
 A navigation named by the name of the menu. An item with items under it opens a panel below the bar, or a mega menu in columns with a featured item. Below 992 pixels the menu folds into one button and the panels open as an accordion.
 
-![A menu block in the header with the Courses mega menu open: three columns of links and a featured course](/images/block-menu-header.png)
+![A menu block in the header with the Courses mega menu open: three columns of links and a featured course](/images/block-menu-header.webp)
 
 ## In the footer
 
 Groups of links: one group for each item of the bar, with its items under it, without panels.
 
-![A menu block in the footer with the groups Learn, About and Contact](/images/block-menu-footer.png)
+![A menu block in the footer with the groups Learn, About and Contact](/images/block-menu-footer.webp)
 
 ## Settings
 

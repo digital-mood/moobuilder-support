@@ -13,13 +13,13 @@ A team block shows up to twelve people, each with a photo, a name, a role and li
 
 A card for each person with a large photo above the name.
 
-![A team block in the variant Cards with photo](/images/block-team-cards.png)
+![A team block in the variant Cards with photo](/images/block-team-cards.webp)
 
 ### Compact list
 
 A list with a small round photo beside each name.
 
-![A team block in the variant Compact list](/images/block-team-compact.png)
+![A team block in the variant Compact list](/images/block-team-compact.webp)
 
 ## Settings
 

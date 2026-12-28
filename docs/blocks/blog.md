@@ -13,13 +13,13 @@ A blog block shows up to nine posts, each with an image, a title, an excerpt, th
 
 The first post large, with its category, and the others beside it.
 
-![A blog block in the variant Featured](/images/block-blog-featured.png)
+![A blog block in the variant Featured](/images/block-blog-featured.webp)
 
 ### Cards with author
 
 Every post as a card on a grid, with the author at the bottom.
 
-![A blog block in the variant Cards with author](/images/block-blog-cards.png)
+![A blog block in the variant Cards with author](/images/block-blog-cards.webp)
 
 ## Settings
 
@@ -35,6 +35,7 @@ Every post as a card on a grid, with the author at the bottom.
 | **Posts** | The list of posts, up to nine. **Add another** adds one, **Remove** takes one away; drag the handle or use the arrows to reorder them. A new block starts with three. |
 | &nbsp;&nbsp;**Image** | An image for the post. |
 | &nbsp;&nbsp;**Alternative text of the image** | What the image shows, for screen readers. Leave it empty for an image that only decorates. |
+| &nbsp;&nbsp;**Decorative image** | On, the image adds nothing to the text around it: screen readers skip it and its alternative text is not used. |
 | &nbsp;&nbsp;**Category** | A short label above the title of the featured post. Only in **Featured**. |
 | &nbsp;&nbsp;**Title** | The title. A post without a title is not shown. |
 | &nbsp;&nbsp;**Excerpt** | The first lines of the post. |

@@ -13,13 +13,13 @@ A copyright block prints one line, such as © 2026 Northfield Learning. All righ
 
 The line alone.
 
-![A copyright block in the variant Simple](/images/block-copyright-simple.png)
+![A copyright block in the variant Simple](/images/block-copyright-simple.webp)
 
 ### With back to top
 
 The line with a **Back to top** link at its end, which scrolls back to the top of the page (smoothly, unless the visitor asks for reduced motion).
 
-![A copyright block in the variant With back to top](/images/block-copyright-backtotop.png)
+![A copyright block in the variant With back to top](/images/block-copyright-backtotop.webp)
 
 ## Settings
 

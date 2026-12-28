@@ -13,13 +13,13 @@ A quiz attempts block lists the last quiz attempts of the person looking, with t
 
 A table with a row for each attempt.
 
-![A quiz attempts block in the variant Table](/images/block-quizattempts-table.png)
+![A quiz attempts block in the variant Table](/images/block-quizattempts-table.webp)
 
 ### Score cards
 
 A card for each attempt with its score.
 
-![A quiz attempts block in the variant Score cards](/images/block-quizattempts-cards.png)
+![A quiz attempts block in the variant Score cards](/images/block-quizattempts-cards.webp)
 
 ## Settings
 

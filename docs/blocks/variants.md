@@ -1,28 +1,28 @@
 ---
 title: Variants and headings
-description: The two designs of each mooBuilder block type, how to choose one and what happens to the settings of the other, and the heading the block types share.
+description: The designs of each mooBuilder block type, how to choose one and what happens to the settings of the other, and the heading the block types share.
 ---
 
 # Variants and headings
 
 ## Variants
 
-Since release 0.11.0, most block types come in two designs, called variants. A pricing table, for example, can show its plans as **Cards** or as a **Comparison** table. Each block page lists its variants, the default one first.
+Most block types come in two or more designs, called variants. A pricing table, for example, can show its plans as **Cards** or as a **Comparison** table. Each block page lists its variants, the default one first.
 
-![The Content tab of a pricing table block with its Variant buttons, Cards chosen](/images/block-variant-field.png)
+![The Content tab of a pricing table block with its Variant buttons, Cards chosen](/images/block-variant-field.webp){width=340}
 
-- **Variant** is the first setting of the **Content** tab. With two choices it shows as two buttons.
+- **Variant** is the first setting of the **Content** tab. With two or three choices it shows as buttons, with more as a list.
 - Changing the variant is one step of **Undo**.
 - Some settings belong to one variant only, such as the **Rows of the comparison** of a pricing table. They show only while that variant is chosen, and keep their value while it is not: switch back and they are as you left them.
 - The variant is the same in every language: it is not [translated](/translations).
 - A design made before a block type had variants takes its default variant, which looks like what the block drew before. The **Frequently asked questions** block is the exception: its default variant, **Boxed**, puts each question in a box where they used to be separated by lines. See [Frequently asked questions](/blocks/faq).
 - The [design options](/design-options) and the [visibility](/visibility) do not change with the variant.
 
-The blocks that came before 0.11.0, other than the frequently asked questions, have no variants.
+These blocks have a single design: text, image, button, video, testimonials, stats, divider, courses, course cards, menu and the legacy columns.
 
 ## The shared heading
 
-The block types of 0.11.0, and the frequently asked questions block, share the same heading. Each part is optional and translatable:
+Most block types share the same heading. Each part is optional and translatable:
 
 | Setting | What it does |
 |---|---|

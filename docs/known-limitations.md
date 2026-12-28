@@ -7,15 +7,6 @@ description: Behaviour of mooBuilder that is known and accepted for now, what ha
 
 Behaviour that is known and accepted for now. Each entry says what happens and what to do meanwhile.
 
-## The preview of a zone uses the published global styles
-
-The preview of a zone, a static page or a system page in the editor is drawn with the CSS of the theme as it is
-published. Draft [global styles](/global-styles) (brand colour, secondary colour, fonts, corners) do not reach it: they
-show only in the preview of the global styles view, and in every zone once they are published.
-
-To see a design with new global styles, publish the styles first, or check them in the preview of the global styles
-view.
-
 ## The brand colour as text depends on the colour chosen
 
 The label above the title of a [shared heading](/blocks/variants#the-shared-heading) and the mark of an open question
@@ -55,7 +46,7 @@ Meanwhile, a window of 1280 pixels or more keeps the bar on one line.
 
 The editor and the zones are checked by automated tests and a review of names, roles, focus order and announcements,
 not yet with VoiceOver, NVDA or JAWS. What each reader announces, especially for the lists of choices and the searches of the editor, the texts edited on the
-preview, the **Structure** tree and the preview of a version of the history, needs a manual pass.
+preview, the **Structure** tree, the preview of a version of the history, the navigation bar, its mega menus and the phone drawer, needs a manual pass.
 
 ## The map block is loaded from openstreetmap.org by the browser of the visitor
 
@@ -71,16 +62,6 @@ There is no search of addresses: you copy the latitude and longitude of the plac
 
 Meanwhile, a site whose privacy policy does not allow a third party to see its visitors should not use the map block,
 or should name OpenStreetMap in its privacy policy (see [Privacy](/privacy)).
-
-## The table block has no badges inside its cells
-
-The content of the [table block](/blocks/table) is written with the text editor of Moodle: the block draws the table
-(its stripes or its borders, its header row and its sideways scroll on a phone), but what goes inside a cell is text,
-links and the formatting of the editor. Coloured status badges (Open, Full, Starts 3 Mar) are not a choice of the
-block.
-
-Meanwhile, an admin who wants them can write them in the HTML of the cell with the classes of Bootstrap, such as
-`badge text-bg-success`.
 
 ## The footer of the login page starts below the first screen
 
@@ -119,9 +100,71 @@ database):
 A teacher costs the most, since the assignments they grade are events Moodle reads and then drops for them. This goes
 down only if Moodle makes that reading cheaper.
 
-## The information tone of the notice follows Bootstrap
+## The navigation bar folds whole when its pieces do not fit
 
-The tones Information, Success, Warning and Danger of the [notice block](/blocks/notice) take the colours of
-Bootstrap, which follow the colour mode of Moodle, so that a notice looks like the alerts of Moodle around it. The
-information blue is not the blue of the mooBuilder design. The tone Brand, the default of the callout, takes the brand
-colour of the global styles.
+When the pieces of a row need more room than the screen gives them, the whole [navigation bar](/navbar#when-the-pieces-do-not-fit)
+folds into its menu button, as on a phone. It does not move only the pieces that do not fit. Without JavaScript the
+site estimates the width of the pieces, on the wide side, so the bar can fold where they would just fit.
+
+Meanwhile, keep the main row short and check the site at 1280 pixels wide.
+
+## The navigation drawer does not close with Escape
+
+The drawer that the menu button of the navigation bar opens is the one of Boost. It closes with its Close button, but
+not with Escape, and the Tab key can leave it for the page behind it while it is open. It is the same with the bar of
+Boost.
+
+## The Tab key skips the primary navigation on some pages
+
+The primary navigation of Moodle 5.3 lets the Tab key in through its current link. On a page where none of its links is
+current, such as the page of a course, the Tab key skips it, also with the bar of Boost. Its links stay in the
+navigation drawer of a phone, on the dashboard and on the home page.
+
+## Some content of Moodle is hidden in the page, not left out of it
+
+On a page that [shows only its design](/zones#the-content-of-moodle-under-a-design), the dashboard does not build its
+blocks at all. The site home page and the page of a category write their content themselves, so mooBuilder hides it: it
+does not show, and the keyboard and screen readers do not reach it, but it is still in the HTML of the page. It is never
+anything the person may not see.
+
+## A change kept in the browser stays a day, in that browser only
+
+When a change [cannot be saved](/publishing#when-a-change-cannot-be-saved) because the session ended or a permission
+went away, it is kept in the storage of the browser until that person opens the same editor there, for a day at most.
+Another browser does not have it, and anyone who uses the same browser profile could read it meanwhile.
+
+## Copying and pasting blocks works inside one tab
+
+A block copied with Ctrl+C can be pasted in any zone opened in the same browser tab, not in another tab or browser. To
+reuse a block elsewhere, [save it](/saved-blocks).
+
+## Without a layer, the text over a background image is not checked
+
+With the layer **None**, the text keeps the colours of the page over an image that can be anything, so its contrast
+cannot be checked. The editor says so under the field.
+
+Meanwhile, choose a [layer](/design-options#background-image), or an image that is calm where the text is.
+
+## Languages written from right to left
+
+In Arabic or Hebrew, the [tabs block](/blocks/tabs) in its vertical variant keeps its list of tabs on the left, and the
+blocks that lay out a grid, the timeline of the [steps](/blocks/steps) and the
+[frequently asked questions](/blocks/faq) can show one column where more would fit.
+
+## The progress of a quiz changes when a page is saved
+
+With the design of the [quizzes](/moodle-pages#quizzes) on, the number of questions answered comes from what Moodle has
+saved. It changes when the page of the quiz changes or is saved, not while someone writes.
+
+## A file named by a design that cannot be read keeps its old name
+
+The update to 1.0.0 renames the images and fonts uploaded before 0.13.0. A file named by a stored design that mooBuilder
+cannot read keeps its old name too, next to the new copy, so that nothing that shows it breaks.
+
+## Captions in the grid of the gallery
+
+In the variant **Grid** of the [gallery](/blocks/gallery), the images of the next row can cover part of the captions of
+the row above.
+
+Meanwhile, use the variant **Featured**, which shows the captions over the images, or leave the captions of the grid
+empty.

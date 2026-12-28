@@ -13,22 +13,35 @@ A course details block shows what someone deciding whether to enrol wants to kno
 
 The name, the course image, the summary, the details in a line and the price.
 
-![A course details block With image: the category, the name, the course image and the summary](/images/block-coursedetails-image.png)
+![A course details block With image: the category, the name, the course image, the summary, the details and the teacher](/images/block-coursedetails-image.webp)
 
 ### Compact
 
 A card with the price first, the details in rows and the teachers, for a narrow column beside the other variant.
 
-![A course details block Compact: the price, the duration, the start date and the teachers](/images/block-coursedetails-compact.png)
+![A course details block Compact: the category, the name, the duration, the start date, the course fields and the teacher](/images/block-coursedetails-compact.webp){width=420}
 
-The **Course details** starter template of the enrol page puts a **With image** block and a **Compact** one side by side, as in these pictures.
+### Bar
+
+One line with the facts you choose, such as the teachers, the number of activities, the dates and the progress, and the button to continue. Made to go under a [course header](/blocks/courseheader).
+
+![A course details block in the variant Bar](/images/block-coursedetails-bar.webp)
+
+The **Course details** starter template of the enrol page puts a **With image** block and a **Compact** one side by side.
 
 ## Settings
 
 | Setting | What it does |
 |---|---|
-| **Variant** | **With image** or **Compact**. |
-| **Course name** | The name of the course as a heading, with its category above it. On by default. Turn it off where the page already shows the name, such as under a [course header](/blocks/courseheader) block, or beside another course details block. |
+| **Variant** | **With image**, **Compact** or **Bar**. |
+| **Facts to show** | **Teacher**, **Your group**, **Activities**, **Duration**, **Start date**, **End date**, **Your progress** and the custom course fields. A fact the course does not have, or the person may not see, is left out and the others take its room. Only in **Bar**. |
+| **In a box** | On, the line goes in a box. Only in **Bar**. |
+| **Continue button** | A button to the first activity the person has not completed and can open. On by default. Only in **Bar**. |
+| **Button colour** | **Automatic**, **Brand** or **Secondary**. Only in **Bar**. |
+| **Button colour of your own** | A colour of the palette or any other, while the [custom colours](/global-styles#custom-colours) are unlocked. It takes the place of **Button colour**, and its text is dark or white, whichever reads better. Only in **Bar**. |
+| **Colour of the progress** | Fills the bar and draws the icons and the line. Where it does not show well over the background, they keep the colour of the text. Only in **Bar**. |
+| **Line above** | A line at the top of the section, in the colour of the progress. Only in **Bar**. |
+| **Course name** | The name of the course as a heading, with its category above it. On by default. Turn it off where the page already shows the name, such as under a [course header](/blocks/courseheader) block, or beside another course details block. Not in **Bar**. |
 | **Summary** | The summary of the course. Only in **With image**. |
 | **Teachers** | The course contacts set in the site administration, with their initials. |
 | **Custom fields** | Shows the details chosen in **Fields to show**. |

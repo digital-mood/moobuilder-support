@@ -13,13 +13,13 @@ A slider block holds up to eight slides, shown one at a time or as a line of car
 
 One large slide at a time on a band of dark ink, each with a label, a title, a text, a button in the brand colour and an image. The design options can give it another background.
 
-![A slider block in the variant Hero slides](/images/block-slider-hero.png)
+![A slider block in the variant Hero slides](/images/block-slider-hero.webp)
 
 ### Card carousel
 
 A heading above a line of cards, each with an image, a title that links to its page and a short line, which scrolls card by card.
 
-![A slider block in the variant Card carousel](/images/block-slider-cards.png)
+![A slider block in the variant Card carousel](/images/block-slider-cards.webp)
 
 ## Settings
 
@@ -35,6 +35,8 @@ A heading above a line of cards, each with an image, a title that links to its p
 | **Slides** | The list of slides, up to eight. **Add another** adds one, **Remove** takes one away; drag the handle or use the arrows to reorder them. A new block starts with three. |
 | &nbsp;&nbsp;**Image** | The image of the slide. |
 | &nbsp;&nbsp;**Alternative text** | What the image shows, for screen readers. |
+| &nbsp;&nbsp;**Decorative image** | On, the image adds nothing to the text around it: screen readers skip it and its alternative text is not used. |
+| &nbsp;&nbsp;**Background colour** | The colour of the slide while it has no image. |
 | &nbsp;&nbsp;**Label above the title** | A short label above the title of the slide. Only in **Hero slides**. |
 | &nbsp;&nbsp;**Title** | The title of the slide. |
 | &nbsp;&nbsp;**Text** | A short text. |

@@ -11,7 +11,7 @@ A columns block sets up to four columns side by side, each with a title and free
 Since 0.10.0 a design is laid out in [sections, rows and columns](/layout), and a row of several columns can hold any block. The columns block is kept so that the designs that have it render and can be edited as before, but **Add block** no longer offers it. For new designs, use a row with the columns you need.
 :::
 
-![A columns block with three columns in the footer zone](/images/block-columns.png)
+![A columns block with three columns in the footer zone](/images/block-columns.webp)
 
 ## Settings
 

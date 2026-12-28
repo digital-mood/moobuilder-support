@@ -10,7 +10,7 @@ A saved block is a block you keep, with its content, design options and visibili
 ## Save a block
 
 1. Select the block.
-2. At the end of its **Content** tab, under **Save this block**, type a **Name**. Only you and other admins see this name.
+2. At the end of its **Content** tab, open **Save this block** and type a **Name**. Only you and other admins see this name.
 3. Select **Save block**.
 
 The editor confirms: **Saved. Insert it from Add block, in the Saved blocks tab.**
@@ -23,13 +23,13 @@ The editor confirms: **Saved. Insert it from Add block, in the Saved blocks tab.
 
 ## Insert a saved block
 
-1. Select a column and, in its panel, **Add block**.
+1. Select **Add block** where you want it.
 2. Open the **Saved blocks** tab. Each one shows its name, its type (**Section** for a section) and when it was saved.
 3. Choose one and select **Insert block**. A saved block goes at the end of that column. A saved section goes right after the section of that column, as a new section.
 
 The tab only lists saved blocks whose type the current zone takes, and saved sections whose blocks it takes, every one of them. A saved course header, for example, only shows in the course zone.
 
-![The Saved blocks tab of Add a block, with two saved blocks](/images/saved-blocks.png)
+![The Saved blocks tab of Add a block, with two saved blocks](/images/saved-blocks.webp)
 
 ## Good to know
 

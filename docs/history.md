@@ -5,9 +5,9 @@ description: The last 20 published versions of each mooBuilder zone, design of a
 
 # Version history
 
-Every time you publish a zone, the design of a category, a static page, a menu, the navigation bar or the global styles, mooBuilder keeps the version you published, with who published it and when. You can look at an earlier version and bring it back.
+Every time you publish a zone, the design of a category, a static page, a menu, the navigation bar, the global styles or a [Moodle page](/moodle-pages), mooBuilder keeps the version you published, with who published it and when. You can look at an earlier version and bring it back.
 
-![The Version history dialogue of the front page with the live version and an earlier one](/images/history.png)
+![The Version history dialogue of the front page with the live version and an earlier one](/images/history.webp){width=600}
 
 ## Open the history
 

@@ -13,13 +13,13 @@ A category header shows the category whose page is open: a breadcrumb, the label
 
 A band in the brand colour, or in the background colour of the block, with the image at its side and the figures large.
 
-![A category header Banner for the Business category, with its description, 4 courses, 1 subcategory and its image](/images/block-categoryheader-banner.png)
+![A category header Banner for the Design category, with its description, 1 course, 2 subcategories and its image](/images/block-categoryheader-banner.webp)
 
 ### Split
 
 The texts on the page, the figures in pills, beside a large image.
 
-![A category header Split for the Science category, with 5 courses and 2 subcategories in pills beside its image](/images/block-categoryheader-split.png)
+![A category header Split for the Data category, with its counts in pills beside its image](/images/block-categoryheader-split.webp)
 
 ## Settings
 

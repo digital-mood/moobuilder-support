@@ -13,13 +13,13 @@ A to do block lists the activities with completion the person looking has not fi
 
 The activities, the overdue ones first, then those with a date, those without one and those done in the last week, each with where it stands. A box marks an activity of manual completion as done in Moodle.
 
-![A to do block in the variant Checklist](/images/block-todo-checklist.png)
+![A to do block in the variant Checklist](/images/block-todo-checklist.webp)
 
 ### Summary
 
 How many activities are overdue, due this week, without a date and done this month.
 
-![A to do block in the variant Summary](/images/block-todo-summary.png)
+![A to do block in the variant Summary](/images/block-todo-summary.webp)
 
 ## Settings
 

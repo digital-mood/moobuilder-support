@@ -49,50 +49,33 @@ The screenshots of the pages are in place, in `docs/public/images/`, each shown 
 alternative text:
 
 ```
-![The editor with its five areas labelled](/images/editor-layout.png)
+![The editor with its five areas labelled](/images/editor-layout.webp)
 ```
 
-They were taken on 2026-12-18 on a clean Moodle 5.3.2 site with mooBuilder 0.3.0 (build
-2026121806, commit `40b908b` of the plugin repository, installed from its zip), with Playwright
-and headless Chromium at a viewport of 1440 by 900 pixels and a device scale factor of 1, in the
-light colour mode; the two Design packs dialogues were taken 1100 pixels high, so that their whole list shows. `dark-mode.png` puts a light and a dark capture of the front page side by side,
-at 1280 by 900 each, scaled to 75 %. Most are cropped to the element they show (a block, a
-dialogue or the settings panel). The content is example content: the images are abstract
-illustrations and initials made for the purpose, and the names are invented. The address of the
-site is shown as `https://moodle.example.org` where the editor prints it.
+All of them were taken on 2026-12-28 for release 1.0.0, on a clean Moodle 5.3.2+ site (build
+20261215, PostgreSQL 18) with mooBuilder 1.0.0 (build 2026122706, tag `v1.0.0`), with Playwright
+and headless Chromium at a viewport of 1440 by 900 pixels and a device scale factor of 2, in the
+light colour mode. They are WebP files of 1600 pixels wide at most. An image narrower than the
+page says its width after it, `{width=340}`.
 
-Seven of them were taken again on 2026-12-19 for release 0.10.0, the same way, on a clean
-Moodle 5.3.2+ site (build 20261215) with mooBuilder 0.11.0 (build 2026121906, tag `v0.11.0`,
-installed from its zip), with a Spanish language pack of its `langconfig.php` alone so that the
-editor offers translations: `editor-layout`, `editor-overview`, `design-tab`, `visibility-tab`,
-and the new `editor-structure`, `translations` and `history`.
+- **The site** uses the design pack Online academy with its own colours, a navigation bar with a
+  top row and a menu, and invented courses, people, marks and events. The images are the ones of
+  the design packs.
+- **The blocks** (`block-<type>-<variant>`) were rendered one by one with the templates and the
+  styles of the site, and cropped. The blocks that read data show the data of an invented learner,
+  or of the teacher of the course for the course analytics and the participants.
+- **Two stand-ins**: the capture environment could not reach openstreetmap.org, so the map of the
+  two map screenshots is a drawing, and `block-video` shows the drawing of a player that
+  mooBuilder uses as the example of that block.
+- **The languages** offered by the editor and the language selector come from language packs with
+  their `langconfig.php` alone.
+- The address of the site is shown as `https://moodle.example.org` where the editor prints it.
 
-The 81 screenshots of release 0.11.0 were taken on 2026-12-19 on the same site, the same way:
-the two variants of each new block type and of the frequently asked questions block
-(`block-<type>-<variant>.png`), `block-variant-field`, `icon-picker`, and `add-block` again with
-the new block types. Each block was published on a static page of its own and captured there, as a
-visitor without a session, cropped to the block. The blocks that show the data of the person
-looking (Moodle data and personal area: badges, calendar, upcoming deadlines, my courses,
-progress, recently accessed, course analytics, recent forum posts, grades, participants, quiz
-attempts and to do) show the example values of the preview of the editor: they were rendered for
-that preview and captured on the dashboard of the site. The capture environment could not reach
-openstreetmap.org, so the map area of the two map screenshots is a plain stand-in labelled
-"Map of OpenStreetMap"; on a real site the map of OpenStreetMap shows there.
+The videos are in `docs/public/videos/`: MP4 (H.264) of 1600 by 1000 pixels, without sound, each with
+its poster `<name>-poster.webp`, recorded on the same site with release 1.0.0. They have no sound, so
+the line under each one says what it shows. They load only when somebody plays them (`preload="none"`).
 
-The 24 screenshots of release 0.12.0 were taken on 2026-12-19 the same way, on a new clean
-Moodle 5.3.2+ site (build 20261215, PostgreSQL 18) with mooBuilder 0.12.0 (build 2026121910,
-tag `v0.12.0`, installed from its zip), with the Company academy design pack, an invented menu
-and invented categories, courses and people: the six new zones (`zone-enrol`, `zone-activity`,
-`zone-report`, `zone-category`, `zone-category-own`, `zone-quiz-page`, `zone-signup` and
-`zone-login-footer`, which replaces `zone-login`), the two variants of the new block types
-(`block-catalogue-*`, `block-coursedetails-*`, `block-categoryheader-*`, `block-menu-header` and
-`block-menu-footer`), the editor (`editor-navigation`, `editor-zone-group`,
-`editor-category-select`, `editor-section-library`, `editor-new-page`, `editor-menus-list` and
-`editor-menu`) and `add-block` again with the icons of every block type. The enrol, category and
-catalogue pages were captured as a logged in user who is not enrolled, the activity and quiz pages
-as an enrolled student, and the report as the administrator.
-
-To replace one, take it again on a clean site at the same viewport and keep its file name. A
+To replace a screenshot, take it again on a clean site at the same viewport and keep its file name. A
 new screenshot goes in the same folder, with a name in lower case and hyphens.
 
 ## Known issues

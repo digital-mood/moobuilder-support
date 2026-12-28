@@ -13,13 +13,13 @@ A links block holds up to twelve links. Made to be combined in the columns of a 
 
 The links one under another, under a small title. Made for a column of the footer.
 
-![A links block in the variant Column with title](/images/block-links-column.png)
+![A links block in the variant Column with title](/images/block-links-column.webp)
 
 ### Inline
 
 The links on one line, separated by dots, wrapping when the line is full. Made for the header or the last line of the footer.
 
-![A links block in the variant Inline](/images/block-links-inline.png)
+![A links block in the variant Inline](/images/block-links-inline.webp)
 
 ## Settings
 
