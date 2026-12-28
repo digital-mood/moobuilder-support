@@ -47,5 +47,5 @@ The **Dashboard** and **Course page** zones. **Add block** does not offer it in 
 - Each figure needs the capability of the report of Moodle with the same data in the course: `report/log:view` for the activity, `moodle/grade:viewall` for the average total, and `report/completion:view` or `report/progress:view` for the completion. A teacher without any of them sees nothing.
 - The learners are the people whose completion is tracked. In a course of separate groups, only those of the teacher's groups are counted.
 - In the dashboard it adds up the last ten courses the teacher accessed with one of those capabilities.
-- Where the design in Figma shows the time each learner spent, the block shows the activities completed: Moodle has no reliable measure of that time.
+- The block shows the activities each learner completed, not the time they spent: Moodle has no reliable measure of that time.
 - In the preview of the editor it shows example values, never the data of the admin who is editing.
