@@ -13,13 +13,13 @@ A grades block shows the course totals of the person looking, each with a bar ag
 
 A table with a row for each course.
 
-![A grades block in the variant Table](/images/block-grades-table.png)
+![A grades block in the variant Table](/images/block-grades-table.webp)
 
 ### Cards
 
 A card for each course, the best one outlined.
 
-![A grades block in the variant Cards](/images/block-grades-cards.png)
+![A grades block in the variant Cards](/images/block-grades-cards.webp)
 
 ## Settings
 

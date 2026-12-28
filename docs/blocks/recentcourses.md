@@ -13,13 +13,13 @@ A recently accessed block shows what the person looking opened last, to pick up 
 
 The courses they accessed last, each with the last activity they opened in it.
 
-![A recently accessed block in the variant Cards](/images/block-recentcourses-cards.png)
+![A recently accessed block in the variant Cards](/images/block-recentcourses-cards.webp)
 
 ### Compact list
 
 The last activities they opened, made to fit a narrow column.
 
-![A recently accessed block in the variant Compact list](/images/block-recentcourses-compact.png)
+![A recently accessed block in the variant Compact list](/images/block-recentcourses-compact.webp)
 
 ## Settings
 

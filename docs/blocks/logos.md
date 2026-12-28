@@ -13,13 +13,13 @@ A logos and partners block shows up to twelve logos, such as those of the organi
 
 The logos in a line, in grey until the pointer is over a linked one.
 
-![A logos and partners block in the variant Row](/images/block-logos-row.png)
+![A logos and partners block in the variant Row](/images/block-logos-row.webp)
 
 ### Grid with links
 
 Each logo in a box, with an optional line below it.
 
-![A logos and partners block in the variant Grid with links](/images/block-logos-grid.png)
+![A logos and partners block in the variant Grid with links](/images/block-logos-grid.webp)
 
 ## Settings
 

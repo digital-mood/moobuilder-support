@@ -7,7 +7,7 @@ description: The button block of mooBuilder, a single call to action in the bran
 
 A button block is a single call to action: **Browse courses**, **Contact us**, **Enrol now**.
 
-![Three button blocks with the looks Brand colour, Secondary colour and Outline](/images/block-button.png)
+![Three button blocks with the looks Brand colour, Secondary colour and Outline](/images/block-button.webp)
 
 ## Settings
 

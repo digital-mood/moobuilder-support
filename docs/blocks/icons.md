@@ -7,7 +7,7 @@ description: The icon set of mooBuilder, how to choose an icon in a block, its t
 
 Some settings take an icon: the lines of a contact details block, the items of an icon list, the categories of a course categories block, the second link of a team member, the networks of social links. They all choose from the same set of 189 icons.
 
-![The icon picker of an icon list line, open under the field, with Search icons, No icon and the first group](/images/icon-picker.png)
+![The icon picker of an icon list line, open under the field, with Search icons, No icon and the first group](/images/icon-picker.webp){width=340}
 
 ## Choose an icon
 

@@ -13,13 +13,13 @@ A participants block shows who takes part in a course. It is a block of the pers
 
 How many people the course has, the pictures of the last ones who came in, its teachers and a count per role.
 
-![A participants block in the variant Summary](/images/block-participants-summary.png)
+![A participants block in the variant Summary](/images/block-participants-summary.webp)
 
 ### List
 
 The last people who came in, with their role and last access.
 
-![A participants block in the variant List](/images/block-participants-list.png)
+![A participants block in the variant List](/images/block-participants-list.webp)
 
 ## Settings
 

@@ -13,13 +13,13 @@ A tabs block holds up to six tabs. Each one opens a panel with a title, a text, 
 
 The tabs in a line above the panel.
 
-![A tabs block in the variant Horizontal](/images/block-tabs-horizontal.png)
+![A tabs block in the variant Horizontal](/images/block-tabs-horizontal.webp)
 
 ### Vertical
 
 The tabs in a column beside the panel.
 
-![A tabs block in the variant Vertical](/images/block-tabs-vertical.png)
+![A tabs block in the variant Vertical](/images/block-tabs-vertical.webp)
 
 ## Settings
 
@@ -39,6 +39,7 @@ The tabs in a column beside the panel.
 | &nbsp;&nbsp;**Button link** | Where the button goes. The button shows only with a text and an address. |
 | &nbsp;&nbsp;**Image** | An image beside the content of the panel. |
 | &nbsp;&nbsp;**Alternative text** | What the image shows, for screen readers. |
+| &nbsp;&nbsp;**Decorative image** | On, the image adds nothing to the text around it: screen readers skip it and its alternative text is not used. |
 
 The texts of the heading, and the name, title, text and button of each tab, can be edited right in the preview.
 

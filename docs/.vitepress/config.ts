@@ -22,11 +22,13 @@ function pageUrl(relativePath: string): string {
 const gettingStarted = [
   { text: 'Overview', link: '/overview' },
   { text: 'Requirements and installation', link: '/installation' },
-  { text: 'First steps', link: '/getting-started' }
+  { text: 'First steps', link: '/getting-started' },
+  { text: 'Design packs', link: '/design-packs' }
 ]
 
 const usingTheEditor = [
   { text: 'The editor', link: '/editor' },
+  { text: 'Drafts and publishing', link: '/publishing' },
   { text: 'Sections, rows and columns', link: '/layout' },
   { text: 'Design options', link: '/design-options' },
   { text: 'Visibility', link: '/visibility' },
@@ -42,7 +44,7 @@ const blockFamilies = [
   { text: 'Header and footer', collapsed: true, items: [b('Links', 'links'), b('Contact details', 'contact'), b('Legal links', 'legal'), b('Copyright', 'copyright'), b('Logo', 'logo'), b('Language selector', 'langselector'), b('Menu', 'menu')] },
   { text: 'Marketing', collapsed: true, items: [b('Pricing table', 'pricing'), b('Steps', 'steps'), b('Logos and partners', 'logos'), b('Team', 'team'), b('Gallery', 'gallery'), b('Slider', 'slider'), b('Tabs', 'tabs'), b('Countdown', 'countdown'), b('Notice banner', 'notice')] },
   { text: 'Content', collapsed: true, items: [b('News', 'news'), b('Events', 'events'), b('Blog', 'blog'), b('Map', 'map'), b('Social links', 'social'), b('Table', 'table'), b('Quote', 'quote'), b('Icon list', 'iconlist')] },
-  { text: 'Moodle data', collapsed: true, items: [b('Courses', 'courses'), b('Course header', 'courseheader'), b('Course details', 'coursedetails'), b('Category header', 'categoryheader'), b('Course categories', 'coursecategories'), b('My courses', 'mycourses'), b('Progress', 'progress'), b('Upcoming deadlines', 'deadlines'), b('Recently accessed', 'recentcourses'), b('Badges', 'badges'), b('Calendar', 'calendar'), b('Course catalogue', 'catalogue'), b('Course search', 'coursesearch')] },
+  { text: 'Moodle data', collapsed: true, items: [b('Courses', 'courses'), b('Course header', 'courseheader'), b('Course details', 'coursedetails'), b('Course progress', 'courseprogress'), b('Course cards', 'coursecards'), b('Category header', 'categoryheader'), b('Course categories', 'coursecategories'), b('My courses', 'mycourses'), b('Progress', 'progress'), b('Upcoming deadlines', 'deadlines'), b('Recently accessed', 'recentcourses'), b('Badges', 'badges'), b('Calendar', 'calendar'), b('Course catalogue', 'catalogue'), b('Course search', 'coursesearch')] },
   { text: 'Personal area', collapsed: true, items: [b('Course analytics', 'courseanalytics'), b('Quiz attempts', 'quizattempts'), b('Participants', 'participants'), b('Recent forum posts', 'forumposts'), b('To do', 'todo'), b('Grades', 'grades')] },
   { text: 'Forms', collapsed: true, items: [b('Contact form', 'contactform')] }
 ]
@@ -63,7 +65,8 @@ const design = [
   { text: 'Global styles and dark mode', link: '/global-styles' },
   { text: 'Navigation bar', link: '/navbar' },
   { text: 'Menus', link: '/menus' },
-  { text: 'Import, export and design packs', link: '/import-export' }
+  { text: 'Moodle pages', link: '/moodle-pages' },
+  { text: 'Import and export', link: '/import-export' }
 ]
 
 const administration = [
@@ -120,7 +123,7 @@ export default defineConfig({
     nav: [
       {
         text: 'Guide',
-        activeMatch: '^/(overview|installation|getting-started|updating|uninstalling|privacy)',
+        activeMatch: '^/(overview|installation|getting-started|design-packs|updating|uninstalling|privacy)',
         items: [
           { text: 'Getting started', items: gettingStarted },
           { text: 'Administration', items: administration }
@@ -128,7 +131,7 @@ export default defineConfig({
       },
       {
         text: 'Editor',
-        activeMatch: '^/(editor|layout|design-options|visibility|translations|saved-blocks|history|global-styles|menus|import-export)',
+        activeMatch: '^/(editor|publishing|layout|design-options|visibility|translations|saved-blocks|history|global-styles|navbar|menus|moodle-pages|import-export)',
         items: [
           { text: 'Using the editor', items: usingTheEditor },
           { text: 'Design', items: design }

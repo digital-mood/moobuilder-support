@@ -13,13 +13,13 @@ A map block shows a place on a map of OpenStreetMap, from its latitude, longitud
 
 The map as wide as the block, with a card over it that holds the name, the address, the hours and a **Get directions** button to the directions to the place on OpenStreetMap.
 
-![A map block in the variant Full width with address card](/images/block-map-fullwidth.png)
+![A map block in the variant Full width with address card](/images/block-map-fullwidth.webp)
 
 ### Split with details
 
 The heading, the address, the hours and the phone beside the map.
 
-![A map block in the variant Split with details](/images/block-map-split.png)
+![A map block in the variant Split with details](/images/block-map-split.webp)
 
 In these two screenshots the map area is a plain stand-in. On your site, the map of OpenStreetMap shows there.
 

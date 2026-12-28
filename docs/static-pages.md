@@ -24,15 +24,15 @@ The **Status** is **Draft** (never published), **Published**, or **Unpublished c
 
 **Create page** creates the page with the design of the template as its draft, and opens it. Visitors see nothing of it until you publish it.
 
-![The New page dialogue with the Landing page template chosen and the title Spring open day](/images/editor-new-page.png)
+![The New page dialogue with the Landing page template chosen and the title Spring open day](/images/editor-new-page.webp)
 
 The **Courses** template is built around the [course catalogue](/blocks/catalogue): a heading, the catalogue with its search and filters, and a call to action.
 
-![The Pages view with three pages in different states and the New page button](/images/pages-list.png)
+![The Pages view with several pages in different states and the New page button](/images/pages-list.webp)
 
 ## Editing a page
 
-Opening a page edits its design like a zone, with the same automatic draft, **Publish** and **Discard draft**. Until the page is published for the first time, the status in the top bar says **Not published**. It takes every block type except the personal area blocks and the blocks tied to one zone (course header, course details, category header and menu). A page without blocks also offers the **About page** and **Course catalogue** starter templates.
+Opening a page edits its design like a zone, with the same automatic draft, **Publish** and **Discard draft**. Until the page is published for the first time, the status in the top bar says **Not published**. It takes every block type except the personal area blocks and the blocks tied to one zone (course header, course details, course progress, course cards, category header and menu). A page without blocks also offers the **About page** and **Course catalogue** starter templates.
 
 While no block is selected, the panel shows the **Page settings**. They apply at once: only the design waits for **Publish**.
 
@@ -44,7 +44,7 @@ While no block is selected, the panel shows the **Page settings**. They apply at
 | **Show in search engines** | Turn it off for pages that are not for the public: the page then asks search engines not to index it. |
 | **Description** | One sentence for search results. |
 
-![The editor of a static page with no block selected and the Page settings in the panel](/images/page-settings.png)
+![The editor of a static page with no block selected and the Page settings in the panel](/images/page-settings.webp)
 
 ## Who sees a page
 
@@ -73,7 +73,7 @@ A page shows its published design in Moodle's standard layout, with the header a
 - A page that was never published also shows page not found to everyone except the admins who build the pages, who see its draft there, to check it. Visitors are not asked to log in first, even when the page is for logged in users or restricted, or the site forces login.
 - While mooBuilder is not the active theme of the site, every static page shows page not found: only mooBuilder prints them. The **Pages** view of the editor then shows the notice **Pages are only shown while mooBuilder is the active theme. With the current theme of the site, their addresses answer page not found.**
 - Once a page is published, everybody sees the published design, admins included. Changes wait in the draft until you publish again.
-- The admins who build the pages also see a bar above the page with its state and an **Edit page** link.
+- The admins who build the pages also see a bar above the page with its state. The round pencil at the bottom right, [Edit this page](/editor#edit-this-page), opens the page in the editor.
 
 ## Pages and import or export
 

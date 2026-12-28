@@ -16,7 +16,7 @@ A design is laid out in four levels, each one inside the one before:
 
 Sections, rows and columns have [design options](/design-options) and [visibility](/visibility) of their own, like blocks. A section with a background colour or image, for example, puts every row inside it on that background.
 
-![The editor with the row of the second section selected: the Structure tree with the row, its two columns and their blocks, and the Layout tab of the row in the panel](/images/editor-structure.png)
+![The editor with the row of the second section selected: the Structure tree with the row and its two columns, and its layout in the panel](/images/editor-structure.webp)
 
 ## The Structure tree
 
@@ -29,15 +29,16 @@ Sections, rows and blocks have these actions (columns stay where their row puts 
 - **Drag to reorder**: drag the handle to move it. A block can be dragged to another column, also of another row or section, and into an empty column.
 - **Move up** and **Move down** do the same from the keyboard. At the edge of its column, a block moves into the next or previous column; at the edge of its section, a row moves into the next or previous section. That is the keyboard way to move them to another column or section.
 - **Duplicate**: the copy appears right below the original, selected. It shares only its images with the original.
+- **Rename** (sections and rows): a name of your own, with a double click, F2 or the pencil. It shows only in the editor.
 - **Remove**: removes it, with everything inside. **Undo** brings it back.
 
 The tree also tells you when a part has rules of its own: **Scheduled** when it has dates, **Limited** when it has other [visibility](/visibility) rules.
 
 ## Add a section, a row or a block
 
-- **Add section**, at the end of the tree, adds a section with one row of one column.
+- **Add section**, at the end of the tree, opens the [template library](/editor#template-library): a blank section, a template or a saved section.
 - **Add row**, inside each section, opens **Add a row**: choose how many columns it starts with. You can change it later.
-- **Add block** is in the panel of a column. It offers the [block types](/blocks/) the zone takes and your [saved blocks](/saved-blocks).
+- **Add block** is at the end of each column of the tree, in the panel of a column, and in the **+** between the blocks of the preview. It offers the [block types](/blocks/) the zone takes and your [saved blocks](/saved-blocks).
 
 A new zone, or a zone you empty, says **This zone has nothing yet. Add a section, then add blocks to its columns.** It also offers the [starter templates](/getting-started#_2-choose-a-starting-point).
 
@@ -62,14 +63,14 @@ A row can change its layout at any time, in the **Layout** tab of its panel. Wit
 
 ### Section
 
-- **Design**: background colour, background image and its layer, space above and below, and width. A section has no alignment.
+- **Design**: background colour, background image and its layer, space above and below, whether it goes [over the section above](/design-options#over-the-section-above), and width. A section has no alignment.
 - **Visibility**: who sees the section, when and where.
 - **Save section** keeps the whole section, with its rows, columns and blocks, to insert a copy in any zone. See [Saved blocks](/saved-blocks).
 - **Duplicate** adds a copy right below it.
 
 ### Row
 
-- **Layout**: **Columns** (the layout), **Gap** between the columns (**Small**, **Medium**, the default, or **Large**), **Vertical alignment** of the columns (**Top**, the default, **Middle** or **Bottom**), and what the columns do **On tablet** and **On phone** (see below).
+- **Layout**: **Columns** (the layout), **Gap** between the columns (**Small**, **Medium**, the default, or **Large**), **Vertical alignment** of the columns (**Top**, the default, **Middle** or **Bottom**), **A column with nothing to show** (**Keeps its place**, the default, or **Gives its room** to the other columns), and what the columns do **On tablet** and **On phone** (see below).
 - **Design**: the options of a section. A row has no width of its own: it takes the width of its section.
 - **Visibility**.
 
@@ -98,7 +99,7 @@ Check each row with the **Desktop width**, **Tablet width** and **Phone width** 
 
 A section, a row of one column, or a column with no design options of its own takes no box on the page: the blocks inside it lay out as if it were not there. Empty sections and columns show in the editor as dashed boxes you can click; the site never shows them.
 
-On the site, a part the visitor may not see is left out. In a row of several columns, a column with nothing to show keeps its place, empty, so the other columns keep their width. A row or a section with nothing left to show is left out.
+On the site, a part the visitor may not see is left out. In a row of several columns, a column with nothing to show keeps its place, empty, so the other columns keep their width, unless the row says **Gives its room**. A row or a section with nothing left to show is left out.
 
 ## Designs made before 0.10.0
 

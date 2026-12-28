@@ -13,13 +13,13 @@ A progress block shows the progress of the person looking in the courses they ar
 
 A ring with the average progress, and how many courses are completed, in progress and not started.
 
-![A progress block in the variant Summary](/images/block-progress-summary.png)
+![A progress block in the variant Summary](/images/block-progress-summary.webp)
 
 ### Bars by course
 
 A bar for each course, with the activities completed.
 
-![A progress block in the variant Bars by course](/images/block-progress-bars.png)
+![A progress block in the variant Bars by course](/images/block-progress-bars.webp)
 
 ## Settings
 

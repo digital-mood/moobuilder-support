@@ -13,13 +13,13 @@ A social links block shows up to twelve links to your profiles on social network
 
 A row of round icons in the brand colour.
 
-![A social links block in the variant Icon row](/images/block-social-iconrow.png)
+![A social links block in the variant Icon row](/images/block-social-iconrow.webp)
 
 ### Cards
 
 A card for each network on a grid, with the account and a short detail.
 
-![A social links block in the variant Cards](/images/block-social-cards.png)
+![A social links block in the variant Cards](/images/block-social-cards.webp)
 
 ## Settings
 

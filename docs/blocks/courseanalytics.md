@@ -13,13 +13,13 @@ A course analytics block shows teachers how a course is going: its active learne
 
 Four figures: the active learners and the activities completed in the last 30 days, the average course total and the course completion.
 
-![A course analytics block in the variant Key figures](/images/block-courseanalytics-figures.png)
+![A course analytics block in the variant Key figures](/images/block-courseanalytics-figures.webp)
 
 ### Activity chart
 
 The learners active and the activities completed in each of the last 12 weeks, drawn as bars. Screen readers read it as a table.
 
-![A course analytics block in the variant Activity chart](/images/block-courseanalytics-chart.png)
+![A course analytics block in the variant Activity chart](/images/block-courseanalytics-chart.webp)
 
 ## Settings
 

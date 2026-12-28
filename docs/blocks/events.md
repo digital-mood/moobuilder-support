@@ -1,6 +1,6 @@
 ---
 title: Events block
-description: The events block of mooBuilder, up to twelve events written in the block, as cards with the date or as an agenda.
+description: The events block of mooBuilder, up to twelve events written in the block, as cards with the date, as an agenda or in date boxes.
 ---
 
 # Events
@@ -13,19 +13,25 @@ An events block shows up to twelve events, each with a title, a start and an opt
 
 A grid of cards, each with the day in a square.
 
-![A events block in the variant Cards with date](/images/block-events-cards.png)
+![An events block in the variant Cards with date](/images/block-events-cards.webp)
 
 ### Agenda
 
 One event per line, like an agenda.
 
-![A events block in the variant Agenda](/images/block-events-agenda.png)
+![An events block in the variant Agenda](/images/block-events-agenda.webp)
+
+### Date boxes
+
+Each event in a box with its day in a mark of the brand colour.
+
+![An events block in the variant Date boxes](/images/block-events-dates.webp)
 
 ## Settings
 
 | Setting | What it does |
 |---|---|
-| **Variant** | **Cards with date** or **Agenda**. See [Variants](#variants). |
+| **Variant** | **Cards with date**, **Agenda** or **Date boxes**. See [Variants](#variants). |
 | **Label above the title** | A short label above the title. |
 | **Title** | The heading of the block. Left empty, it is not shown. |
 | **Introduction** | A short text under the title. |

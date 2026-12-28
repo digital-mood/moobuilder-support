@@ -13,13 +13,13 @@ A legal links block holds up to six links such as the privacy policy or the term
 
 The links underlined on one line.
 
-![A legal links block in the variant Inline](/images/block-legal-inline.png)
+![A legal links block in the variant Inline](/images/block-legal-inline.webp)
 
 ### With notice
 
 The links below a short legal text.
 
-![A legal links block in the variant With notice](/images/block-legal-withnotice.png)
+![A legal links block in the variant With notice](/images/block-legal-withnotice.webp)
 
 ## Settings
 

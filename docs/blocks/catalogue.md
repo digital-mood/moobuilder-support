@@ -15,13 +15,13 @@ The variant is the view the catalogue starts with. Visitors can switch to the ot
 
 The courses as cards, each with its image, its category, its name, its summary and the values of the custom fields used as filters, as badges.
 
-![A course catalogue in the variant Grid with the filters at the left and the courses as cards](/images/block-catalogue-grid.png)
+![A course catalogue in the variant Grid with the filters at the left and the courses as cards](/images/block-catalogue-grid.webp)
 
 ### List
 
 One course per row, with its image, its name and summary, and a **View course** link. Where the block is narrow, the image goes above the text.
 
-![A course catalogue in the variant List](/images/block-catalogue-list.png)
+![A course catalogue in the variant List](/images/block-catalogue-list.webp)
 
 ## Settings
 

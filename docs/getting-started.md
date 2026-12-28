@@ -1,6 +1,6 @@
 ---
 title: First steps
-description: Open the mooBuilder editor, start a zone from a starter template or the whole site from a design pack, and publish it.
+description: Open the mooBuilder editor, start from a design pack or a starter template, and publish it.
 ---
 
 # First steps
@@ -18,52 +18,51 @@ The editor takes the whole screen. **Back to Moodle**, at the right end of its t
 
 ## 2. Choose a starting point
 
-While no zone of the site has a design, the editor offers **Start the whole site from a design pack**. A pack gives every zone a design and sets the global styles in one go, with matching colours and fonts. There are three:
+**The whole site at once.** While no zone of the site has a design, the editor offers the [design packs](/design-packs): eight complete looks, for a school, a university, a company and so on, each with its images, colours and fonts. Choose one, look at its pages in the large preview, and select **Use this pack**, then **Save as drafts**. Visitors see nothing until you publish. The packs are also available at any time from **Design packs** in the navigation.
 
-| Pack | What it brings |
-|---|---|
-| **University** | Navy and gold, serif headings and an academy home page |
-| **Company academy** | Teal, square corners and a course catalogue home page |
-| **Community school** | Warm orange, rounded corners and a training portal home page |
+![The Design packs page with the eight packs at the left and the large preview of Online academy](/images/design-packs.webp)
 
-The packs leave out the stats block, so they show no placeholder figures: **Community school** uses the **Training portal** home page without its figures.
-
-Choosing a pack lists what it replaces. **Use as drafts** saves everything as drafts: visitors see nothing until you publish each zone and the global styles. Packs hold no images; add your own afterwards. Packs are also available at any time from the [import and export](/import-export) dialogue, under **Design packs**.
-
-![The Design packs dialogue with the three packs, Company academy chosen and the zones it saves as drafts](/images/design-packs.png)
-
-If you prefer to build one zone at a time, open it in the navigation at the left. A zone with no blocks offers **Start from a template**: pick a template and select **Use template**, or choose **Blank** to start from scratch. A template is an ordinary change: it is saved as a draft and **Undo** takes the zone back to empty. Every zone has at least one template:
+**One zone at a time.** Open the zone in the navigation at the left. A zone with no blocks lists its starter templates beside the preview, each with a miniature drawn with your global styles. Choosing one shows it at full size, and nothing is saved until you select **Use template: ...** above the preview. **Blank** starts from scratch. A template is an ordinary change: it is saved as a draft and **Undo** takes the zone back to empty.
 
 | Zone | Templates |
 |---|---|
-| Front page | **Academy** (hero, cards, courses and questions), **Catalogue** (courses first, then questions), **Training portal** (hero, three steps, figures, courses and quotes) |
-| Login page | **Greeting** (a greeting and where to get help) |
+| Front page | **Academy**, **Catalogue**, **Training portal** and **Showcase** |
+| Login page | **Greeting**, **Benefits**, **Testimonial** and **Help** |
+| Sign up page | **Greeting**, **Benefits**, **Testimonial** and **Help** |
 | Dashboard | **Overview** |
-| Header | **Banner**, **Logo, links and language** (the logo of the site, a line of links and the language selector) |
-| Footer | **Links**, **Columns and closing line** (logo, links and contact details in four columns, then the copyright, the legal links and the languages) |
-| Course | **Introduction** |
+| Header | **Banner** and **Logo, links and language** |
+| Footer | **Links** and **Columns and closing line** |
+| Course page | **Introduction** |
+| Enrol page | **Course details** and **Course presentation** |
+| Activity pages | **Notice** |
+| Reports | **Note** |
+| Categories | **Banner** |
+| Quiz page | **Exam rules** |
 | Error page | **Way back** |
 | Maintenance page | **Back soon** |
-| Static pages | **About page** |
+| Static pages | **About page** and **Course catalogue** |
 
-![An empty front page zone showing Start from a template with Blank and the three front page templates](/images/starter-templates.png)
+![An empty front page zone with the starter templates listed beside the preview of the chosen one](/images/starter-templates.webp)
 
 ## 3. Edit the blocks
 
-The **Structure** tree at the left shows the design as sections, rows, columns and blocks. Add a section with **Add section**, a row of up to four columns with **Add row**, and blocks with **Add block** in the panel of a column. See [Sections, rows and columns](/layout).
+The **Structure** tree at the left shows the design as sections, rows, columns and blocks. Add a section with **Add section**, a row of up to four columns with **Add row**, and blocks with **Add block** at the end of each column, or with the **+** between the blocks of the preview. See [Sections, rows and columns](/layout).
 
 Select a block in the tree or click it in the preview. Its settings open in the panel at the right, in three tabs: **Content**, **Design** and **Visibility**. Short texts such as titles and button labels can also be edited right in the preview. See [The editor](/editor) for every control.
 
-Replace the sample texts of the templates with your own. Texts that look like figures in the templates (for example `000` in the stats of **Training portal**) are placeholders, not data.
+Replace the sample texts of the templates and packs with your own, above all names, figures, prices and dates.
 
 ## 4. Publish
 
-Every change is saved as a draft a moment after you make it. Visitors keep seeing what is published until you select **Publish**. Each zone, each static page and the global styles are published on their own.
+Every change is saved as a draft a moment after you make it. Visitors keep seeing what is published until you select **Publish**. If something may not be ready, such as a sample text or a button without a link, **Before you publish** lists it first.
 
-After a design pack, publish the global styles first, then each zone you want live.
+After a design pack, the editor opens **Unpublished** with everything of the pack selected: publish it all together from there. See [Drafts and publishing](/publishing).
+
+On the site, the round pencil at the bottom right, **Edit this page**, brings you back to the design of the page you are looking at.
 
 ## Next
 
 - Learn the [blocks](/blocks/) and their [design options](/design-options).
 - See [where each zone prints](/zones).
 - Set your brand colour and fonts in the [global styles](/global-styles).
+- Give the quizzes and the calendar the look of your site in [Moodle pages](/moodle-pages).

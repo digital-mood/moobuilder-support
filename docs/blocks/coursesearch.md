@@ -13,13 +13,13 @@ A course search block is a search box for the courses of the site. Each visitor 
 
 A large search box that sends the search to the course search of Moodle (`course/search.php`), with up to eight popular searches as links below it.
 
-![A course search block in the variant Hero](/images/block-coursesearch-hero.png)
+![A course search block in the variant Hero](/images/block-coursesearch-hero.webp)
 
 ### With filters and results
 
 A search box with a category, up to three filters and an order, and the courses found below it, on the page the block is on.
 
-![A course search block in the variant With filters and results](/images/block-coursesearch-filters.png)
+![A course search block in the variant With filters and results](/images/block-coursesearch-filters.webp)
 
 ## Settings
 

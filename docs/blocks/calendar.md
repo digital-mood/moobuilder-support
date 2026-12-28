@@ -13,13 +13,13 @@ A calendar block shows the events of the calendar of Moodle that the person look
 
 A table of the month, with up to three events a day and, when a day has more, a link with their number (**2 more**) to the others in the calendar.
 
-![A calendar block in the variant Month](/images/block-calendar-month.png)
+![A calendar block in the variant Month](/images/block-calendar-month.webp)
 
 ### Week
 
 A column for each day of the week.
 
-![A calendar block in the variant Week](/images/block-calendar-week.png)
+![A calendar block in the variant Week](/images/block-calendar-week.webp)
 
 ## Settings
 

@@ -13,13 +13,13 @@ A my courses block shows the courses the person looking is enrolled in, each wit
 
 A grid of cards, each with the image, the progress and the next activity, or **Completed**.
 
-![A my courses block in the variant Cards with progress](/images/block-mycourses-cards.png)
+![A my courses block in the variant Cards with progress](/images/block-mycourses-cards.webp)
 
 ### List
 
 One course per line with a **Continue** button, or **Review** once it is complete.
 
-![A my courses block in the variant List](/images/block-mycourses-list.png)
+![A my courses block in the variant List](/images/block-mycourses-list.webp)
 
 ## Settings
 

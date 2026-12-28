@@ -13,19 +13,27 @@ An icon list block shows up to twelve items, each an [icon](/blocks/icons) with 
 
 The items on a grid.
 
-![A icon list block in the variant Grid](/images/block-iconlist-grid.png)
+![An icon list block in the variant Grid](/images/block-iconlist-grid.webp)
 
 ### Compact two columns
 
 The items in two columns, beside the heading where the block is wide.
 
-![A icon list block in the variant Compact two columns](/images/block-iconlist-compact.png)
+![An icon list block in the variant Compact two columns](/images/block-iconlist-compact.webp)
+
+### Boxes
+
+Each item in a box, in two columns.
+
+![An icon list block in the variant Boxes](/images/block-iconlist-boxes.webp)
 
 ## Settings
 
 | Setting | What it does |
 |---|---|
-| **Variant** | **Grid** or **Compact two columns**. See [Variants](#variants). |
+| **Variant** | **Grid**, **Compact two columns** or **Boxes**. See [Variants](#variants). |
+| **Colour of the icons** | A colour for the icons, while the [custom colours](/global-styles#custom-colours) are unlocked. Only in **Boxes**. |
+| **Lines in a box** | On, all the lines go in one box. Only in **Compact two columns**. |
 | **Label above the title** | A short label above the title. |
 | **Title** | The heading of the block. Left empty, it is not shown. |
 | **Introduction** | A short text under the title. |

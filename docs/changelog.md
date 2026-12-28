@@ -16,6 +16,56 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 1.0.0 (2026-12-27)
+
+The first stable release: eight whole design packs, quizzes and a calendar with the look of your site, mega menus built on their panel, and a check of what is not ready before you publish.
+
+### Added
+
+- **Eight design packs**, with their own images, fonts and colours: Primary school, Vocational training, Healthcare, Public sector and NGO, Online academy, University, Company academy and Community school. A large preview shows eight pages of each one before you use it. See [Design packs](/design-packs).
+- **Moodle pages.** The quizzes and the calendar of Moodle take the look of your site, with a few options each. See [Moodle pages](/moodle-pages).
+- **Unpublished changes.** One list of every draft of the site, to review, publish together or discard. See [Drafts and publishing](/publishing#unpublished-changes).
+- **A check before publishing** points out sample texts, facts to confirm, buttons without a link and images without alternative text. See [The check before publishing](/publishing#the-check-before-publishing).
+- **Two blocks for the course page**, [Course progress](/blocks/courseprogress) and [Course cards](/blocks/coursecards), and the variants **Full image** and **Split** of the [course header](/blocks/courseheader), with a button to continue the course.
+- **New variants**: [hero](/blocks/hero) Split, Band and Card; [cards](/blocks/cards) Mosaic, Open and Colour tiles; [course details](/blocks/coursedetails) Bar; [upcoming deadlines](/blocks/deadlines) Date boxes and Table; [events](/blocks/events) Date boxes; [icon list](/blocks/iconlist) Boxes; [steps](/blocks/steps) Bars; [quote](/blocks/quote) Photo and colour; [badges](/blocks/badges) Compact.
+- **More options in the blocks**: a second button and a greeting by name in the hero, shapes for the [image](/blocks/image), [statuses as badges](/blocks/table#statuses) in a table, and others on the page of each block.
+- **Custom colours.** Backgrounds offer the colours of the theme, and an administrator can unlock a palette of up to eight colours, each with its dark version. See [Custom colours](/global-styles#custom-colours).
+- **Global styles**: suggestions for the secondary colour, the weight and case of the headings, the weight of the subtitles, the secondary buttons of the blocks and the corners **Square, boxes too**.
+- **Colours for the footer**, also for the footer Moodle prints. See [Colours of the footer](/zones#colours-of-the-footer).
+- **Edit this page**, a button on the site that opens the editor on the design of the page you see. See [The editor](/editor#edit-this-page).
+- **In the editor**: names for sections and rows, [keyboard shortcuts](/editor#keyboard-shortcuts), the **+** between blocks, categories and real examples in **Add a block**, miniatures of the templates, and **Show in its page**.
+- **New design options**: gradient layers over an image, sections that go over the one above, the width **Wide**, and rows whose empty columns give their room.
+- Starter templates for the login and sign up pages: Benefits, Testimonial and Help.
+
+### Changed
+
+- **A page with a published design shows only the design**, on the front page, the dashboard and the categories. **Show the content of Moodle too** brings the rest back. See [Zones](/zones#the-content-of-moodle-under-a-design).
+- **A mega menu is built on its panel**, in the preview. See [Menus](/menus#build-a-mega-menu-on-its-panel).
+- **The navigation bar folds into its menu button when its pieces do not fit**, at any width. Its height **Default** is 72 pixels. It also has the width **Wide**, the colour of its text and a colour for the active link. See [Navigation bar](/navbar).
+- **The previews show your unpublished global styles**, and always draw the desktop page at 1280 pixels.
+- **The secondary colour is a teal** worked out from the brand colour, until you choose one.
+- **Rounded corners are rounder.**
+- **A dismissed notice stays dismissed** for a user on any device, and for a visitor for 180 days. See [Notice banner](/blocks/notice#dismissing-a-notice).
+- Bold text uses the real bold of an uploaded font when the other weights of its family are uploaded too.
+- Titles of the same level have the same size in every block.
+
+### Fixed
+
+- A change that could not be saved is kept and sent again, and survives a session that ended.
+- Every text and button of every block keeps its contrast over the colours of the theme, custom colours and images with a layer, in light and dark mode.
+- A question of a quiz wider than the page scrolls inside its own box, and is no longer covered by the course index.
+- Wide content no longer ends up under the open block drawer.
+- The site shows the icon of Boost in the browser tab when it has no favicon of its own.
+- The preview of a category design no longer fails with a category that has a description.
+- No element id is repeated on a page with several zones.
+
+### Upgrade notes
+
+- Read [Updating to 1.0.0](/updating#updating-to-1-0-0) first: it lists what looks different on a site you already have.
+- The quizzes and the calendar stay as they are until you turn their design on in [Moodle pages](/moodle-pages).
+- CSS of your own that uses `#moobuilder-<id>` needs `#moobuilder-<zone>-<id>` instead.
+- Images and fonts uploaded before 0.13.0 are renamed. Links to them from outside mooBuilder stop working.
+
 ## 0.13.0 (2026-12-20)
 
 ### Added
@@ -65,7 +115,7 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 - **Four block types**: the [course catalogue](/blocks/catalogue), a full list of courses with a search, filters by category, tags and custom fields, pages and the grid and list views; [course details](/blocks/coursedetails), for the course and enrol pages, with the duration, the teachers and the price of a course; [category header](/blocks/categoryheader), for the category zone; and the [menu](/blocks/menu).
 - **The template library.** **Add section** offers a blank section, section templates by category with a live preview, and your saved sections. See [Template library](/editor#template-library).
 - **New page from a template.** **New page** starts a static page blank or from one of seven page templates. See [Static pages](/static-pages#the-list-of-pages).
-- **Designs of the categories and menus in exports.** Categories travel by id number or by the path of their names, and menus by name. See [Import, export and design packs](/import-export#categories).
+- **Designs of the categories and menus in exports.** Categories travel by id number or by the path of their names, and menus by name. See [Import and export](/import-export#categories).
 - **A design pack can create static pages.** **Company academy** creates a **Courses** page with the course catalogue.
 - **Starter templates** for the six new zones.
 
@@ -213,7 +263,7 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
   [Global styles](/global-styles). What is left is in [Known limitations](/known-limitations).
 - **Discarding a draft can be undone until your next change.** The notice stays for 20 seconds,
   takes the focus to **Undo** when you discarded from the keyboard, and Ctrl+Z (Cmd+Z on a Mac)
-  still brings the draft back after it is gone. See [Discard and undo](/editor#discard-and-undo).
+  still brings the draft back after it is gone. See [Discard and undo](/publishing#discard-and-undo).
 
 ### Fixed
 
@@ -236,7 +286,7 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
   search engine setting. See [Static pages](/static-pages).
 - **Import and export.** Move the published designs, static pages and global styles, with their
   images and fonts, between sites as one file. An import is always saved as drafts. See
-  [Import, export and design packs](/import-export).
+  [Import and export](/import-export).
 - **Design packs.** Three packs (University, Company academy, Community school) give every zone a
   design and set the global styles at once, as drafts.
 - **Edit texts on the preview.** Click a one line text, such as a title or a button label, and
@@ -265,7 +315,7 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 - **Three block types**: [Testimonials](/blocks/testimonials), [Stats](/blocks/stats) and
   [Divider](/blocks/divider).
 - **Undo a discard**: **Discard draft** acts at once and shows a notice with **Undo**. See
-  [Discard and undo](/editor#discard-and-undo).
+  [Discard and undo](/publishing#discard-and-undo).
 
 ### Changed
 

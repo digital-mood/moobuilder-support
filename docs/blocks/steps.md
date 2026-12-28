@@ -1,6 +1,6 @@
 ---
 title: Steps block
-description: The steps block of mooBuilder, up to eight numbered steps side by side or down a timeline.
+description: The steps block of mooBuilder, up to eight numbered steps side by side, down a timeline or under bars.
 ---
 
 # Steps
@@ -13,19 +13,26 @@ A steps block shows up to eight numbered steps, each with a title and a short te
 
 The steps side by side, joined by a line, each with its number.
 
-![A steps block in the variant Numbered row](/images/block-steps-numbered.png)
+![A steps block in the variant Numbered row](/images/block-steps-numbered.webp)
 
 ### Timeline
 
 The heading and an optional button in a column beside the steps, which go down a line.
 
-![A steps block in the variant Timeline](/images/block-steps-timeline.png)
+![A steps block in the variant Timeline](/images/block-steps-timeline.webp)
+
+### Bars
+
+Each step with a large number under a line.
+
+![A steps block in the variant Bars](/images/block-steps-bars.webp)
 
 ## Settings
 
 | Setting | What it does |
 |---|---|
-| **Variant** | **Numbered row** or **Timeline**. See [Variants](#variants). |
+| **Variant** | **Numbered row**, **Timeline** or **Bars**. See [Variants](#variants). |
+| **Colour of the lines and numbers** | A colour of its own, while the [custom colours](/global-styles#custom-colours) are unlocked. Only in **Bars**. |
 | **Label above the title** | A short label above the title. |
 | **Title** | The heading of the block. Left empty, it is not shown. |
 | **Introduction** | A short text under the title. |
