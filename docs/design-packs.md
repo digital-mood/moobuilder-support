@@ -49,6 +49,12 @@ If a part of your site has a draft you want to keep, publish it or [export](/imp
 
 After saving, the editor opens [Unpublished](/publishing#unpublished-changes) with everything of the pack selected. Review each part, or publish it all together: the global styles go first.
 
+<video controls muted playsinline preload="none" width="1600" height="1000" poster="/videos/packs-poster.webp" aria-label="Video: using a design pack">
+  <source src="/videos/packs.mp4" type="video/mp4">
+</video>
+
+*Video without sound, 27 seconds: choosing Company academy, looking at its pages, saving it as drafts, publishing everything together from Unpublished changes, and the site with its new look.*
+
 ## The colours of a pack
 
 Each pack has three colours of its own besides its brand and secondary colours. With **Use the colours of this pack** on:

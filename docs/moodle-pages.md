@@ -21,6 +21,12 @@ Each page has its own draft, **Publish** and [version history](/history). Turned
 
 Colours, fonts and corners come from the [global styles](/global-styles), so there are none to choose here. The previews use sample questions and events: they never create or read attempts, questions or events of your site.
 
+<video controls muted playsinline preload="none" width="1600" height="1000" poster="/videos/moodlepages-poster.webp" aria-label="Video: the options of the quizzes and the calendar">
+  <source src="/videos/moodlepages.mp4" type="video/mp4">
+</video>
+
+*Video without sound, 22 seconds: changing the answers of the quizzes and the list of the calendar, checking the calendar at phone width, and the published calendar.*
+
 ## Quizzes
 
 The design covers the whole way through a quiz: the start, the questions, the summary and the review.

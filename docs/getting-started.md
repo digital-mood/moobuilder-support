@@ -52,6 +52,12 @@ Select a block in the tree or click it in the preview. Its settings open in the 
 
 Replace the sample texts of the templates and packs with your own, above all names, figures, prices and dates.
 
+<video controls muted playsinline preload="none" width="1600" height="1000" poster="/videos/page-poster.webp" aria-label="Video: editing the front page">
+  <source src="/videos/page.mp4" type="video/mp4">
+</video>
+
+*Video without sound, 33 seconds: writing a new title on the preview, adding a Courses block, checking the page at phone width, publishing it and seeing it on the site.*
+
 ## 4. Publish
 
 Every change is saved as a draft a moment after you make it. Visitors keep seeing what is published until you select **Publish**. If something may not be ready, such as a sample text or a button without a link, **Before you publish** lists it first.

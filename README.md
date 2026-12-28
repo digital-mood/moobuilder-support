@@ -71,7 +71,11 @@ page says its width after it, `{width=340}`.
   their `langconfig.php` alone.
 - The address of the site is shown as `https://moodle.example.org` where the editor prints it.
 
-To replace one, take it again on a clean site at the same viewport and keep its file name. A
+The videos are in `docs/public/videos/`: MP4 (H.264) of 1600 by 1000 pixels, without sound, each with
+its poster `<name>-poster.webp`, recorded on the same site with release 1.0.0. They have no sound, so
+the line under each one says what it shows. They load only when somebody plays them (`preload="none"`).
+
+To replace a screenshot, take it again on a clean site at the same viewport and keep its file name. A
 new screenshot goes in the same folder, with a name in lower case and hyphens.
 
 ## Known issues

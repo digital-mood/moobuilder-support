@@ -56,6 +56,12 @@ If a change would remove columns or links you wrote, the editor says which and a
 - The tree at the left shows the same columns and links as a list. Unfold the item to use it, also from the keyboard.
 - You build on the panel at **Desktop width**. **Tablet width** and **Phone width** show how the menu folds.
 
+<video controls muted playsinline preload="none" width="1600" height="1000" poster="/videos/megamenu-poster.webp" aria-label="Video: adding a link to a mega menu">
+  <source src="/videos/megamenu.mp4" type="video/mp4">
+</video>
+
+*Video without sound, 23 seconds: adding a link on the panel of the mega menu, giving it an address, checking the menu at phone width, publishing it and opening it on the site.*
+
 ### Settings of an item
 
 | Setting | What it does |

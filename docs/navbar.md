@@ -25,6 +25,12 @@ Open **Navigation bar**, in the **Design** group of the navigation of the editor
 
 The editor has the usual three columns: the tree of the bar at the left, the preview in the middle and the settings at the right. The top bar has the same status, **Undo**, **Redo**, **Import and export**, **Version history**, the width buttons, **Discard draft** and **Publish** as a zone (see [The editor](/editor#top-bar)).
 
+<video controls muted playsinline preload="none" width="1600" height="1000" poster="/videos/navbar-poster.webp" aria-label="Video: changing the navigation bar">
+  <source src="/videos/navbar.mp4" type="video/mp4">
+</video>
+
+*Video without sound, 27 seconds: adding the Colour mode piece, giving the bar the brand colour, checking it at phone width, publishing it and seeing it on the site.*
+
 ## Rows and areas
 
 A bar has a **Main** row and, if you want one, a **Top** row above it, for short links or a notice. The tree names them **Row 1** and **Row 2** from the top, each with its role. Each row has three areas, **Left**, **Centre** and **Right**, which hold the pieces in the order they print.
