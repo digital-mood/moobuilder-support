@@ -16,6 +16,30 @@ The public changelog starts at **0.2.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 1.0.1 (2026-12-29)
+
+Four small fixes, design packs that open much faster, and the licence file of the package. Your designs, drafts and settings do not change.
+
+### Fixed
+
+- **[Gallery](/blocks/gallery), Grid**: the captions are whole under their images. With two rows or more, the images of the next row covered them. The images of a grid now keep the same shape in every row. **Featured** looks the same.
+- **[Layer over the image](/design-options)**, in the **Design** tab: the six choices are read whole, two by two, instead of one over the other.
+- **[To do](/blocks/todo), Summary**: the next activity due says today, tomorrow or its date, in the time zone of each person. It said Today for any day to come.
+- **Add a block**: the description of **Cards** says up to six cards, the real limit, and the one of **Image** no longer mentions a link, which the block does not have.
+- **A preview that cannot be loaded** says so and offers **Try again**. The box stayed empty. See [Preview](/editor#preview).
+- **[Design packs](/design-packs) opened from an empty zone**: the note, **Cancel** and **Use this pack** are always whole at the foot of the dialogue. They were cut in most windows.
+
+### Changed
+
+- **[Design packs](/design-packs) opens much faster** the first time and after the caches are purged: only the styles of the pack you choose are prepared, not the ones of all eight.
+- **The previews say that they are loading** until they are drawn with their styles, in the design packs, in the editors and in **Add a block** and **Add a section**. They were blank until then.
+- **The editor says that it is loading** as soon as its page arrives, in every view. After an update, or after the caches are purged, the screen stayed blank for some seconds. If the editor cannot be loaded in a minute, it says so and offers **Try again**.
+- The package includes the text of its licence, the GNU GPL version 3, in the file `LICENSE`. The theme is still GPL version 3 or later.
+
+### Upgrade notes
+
+- Nothing to do after the update, and nothing changes in what you have published, but for the captions of a gallery in **Grid** and the day in the **Summary** of a to do block.
+
 ## 1.0.0 (2026-12-27)
 
 The first stable release: eight whole design packs, quizzes and a calendar with the look of your site, mega menus built on their panel, and a check of what is not ready before you publish.

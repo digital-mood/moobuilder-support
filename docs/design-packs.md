@@ -31,6 +31,7 @@ Choose a pack in the list to see it large. The tabs above the preview show eight
 - The preview is drawn with the styles of the pack only, whatever your site has published.
 - It shows an example person with example courses, activities and badges, never your courses, your name or the controls of an administrator. The login form, the course and the questions around the design are drawings: they are never saved or published.
 - It is always the desktop page, drawn smaller, except on a phone.
+- The first time you choose a pack, its styles are prepared and the preview says **Loading the preview of...** for a few seconds. You can choose another pack or use this one meanwhile.
 
 ## Use a pack
 

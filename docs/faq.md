@@ -51,7 +51,7 @@ The theme keeps working on your site as it is. Renewing keeps the updates and th
 No. mooBuilder has no licence check and makes no outbound connection: it works the same with or without a plan. The code does not count your sites.
 
 **What is the licence of the code?**
-The GNU General Public License, version 3 or later, like Moodle itself.
+The GNU General Public License, version 3 or later, like Moodle itself. The package includes its text, in the file `LICENSE`.
 
 ## The editor
 

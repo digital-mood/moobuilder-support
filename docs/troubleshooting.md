@@ -54,6 +54,9 @@ Four questions that settle most reports before any digging.
 
 | Symptom | Cause and fix |
 |---|---|
+| The editor says **Loading the editor...** for some seconds | Expected right after installing, updating or purging the caches, while Moodle prepares its styles. It opens at once the next time. |
+| **The editor could not be loaded.** | It was not drawn within a minute. Select **Try again**. If it comes back, reload the page without the cache of the browser and look for errors in the console of the browser before [reporting it](#before-you-report-a-bug). |
+| **The preview could not be loaded.** | The server did not answer, or it could not prepare the styles. Select **Try again**. |
 | HTML fields are plain text areas, without a toolbar | TinyMCE is not an enabled text editor on the site. Enable it in **Site administration > Plugins > Text editors > Manage editors**, or type HTML in the field. |
 | A video shows as a link, or does not play | The [video block](/blocks/video) uses the media players of the site, so which addresses play depends on **Site administration > Plugins > Media players**. On a new Moodle 5.3 site YouTube and video files play; Vimeo plays once its player is enabled. An address no player can play is shown as a link. |
 | A video does not start in the preview | Players do not start at **Tablet width** or **Phone width**. Switch to **Desktop width**. |

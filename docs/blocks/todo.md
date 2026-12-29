@@ -17,7 +17,7 @@ The activities, the overdue ones first, then those with a date, those without on
 
 ### Summary
 
-How many activities are overdue, due this week, without a date and done this month.
+How many activities are overdue, due this week, without a date and done this month. Under those due this week, the next one says whether it is due today, tomorrow or on another date.
 
 ![A to do block in the variant Summary](/images/block-todo-summary.webp)
 

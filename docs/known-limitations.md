@@ -160,11 +160,3 @@ saved. It changes when the page of the quiz changes or is saved, not while someo
 
 The update to 1.0.0 renames the images and fonts uploaded before 0.13.0. A file named by a stored design that mooBuilder
 cannot read keeps its old name too, next to the new copy, so that nothing that shows it breaks.
-
-## Captions in the grid of the gallery
-
-In the variant **Grid** of the [gallery](/blocks/gallery), the images of the next row can cover part of the captions of
-the row above.
-
-Meanwhile, use the variant **Featured**, which shows the captions over the images, or leave the captions of the grid
-empty.
