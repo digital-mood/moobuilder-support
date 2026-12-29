@@ -32,6 +32,8 @@ A colour of your own has two more settings:
 
 **Background image** covers the whole block, centred, over its background colour, which shows while the image loads. Upload it from the field; the field shows a thumbnail of the current image. **Remove image** takes it away.
 
+![The background image of a block and the six choices of Layer over the image](/images/design-layer.webp){width=340}
+
 Once the block has an image, **Layer over the image** appears. The layer keeps the text readable:
 
 | Choice | Effect |
