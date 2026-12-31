@@ -121,6 +121,8 @@ The top bar stays at the top while the page scrolls and, on wide screens, so doe
 
 ![The login zone shown in its page, beside a picture of the login form of Moodle](/images/editor-in-page.webp)
 
+While a preview is prepared it says that it is loading, and the first time that can take a few seconds. If it cannot be loaded, it says **The preview could not be loaded.** and offers **Try again**.
+
 While the [global styles](/global-styles) have a draft, every preview is drawn with it and says **Shown with your unpublished global styles.** Visitors never get them before you publish.
 
 ## Settings panel

@@ -30,6 +30,8 @@ Moodle does not allow going back to an older version of a plugin. To return to a
 - Moodle rebuilds the theme CSS. Until that is done, the first pages may show the default look of Boost.
 - The [maintenance page](/zones#maintenance-page) is rendered again.
 
+The first time you open the editor after an update it takes a few seconds, while its styles are prepared, and says **Loading the editor...**
+
 ## Updating to 1.0.0
 
 Your designs, drafts and settings are kept. These parts of a published site look different afterwards, so check them, on a test site first if you can:

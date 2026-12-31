@@ -71,6 +71,10 @@ page says its width after it, `{width=340}`.
   their `langconfig.php` alone.
 - The address of the site is shown as `https://moodle.example.org` where the editor prints it.
 
+Three were taken on 2026-12-29 with release 1.0.1 (build 2026122902, tag `v1.0.1`), on the same site:
+`block-gallery-grid`, `block-todo-summary` and `design-layer`. The dialogues of the design packs, of
+**Add a block** and of **Add a section** were compared with 1.0.1 and look the same.
+
 The videos are in `docs/public/videos/`: MP4 (H.264) of 1600 by 1000 pixels, without sound, each with
 its poster `<name>-poster.webp`, recorded on the same site with release 1.0.0. They have no sound, so
 the line under each one says what it shows. They load only when somebody plays them (`preload="none"`).
